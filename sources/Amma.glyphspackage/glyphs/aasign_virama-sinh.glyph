@@ -1,0 +1,22 @@
+{
+color = (247,230,0,255);
+glyphname = "aasign_virama-sinh";
+lastChange = "2018-12-17 06:01:13 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "aasign-sinh";
+},
+{
+pos = (343,57);
+ref = "virama-sinh";
+}
+);
+vertWidth = 0;
+width = 524;
+}
+);
+note = "";
+}

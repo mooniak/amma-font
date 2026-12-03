@@ -1,0 +1,20 @@
+{
+color = (247,230,0,255);
+glyphname = "ka-taml";
+lastChange = "2018-12-17 06:01:13 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "ka-sinh";
+}
+);
+vertWidth = 0;
+width = 1072;
+}
+);
+note = "";
+production = uni0B95;
+unicode = 2965;
+}
