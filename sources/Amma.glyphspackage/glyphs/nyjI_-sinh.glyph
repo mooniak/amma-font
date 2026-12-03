@@ -100,7 +100,7 @@ ref = "nyja-sinh";
 }
 );
 vertWidth = 0;
-width = 682;
+width = 1021;
 }
 );
 note = "";

@@ -78,7 +78,7 @@ ref = "kha-sinh";
 }
 );
 vertWidth = 0;
-width = 615;
+width = 1081;
 }
 );
 note = "";

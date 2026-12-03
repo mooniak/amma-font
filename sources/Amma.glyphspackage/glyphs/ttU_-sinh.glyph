@@ -78,7 +78,7 @@ ref = "tta-sinh";
 }
 );
 vertWidth = 0;
-width = 588;
+width = 787;
 }
 );
 note = "";

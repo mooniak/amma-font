@@ -116,7 +116,7 @@ ref = "ma-taml";
 }
 );
 vertWidth = 0;
-width = 935;
+width = 1445;
 }
 );
 note = "";

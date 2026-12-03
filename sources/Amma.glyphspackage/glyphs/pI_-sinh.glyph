@@ -82,7 +82,7 @@ ref = "pa-sinh";
 }
 );
 vertWidth = 0;
-width = 601;
+width = 1105;
 }
 );
 note = "";

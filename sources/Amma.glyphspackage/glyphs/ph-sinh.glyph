@@ -246,7 +246,7 @@ nodes = (
 }
 );
 vertWidth = 0;
-width = 569;
+width = 626;
 }
 );
 note = "";

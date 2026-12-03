@@ -78,7 +78,7 @@ ref = "ma-sinh";
 }
 );
 vertWidth = 0;
-width = 620;
+width = 1195;
 }
 );
 note = "";

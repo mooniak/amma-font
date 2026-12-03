@@ -132,7 +132,7 @@ ref = "fa-sinh";
 }
 );
 vertWidth = 0;
-width = 592;
+width = 991;
 }
 );
 note = "";

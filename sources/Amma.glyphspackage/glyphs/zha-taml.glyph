@@ -13,7 +13,7 @@ pos = (491,676);
 },
 {
 name = virama;
-pos = (305,675);
+pos = (331,670);
 }
 );
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
@@ -78,7 +78,7 @@ nodes = (
 }
 );
 vertWidth = 0;
-width = 1195;
+width = 669;
 }
 );
 note = "";

@@ -120,7 +120,7 @@ ref = "pa-taml";
 }
 );
 vertWidth = 0;
-width = 1075;
+width = 1105;
 }
 );
 note = "";

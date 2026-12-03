@@ -7,7 +7,7 @@ layers = (
 anchors = (
 {
 name = virama;
-pos = (314,446);
+pos = (529,782);
 }
 );
 background = {

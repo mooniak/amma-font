@@ -4,6 +4,12 @@ glyphname = "lla-taml";
 lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (390,596);
+}
+);
 background = {
 shapes = (
 {

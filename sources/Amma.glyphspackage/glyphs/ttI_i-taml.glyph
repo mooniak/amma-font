@@ -120,7 +120,7 @@ nodes = (
 }
 );
 vertWidth = 0;
-width = 774;
+width = 849;
 }
 );
 note = "";

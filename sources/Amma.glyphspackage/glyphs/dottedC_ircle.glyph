@@ -5,8 +5,12 @@ layers = (
 {
 anchors = (
 {
+name = iisign;
+pos = (318,675);
+},
+{
 name = virama;
-pos = (292,584);
+pos = (318,655);
 }
 );
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";

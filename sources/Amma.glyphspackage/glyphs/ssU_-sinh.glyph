@@ -78,7 +78,7 @@ ref = "ssa-sinh";
 }
 );
 vertWidth = 0;
-width = 607;
+width = 1374;
 }
 );
 note = "";

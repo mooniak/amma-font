@@ -332,7 +332,7 @@ nodes = (
 }
 );
 vertWidth = 0;
-width = 822;
+width = 877;
 }
 );
 note = "";

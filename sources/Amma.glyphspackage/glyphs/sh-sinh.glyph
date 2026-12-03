@@ -28,7 +28,7 @@ ref = "virama-sinh";
 }
 );
 vertWidth = 0;
-width = 1077;
+width = 1211;
 }
 );
 note = "";

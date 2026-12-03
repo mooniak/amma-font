@@ -86,7 +86,7 @@ ref = "ra-sinh";
 }
 );
 vertWidth = 0;
-width = 665;
+width = 1046;
 }
 );
 note = "";

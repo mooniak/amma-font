@@ -13,7 +13,7 @@ pos = (550,555);
 },
 {
 name = virama;
-pos = (329,669);
+pos = (352,670);
 }
 );
 background = {
