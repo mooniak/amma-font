@@ -1,0 +1,9 @@
+# lankafea settings for Amma (read by `lankafea generate`/`validate`, which find this file
+# beside the source). Amma's Sinhala and Tamil features are generated from the
+# LankaGlyphset standard; a rule is kept only when the font has every glyph it needs, so
+# each glyph the designer adds switches its rules on at the next `make features`.
+# This file holds only what is Amma's own (nothing yet).
+# Reference: sinhala-font-tools/tools/feature-generator/docs/font-config.md
+# Plan and glyph-set gap: documentation/amma-port-plan.md
+sinhala:
+tamil:

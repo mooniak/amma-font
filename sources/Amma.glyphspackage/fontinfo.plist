@@ -30,6 +30,38 @@ featurePrefixes = (
 {
 code = "languagesystem DFLT dflt;";
 name = Languagesystems;
+},
+{
+code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
+# lankafea:script tamil
+# classes sinhala: 
+# classes tamil: ";
+name = "lankafea-manifest";
+}
+);
+features = (
+{
+code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
+# lankafea:script sinhala
+script sinh;
+# split-matra right components with virama
+lookup SignVirama {
+    sub aasign-sinh virama-sinh by aasign_virama-sinh;  # aasign + virama
+} SignVirama;";
+tag = psts;
+},
+{
+code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
+# lankafea:script tamil
+script taml;
+# க்ஷ and ஸ்ரீ / ஶ்ரீ
+lookup Akhands {
+    sub sha-taml virama-taml ra-taml iisign-taml by shree-taml;  # sha + pulli + ra + iisign
+    sub sa-taml virama-taml ra-taml iisign-taml by shree-taml;  # sa + pulli + ra + iisign
+} Akhands;
+script tml2;
+lookup Akhands;";
+tag = akhn;
 }
 );
 fontMaster = (
