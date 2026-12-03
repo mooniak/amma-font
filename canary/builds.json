@@ -1,0 +1,166 @@
+[
+ {
+  "family": "Amma",
+  "commit": "3922b5cdb6129227776c3e236738dcafcc87d461",
+  "commit_short": "3922b5c",
+  "version": "2.000",
+  "generated_at": "2026-12-03T05:40:43Z",
+  "stage": {
+   "n": 1,
+   "name": "Bootstrap",
+   "cumulative": 9,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 71,
+   "counts": {
+    "FAIL": 4,
+    "WARN": 14,
+    "SKIP": 50,
+    "INFO": 13,
+    "PASS": 77
+   },
+   "total_checks": 158
+  },
+  "run_url": "https://github.com/mooniak/amma-font/actions/runs/47044137104",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/amma-font"
+ },
+ {
+  "family": "Amma",
+  "commit": "8aad6d9387c0784efb75ea9b9d413250b4cec2ed",
+  "commit_short": "8aad6d9",
+  "version": "2.000",
+  "generated_at": "2026-12-03T04:48:47Z",
+  "stage": {
+   "n": 1,
+   "name": "Bootstrap",
+   "cumulative": 9,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 71,
+   "counts": {
+    "FAIL": 4,
+    "WARN": 14,
+    "SKIP": 50,
+    "INFO": 13,
+    "PASS": 77
+   },
+   "total_checks": 158
+  },
+  "run_url": "https://github.com/mooniak/amma-font/actions/runs/47037840521",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/amma-font"
+ },
+ {
+  "family": "Amma",
+  "commit": "77edeaca1d467feb0743da0f9c5f989b4933e833",
+  "commit_short": "77edeac",
+  "version": "2.000",
+  "generated_at": "2026-12-03T04:13:32Z",
+  "stage": {
+   "n": 6,
+   "name": "Aspirates and dense derivatives",
+   "cumulative": 77,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 71,
+   "counts": {
+    "FAIL": 4,
+    "WARN": 14,
+    "SKIP": 50,
+    "INFO": 13,
+    "PASS": 77
+   },
+   "total_checks": 158
+  },
+  "run_url": "https://github.com/mooniak/amma-font/actions/runs/47033493700",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/amma-font"
+ },
+ {
+  "family": "Amma",
+  "commit": "9b162928d19ffb69bc6c1f4f23546670287387cb",
+  "commit_short": "9b16292",
+  "version": "2.000",
+  "generated_at": "2026-12-03T04:10:05Z",
+  "stage": {
+   "n": 6,
+   "name": "Aspirates and dense derivatives",
+   "cumulative": 77,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 71,
+   "counts": {
+    "FAIL": 4,
+    "WARN": 14,
+    "SKIP": 50,
+    "INFO": 13,
+    "PASS": 77
+   },
+   "total_checks": 158
+  },
+  "run_url": "https://github.com/mooniak/amma-font/actions/runs/47032998643",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/amma-font"
+ }
+]

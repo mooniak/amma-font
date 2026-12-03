@@ -1,0 +1,142 @@
+{
+  "id": "amma",
+  "family": "Amma",
+  "scripts": [
+    "Sinh",
+    "Taml"
+  ],
+  "version": "2.000",
+  "channel": "canary",
+  "commit": "9b162928d19ffb69bc6c1f4f23546670287387cb",
+  "commit_short": "9b16292",
+  "ref_name": "dev",
+  "repository": "mooniak/amma-font",
+  "run_url": "https://github.com/mooniak/amma-font/actions/runs/47032998643",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T04:10:05Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 71,
+    "counts": {
+      "FAIL": 4,
+      "WARN": 14,
+      "SKIP": 50,
+      "INFO": 13,
+      "PASS": 77
+    },
+    "total_checks": 158
+  },
+  "stage": {
+    "n": 6,
+    "name": "Aspirates and dense derivatives",
+    "cumulative": 77,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/AmmaCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 72384,
+      "sha256": "bcb341dc5f0d17ef9e099f44b43b2490c3b2c8728ed7d585ae34a2b93fe630d9",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/AmmaCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 225308,
+      "sha256": "609ebb84bdeaf4c13a304a38eb69081ab3c0ccd5df04c5a3f2577c70724a59ac",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/AmmaCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 77740,
+      "sha256": "a36125e1ed28c332ccf3e7f876247985ed6282ff6fdb0e2ac203681602e2fb49",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 6,
+    "gated": true,
+    "shown": [
+      "display-strings",
+      "indo-arabic-numerals",
+      "kern-pairs",
+      "libreoffice-ui-strings",
+      "marks",
+      "numerals",
+      "prose",
+      "punctuation",
+      "shape-groups",
+      "signs-combinations",
+      "sinhala-alphabet",
+      "sinhala-pangram",
+      "spacing_strings",
+      "structured-texts",
+      "test-texts-stages",
+      "tamil-alphabet",
+      "tamil-signs-and-groups",
+      "tamil-pulli-and-ligatures",
+      "tamil-traditional-orthography",
+      "tamil-numerals",
+      "tamil-pangram",
+      "tamil-kern-pairs",
+      "tamil-prose"
+    ],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "rakar",
+        9
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-ndi"
+    ],
+    "scripts": [
+      "Tamil"
+    ]
+  }
+}
