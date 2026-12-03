@@ -1,0 +1,27 @@
+{
+glyphname = comma;
+kernLeft = .;
+kernRight = .;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=period*.5";
+metricRight = "=|*2.0";
+shapes = (
+{
+closed = 1;
+nodes = (
+(144,-170,l),
+(244,130,l),
+(114,130,l),
+(44,-170,l)
+);
+}
+);
+vertWidth = 0;
+width = 332;
+}
+);
+note = "";
+unicode = 44;
+}

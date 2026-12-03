@@ -1,0 +1,32 @@
+{
+glyphname = .notdef;
+lastChange = "2018-02-20 19:37:35 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,731,l),
+(517,0,l),
+(96,0,l),
+(96,731,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(465,52,l),
+(465,679,l),
+(148,679,l),
+(148,52,l)
+);
+}
+);
+vertWidth = 0;
+width = 614;
+}
+);
+note = "";
+}

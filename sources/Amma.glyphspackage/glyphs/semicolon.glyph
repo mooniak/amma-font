@@ -1,0 +1,44 @@
+{
+glyphname = semicolon;
+kernLeft = s;
+kernRight = o;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=H*0.6";
+metricRight = "=H*1.3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(148,-170,l),
+(263,130,l),
+(133,130,l),
+(48,-170,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(236,386,o),
+(264,414,o),
+(264,458,cs),
+(264,502,o),
+(236,530,o),
+(192,530,cs),
+(148,530,o),
+(120,502,o),
+(120,458,cs),
+(120,414,o),
+(148,386,o),
+(192,386,cs)
+);
+}
+);
+vertWidth = 0;
+width = 368;
+}
+);
+note = "";
+unicode = 59;
+}

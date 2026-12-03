@@ -1,0 +1,26 @@
+{
+color = (247,230,0,255);
+glyphname = "pulli-tamil";
+lastChange = "2018-12-17 06:01:13 +0000";
+layers = (
+{
+anchors = (
+{
+name = _virama;
+pos = (-361,587);
+}
+);
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "virama-sinhala";
+}
+);
+vertWidth = 0;
+width = 0;
+}
+);
+note = "";
+production = uni0BCD;
+unicode = 3021;
+}

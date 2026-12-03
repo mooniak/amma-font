@@ -1,0 +1,24 @@
+{
+glyphname = hyphen;
+lastChange = "2026-05-31 05:12:32 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(500,250,l),
+(510,350,l),
+(110,350,l),
+(100,250,l)
+);
+}
+);
+vertWidth = 0;
+width = 600;
+}
+);
+note = "";
+unicode = 45;
+}

@@ -1,0 +1,596 @@
+{
+.appVersion = "3513";
+.formatVersion = 3;
+customParameters = (
+{
+name = hheaAscender;
+value = 866;
+},
+{
+name = hheaDescender;
+value = -380;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoAscender;
+value = 1400;
+},
+{
+name = typoDescender;
+value = -648;
+},
+{
+name = typoLineGap;
+value = 20;
+},
+{
+name = underlinePosition;
+value = -368;
+},
+{
+name = underlineThickness;
+value = 24;
+},
+{
+name = versionString;
+value = "Version 2.00";
+},
+{
+name = vendorID;
+value = mnik;
+},
+{
+name = description;
+value = "A typeface combining the Sinhala and Tamil letterforms.";
+},
+{
+name = postscriptFontName;
+value = "Amma-Regular";
+},
+{
+name = preferredFamilyName;
+value = Amma;
+},
+{
+name = styleMapStyleName;
+value = regular;
+},
+{
+name = winAscent;
+value = 866;
+},
+{
+name = winDescent;
+value = 363;
+},
+{
+name = weightClass;
+value = 400;
+},
+{
+name = widthClass;
+value = 5;
+},
+{
+name = glyphOrder;
+value = (
+"a-sinhala",
+"aa-sinhala",
+"ae-sinhala",
+"aee-sinhala",
+"ai-sinhala",
+"au-sinhala",
+"ba-sinhala",
+"bha-sinhala",
+"ca-sinhala",
+"cha-sinhala",
+"da-sinhala",
+"dda-sinhala",
+"ddha-sinhala",
+"dha-sinhala",
+"e-sinhala",
+"ee-sinhala",
+"fa-sinhala",
+"ga-sinhala",
+"gha-sinhala",
+"ha-sinhala",
+"i-sinhala",
+"ii-sinhala",
+"ja-sinhala",
+"jha-sinhala",
+"jnya-sinhala",
+"ka-sinhala",
+"kha-sinhala",
+"lVocalic-sinhala",
+"la-sinhala",
+"llVocalic-sinhala",
+"lla-sinhala",
+"ma-sinhala",
+"mba-sinhala",
+"na-sinhala",
+"nda-sinhala",
+"nga-sinhala",
+"nna-sinhala",
+"nndda-sinhala",
+"nnga-sinhala",
+"nya-sinhala",
+"nyja-sinhala",
+"o-sinhala",
+"oo-sinhala",
+"pa-sinhala",
+"pha-sinhala",
+"rVocalic-sinhala",
+"ra-sinhala",
+"rrVocalic-sinhala",
+"sa-sinhala",
+"sha-sinhala",
+"ssa-sinhala",
+"ta-sinhala",
+"tha-sinhala",
+"tta-sinhala",
+"ttha-sinhala",
+"u-sinhala",
+"uu-sinhala",
+"va-sinhala",
+"ya-sinhala",
+"a-tamil",
+"aa-tamil",
+"i-tamil",
+"ii-tamil",
+"u-tamil",
+"uu-tamil",
+"e-tamil",
+"ee-tamil",
+"ai-tamil",
+"o-tamil",
+"oo-tamil",
+"au-tamil",
+"ka-tamil",
+"nga-tamil",
+"ca-tamil",
+"ja-tamil",
+"nya-tamil",
+"tta-tamil",
+"nna-tamil",
+"ta-tamil",
+"na-tamil",
+"nnna-tamil",
+"pa-tamil",
+"ma-tamil",
+"ya-tamil",
+"ra-tamil",
+"rra-tamil",
+"la-tamil",
+"lla-tamil",
+"llla-tamil",
+"va-tamil",
+"sha-tamil",
+"ssa-tamil",
+"sa-tamil",
+"ha-tamil",
+"om-tamil",
+"aytham-tamil",
+"ka_pulli_ssa_iMatra-tamil",
+"ka_pulli_ssa_iiMatra-tamil",
+"ka_pulli_ssa_pulli-tamil",
+"sha_pulli_ra_iiMatra-tamil",
+"ten-tamil",
+"onehundred-tamil",
+"onethousand-tamil",
+"zero-tamil",
+"one-tamil",
+"two-tamil",
+"three-tamil",
+"four-tamil",
+"five-tamil",
+"six-tamil",
+"seven-tamil",
+"eight-tamil",
+"nine-tamil",
+period,
+"kunddaliya-sinhala",
+space,
+nbspace,
+zerowidthjoiner,
+zerowidthnonjoiner,
+CR,
+.notdef,
+"rupee-tamil",
+divisionslash,
+dottedCircle,
+"day-tamil",
+"month-tamil",
+"year-tamil",
+"debit-tamil",
+"credit-tamil",
+"asabove-tamil",
+"number-tamil",
+"aaMatra-tamil",
+"iMatra-tamil",
+"iiMatra-tamil",
+"uMatra-tamil",
+"uuMatra-tamil",
+"eMatra-tamil",
+"eeMatra-tamil",
+"aiMatra-tamil",
+"oMatra-tamil",
+"ooMatra-tamil",
+"auMatra-tamil",
+"pulli-tamil",
+"aulengthmark-tamil",
+"anusvara-tamil",
+"aaMatra-sinhala",
+"aaeMatra-sinhala",
+"aeMatra-sinhala",
+"aiMatra-sinhala",
+"anusvaraya-sinhala",
+"auMatra-sinhala",
+"eMatra-sinhala",
+"eeMatra-sinhala",
+"iMatra-sinhala",
+"iiMatra-sinhala",
+"lVocalicMatra-sinhala",
+"llVocalicMatra-sinhala",
+"oMatra-sinhala",
+"ooMatra-sinhala",
+"rVocalicMatra-sinhala",
+"rrVocalicMatra-sinhala",
+"uMatra-sinhala",
+"uuMatra-sinhala",
+"virama-sinhala",
+"visargaya-sinhala",
+sinMatraOo.pstf,
+"su-tamil",
+mooniak,
+zero,
+one,
+hyphen
+);
+}
+);
+date = "2018-12-18 10:44:50 +0000";
+familyName = Amma;
+featurePrefixes = (
+{
+code = "languagesystem DFLT dflt;";
+name = Languagesystems;
+}
+);
+fontMaster = (
+{
+customParameters = (
+{
+name = hheaAscender;
+value = 866;
+},
+{
+name = hheaDescender;
+value = -380;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoAscender;
+value = 1400;
+},
+{
+name = typoDescender;
+value = -648;
+},
+{
+name = typoLineGap;
+value = 20;
+},
+{
+name = underlinePosition;
+value = -368;
+},
+{
+name = underlineThickness;
+value = 24;
+},
+{
+name = versionString;
+value = "Version 2.00";
+},
+{
+name = vendorID;
+value = mnik;
+},
+{
+name = description;
+value = "A typeface combining the Sinhala and Tamil letterforms.";
+},
+{
+name = postscriptFontName;
+value = "Amma-Regular";
+},
+{
+name = preferredFamilyName;
+value = Amma;
+},
+{
+name = styleMapStyleName;
+value = regular;
+},
+{
+name = winAscent;
+value = 866;
+},
+{
+name = winDescent;
+value = 363;
+},
+{
+name = weightClass;
+value = 400;
+},
+{
+name = widthClass;
+value = 5;
+}
+);
+id = "FDB844D3-6113-4F20-A391-626B83580871";
+metricValues = (
+{
+over = 0;
+pos = 819;
+},
+{
+over = 0;
+},
+{
+over = 0;
+},
+{
+over = 0;
+},
+{
+over = 0;
+pos = -205;
+}
+);
+name = Regular;
+userData = {
+com.schriftgestaltung.Glyphs.layerLib.public.default = {
+org.unifiedfontobject.normalizer.imageReferences = {
+};
+org.unifiedfontobject.normalizer.modTimes = "version: 0.3.3.dev0
+1545110780.5 C_R_.glif
+1545110774.9 _notdef.glif
+1545110780.5 a-sinhala.glif
+1545110780.4 a-tamil.glif
+1545110780.5 aa-sinhala.glif
+1545110780.5 aa-tamil.glif
+1545110780.4 aaM_atra-sinhala.glif
+1545110780.5 aaM_atra-tamil.glif
+1545110780.4 aaeM_atra-sinhala.glif
+1545110780.4 ae-sinhala.glif
+1545110780.5 aeM_atra-sinhala.glif
+1545110780.5 aee-sinhala.glif
+1545110780.4 ai-sinhala.glif
+1545110780.4 ai-tamil.glif
+1545110780.4 aiM_atra-sinhala.glif
+1545110780.5 aiM_atra-tamil.glif
+1545110780.4 anusvara-tamil.glif
+1545110780.5 anusvaraya-sinhala.glif
+1545110780.6 asabove-tamil.glif
+1545110780.6 au-sinhala.glif
+1545110780.4 au-tamil.glif
+1545110780.4 auM_atra-sinhala.glif
+1545110780.5 auM_atra-tamil.glif
+1545110780.4 aulengthmark-tamil.glif
+1545110780.4 aytham-tamil.glif
+1545110780.5 ba-sinhala.glif
+1545110780.5 bha-sinhala.glif
+1545110780.4 ca-sinhala.glif
+1545110780.4 ca-tamil.glif
+1545110780.4 cha-sinhala.glif
+1545110780.4 credit-tamil.glif
+1545110780.4 da-sinhala.glif
+1545110780.5 day-tamil.glif
+1545110780.5 dda-sinhala.glif
+1545110780.5 ddha-sinhala.glif
+1545110780.4 debit-tamil.glif
+1545110780.4 dha-sinhala.glif
+1545110780.4 divisionslash.glif
+1545110780.5 dottedC_ircle.glif
+1545110780.3 e-sinhala.glif
+1545110780.4 e-tamil.glif
+1545110780.5 eM_atra-sinhala.glif
+1545110780.5 eM_atra-tamil.glif
+1545110780.6 ee-sinhala.glif
+1545110780.5 ee-tamil.glif
+1545110780.5 eeM_atra-sinhala.glif
+1545110780.4 eeM_atra-tamil.glif
+1545110780.6 eight-tamil.glif
+1545110780.6 fa-sinhala.glif
+1545110780.6 five-tamil.glif
+1545110780.5 four-tamil.glif
+1545110780.6 ga-sinhala.glif
+1545110780.4 gha-sinhala.glif
+1545110780.4 ha-sinhala.glif
+1545110780.5 ha-tamil.glif
+1545110780.5 i-sinhala.glif
+1545110780.5 i-tamil.glif
+1545110780.5 iM_atra-sinhala.glif
+1545110780.5 iM_atra-tamil.glif
+1545110780.6 ii-sinhala.glif
+1545110780.5 ii-tamil.glif
+1545110780.4 iiM_atra-sinhala.glif
+1545110780.4 iiM_atra-tamil.glif
+1545110780.5 ja-sinhala.glif
+1545110780.6 ja-tamil.glif
+1545110780.4 jha-sinhala.glif
+1545110780.4 jnya-sinhala.glif
+1545110780.4 ka-sinhala.glif
+1545110780.6 ka-tamil.glif
+1545110774.9 ka_pulli_ssa_iM_atra-tamil.glif
+1545110774.9 ka_pulli_ssa_iiM_atra-tamil.glif
+1545110774.9 ka_pulli_ssa_pulli-tamil.glif
+1545110780.4 kha-sinhala.glif
+1545110780.4 kunddaliya-sinhala.glif
+1545110780.6 lV_ocalic-sinhala.glif
+1545110780.6 lV_ocalicM_atra-sinhala.glif
+1545110780.6 la-sinhala.glif
+1545110780.5 la-tamil.glif
+1545110780.6 llV_ocalic-sinhala.glif
+1545110780.6 llV_ocalicM_atra-sinhala.glif
+1545110780.6 lla-sinhala.glif
+1545110780.5 lla-tamil.glif
+1545110780.4 llla-tamil.glif
+1545110780.5 ma-sinhala.glif
+1545110780.6 ma-tamil.glif
+1545110780.5 mba-sinhala.glif
+1545110780.5 month-tamil.glif
+1545110774.9 mooniak.glif
+1545110780.5 na-sinhala.glif
+1545110780.6 na-tamil.glif
+1545110780.6 nbspace.glif
+1545110780.6 nda-sinhala.glif
+1545110780.5 nga-sinhala.glif
+1545110780.5 nga-tamil.glif
+1545110780.5 nine-tamil.glif
+1545110780.5 nna-sinhala.glif
+1545110780.4 nna-tamil.glif
+1545110780.4 nndda-sinhala.glif
+1545110780.4 nnga-sinhala.glif
+1545110780.4 nnna-tamil.glif
+1545110780.5 number-tamil.glif
+1545110780.6 nya-sinhala.glif
+1545110780.5 nya-tamil.glif
+1545110780.6 nyja-sinhala.glif
+1545110780.5 o-sinhala.glif
+1545110780.4 o-tamil.glif
+1545110780.5 oM_atra-sinhala.glif
+1545110780.4 oM_atra-tamil.glif
+1545110780.4 om-tamil.glif
+1545110780.5 one-tamil.glif
+1545110780.4 onehundred-tamil.glif
+1545110780.4 onethousand-tamil.glif
+1545110780.5 oo-sinhala.glif
+1545110780.5 oo-tamil.glif
+1545110780.5 ooM_atra-sinhala.glif
+1545110780.4 ooM_atra-tamil.glif
+1545110780.5 pa-sinhala.glif
+1545110780.4 pa-tamil.glif
+1545110780.5 period.glif
+1545110780.6 pha-sinhala.glif
+1545110780.4 pulli-tamil.glif
+1545110780.6 rV_ocalic-sinhala.glif
+1545110780.6 rV_ocalicM_atra-sinhala.glif
+1545110780.5 ra-sinhala.glif
+1545110780.4 ra-tamil.glif
+1545110780.4 rrV_ocalic-sinhala.glif
+1545110780.6 rrV_ocalicM_atra-sinhala.glif
+1545110780.6 rra-tamil.glif
+1545110780.4 rupee-tamil.glif
+1545110780.4 sa-sinhala.glif
+1545110780.4 sa-tamil.glif
+1545110780.6 seven-tamil.glif
+1545110780.5 sha-sinhala.glif
+1545110780.5 sha-tamil.glif
+1545110774.9 sha_pulli_ra_iiM_atra-tamil.glif
+1545110774.9 sinM_atraO_o.pstf.glif
+1545110780.5 six-tamil.glif
+1545110780.4 space.glif
+1545110780.5 ssa-sinhala.glif
+1545110780.4 ssa-tamil.glif
+1545110780.4 su-tamil.glif
+1545110780.5 ta-sinhala.glif
+1545110780.5 ta-tamil.glif
+1545110780.4 ten-tamil.glif
+1545110780.6 tha-sinhala.glif
+1545110780.6 three-tamil.glif
+1545110780.6 tta-sinhala.glif
+1545110780.5 tta-tamil.glif
+1545110780.5 ttha-sinhala.glif
+1545110780.4 two-tamil.glif
+1545110780.5 u-sinhala.glif
+1545110780.5 u-tamil.glif
+1545110780.5 uM_atra-sinhala.glif
+1545110780.6 uM_atra-tamil.glif
+1545110780.5 uu-sinhala.glif
+1545110780.5 uu-tamil.glif
+1545110780.6 uuM_atra-sinhala.glif
+1545110780.6 uuM_atra-tamil.glif
+1545110780.6 va-sinhala.glif
+1545110780.4 va-tamil.glif
+1545110780.4 virama-sinhala.glif
+1545110780.6 visargaya-sinhala.glif
+1545110780.6 ya-sinhala.glif
+1545110780.4 ya-tamil.glif
+1545110780.4 year-tamil.glif
+1545110780.5 zero-tamil.glif
+1545110780.6 zerowidthjoiner.glif
+1545110780.5 zerowidthnonjoiner.glif";
+};
+org.unifiedfontobject.normalizer.modTimes = "version: 0.3.3.dev0
+1545110780.6 fontinfo.plist
+1545110780.6 layercontents.plist
+1545110780.6 metainfo.plist";
+};
+}
+);
+instances = (
+{
+axesValues = (
+);
+name = Regular;
+}
+);
+kerningLTR = {
+};
+metrics = (
+{
+type = ascender;
+},
+{
+type = "cap height";
+},
+{
+type = "x-height";
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "italic angle";
+}
+);
+properties = (
+{
+key = copyrights;
+value = "Copyright (c) 2013–2026 Pathum Egodawatta";
+},
+{
+key = designers;
+value = "Pathum Egodawatta";
+},
+{
+key = designerURL;
+value = mooniak.com;
+},
+{
+key = manufacturers;
+value = mooniak;
+},
+{
+key = manufacturerURL;
+value = "https://github.com/mooniak/amma";
+}
+);
+stems = (
+);
+unitsPerEm = 1000;
+versionMajor = 2;
+versionMinor = 0;
+}

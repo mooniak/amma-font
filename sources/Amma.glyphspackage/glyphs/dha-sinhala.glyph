@@ -1,0 +1,19 @@
+{
+glyphname = "dha-sinhala";
+lastChange = "2018-02-20 19:37:35 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "da-sinhala";
+}
+);
+vertWidth = 0;
+width = 590;
+}
+);
+note = "";
+production = uni0DB0;
+unicode = 3504;
+}

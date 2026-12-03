@@ -1,0 +1,28 @@
+{
+color = (247,230,0,255);
+glyphname = "ooMatra-tamil";
+lastChange = "2018-12-17 07:29:56 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "eMatra-sinhala";
+},
+{
+pos = (821,0);
+ref = "aaMatra-sinhala";
+},
+{
+pos = (1200,100);
+ref = "virama-sinhala";
+}
+);
+vertWidth = 0;
+width = 1345;
+}
+);
+note = "";
+production = uni0BCB;
+unicode = 3019;
+}

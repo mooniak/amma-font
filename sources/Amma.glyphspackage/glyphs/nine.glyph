@@ -1,0 +1,21 @@
+{
+glyphname = nine;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=|six";
+metricRight = "=|six";
+shapes = (
+{
+angle = 180;
+pos = (640,730);
+ref = six;
+}
+);
+vertWidth = 0;
+width = 640;
+}
+);
+note = "";
+unicode = 57;
+}

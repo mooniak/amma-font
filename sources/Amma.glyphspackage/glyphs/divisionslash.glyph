@@ -1,0 +1,25 @@
+{
+glyphname = divisionslash;
+lastChange = "2018-02-20 19:37:35 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(570,733,l),
+(636,679,l),
+(53,-6,l),
+(-12,48,l)
+);
+}
+);
+vertWidth = 0;
+width = 623;
+}
+);
+note = "";
+production = uni2215;
+unicode = 8725;
+}

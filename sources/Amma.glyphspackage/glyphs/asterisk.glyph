@@ -1,0 +1,38 @@
+{
+glyphname = asterisk;
+kernLeft = asterisk;
+kernRight = asterisk;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=hyphen*.7";
+metricRight = "=|";
+shapes = (
+{
+closed = 1;
+nodes = (
+(277,460,l),
+(371,326,l),
+(447,381,l),
+(349,512,l),
+(505,559,l),
+(476,649,l),
+(322,597,l),
+(324,759,l),
+(230,759,l),
+(232,597,l),
+(78,649,l),
+(49,559,l),
+(205,512,l),
+(107,381,l),
+(183,326,l)
+);
+}
+);
+vertWidth = 0;
+width = 554;
+}
+);
+note = "";
+unicode = 42;
+}

@@ -1,0 +1,35 @@
+{
+glyphname = bullet;
+kernLeft = "-";
+kernRight = "-";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=periodcentered*1.1";
+metricRight = "=|";
+shapes = (
+{
+closed = 1;
+nodes = (
+(215,193,o),
+(256,235,o),
+(256,290,cs),
+(256,346,o),
+(215,387,o),
+(159,387,cs),
+(103,387,o),
+(62,346,o),
+(62,290,cs),
+(62,235,o),
+(103,193,o),
+(159,193,cs)
+);
+}
+);
+vertWidth = 0;
+width = 318;
+}
+);
+note = "";
+unicode = 8226;
+}

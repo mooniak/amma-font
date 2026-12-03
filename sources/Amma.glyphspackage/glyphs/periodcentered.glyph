@@ -1,0 +1,22 @@
+{
+glyphname = periodcentered;
+kernLeft = "-";
+kernRight = "-";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=hyphen*.8";
+metricRight = "=|";
+shapes = (
+{
+pos = (-32,225);
+ref = period;
+}
+);
+vertWidth = 0;
+width = 256;
+}
+);
+note = "";
+unicode = 183;
+}

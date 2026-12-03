@@ -1,0 +1,32 @@
+{
+color = 10;
+glyphname = bracketleft;
+kernLeft = I;
+kernRight = bracketin;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+metricLeft = "=bar";
+metricRight = "=|*.5";
+shapes = (
+{
+closed = 1;
+nodes = (
+(409,-110,l),
+(409,-15,l),
+(219,-15,l),
+(219,675,l),
+(409,675,l),
+(409,770,l),
+(114,770,l),
+(114,-110,l)
+);
+}
+);
+vertWidth = 0;
+width = 466;
+}
+);
+note = "";
+unicode = 91;
+}
