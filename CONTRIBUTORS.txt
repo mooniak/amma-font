@@ -9,6 +9,7 @@
 # Names should be added to this file as:
 # Name <email address>
 Pathum Egodawatta
+Sanjaya Ekneligoda (2020 redesign)
 Denzel Rajitha
 Rajitha Madhbhasha
 Lasantha Deepal

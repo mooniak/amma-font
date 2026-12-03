@@ -3,7 +3,8 @@
   "id": "amma",
   "type": "family",
   "designer": [
-    "Pathum Egodawatta"
+    "Pathum Egodawatta",
+    "Sanjaya Ekneligoda"
   ],
   "scripts": [
     "Sinh",
@@ -37,6 +38,9 @@
       "name": "Pathum Egodawatta",
       "email": "pathum@mooniak.com",
       "url": "https://pathumego.com/"
+    },
+    {
+      "name": "Sanjaya Ekneligoda"
     }
   ],
   "maintenance": {

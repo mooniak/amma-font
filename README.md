@@ -55,10 +55,10 @@ License.
 | **Scripts** | Sinhala and Tamil, drawn as one hybrid (no Latin letters; ASCII digits and basic punctuation only) |
 | **Styles** | Regular |
 | **Formats** | TTF, OTF and WOFF2 (`Amma-Regular.*`) |
-| **Glyphs** | 201 (194 mapped to Unicode code points: 80 Sinhala, 72 Tamil) |
+| **Glyphs** | 545 (214 mapped to Unicode code points: 80 Sinhala, 72 Tamil) |
 | **Units per em** | 1000 |
-| **Vertical metrics** | hhea 866 / −380; under review (see the port plan, D3) |
-| **File size** | about 58 KB (TTF), 25 KB (OTF), 27 KB (WOFF2) |
+| **Vertical metrics** | 860 / −348 in hhea, typo and win (the 2020 design's); under review (port plan, D3) |
+| **File size** | about 270 KB (TTF), 80 KB (OTF), 85 KB (WOFF2) |
 | **Source format** | [Glyphs](https://glyphsapp.com/) 3 package (`sources/Amma.glyphspackage`) |
 | **License** | [SIL Open Font License 1.1](OFL.txt) |
 
@@ -68,11 +68,13 @@ License.
 |---|---|
 | Sinhala (U+0D80–0DFF) | 80: all letters, vowel signs, ං ඃ ් and ෴ |
 | Tamil (U+0B80–0BFF) | 72: all letters, vowel signs, digits, numbers and signs |
-| Other | space, no-break space, ZWJ, ZWNJ, dotted circle, digits 0–9, basic punctuation |
+| Other | space, no-break space, ZWJ, ZWNJ, dotted circle, digits 0–9, punctuation, quotes, & @ # $ |
 
-The glyph set is being extended towards the Sinhala and Tamil coverage of
-[Lankaverse Sans](https://github.com/mooniak/lankaverse-sans-font): conjuncts, repaya,
-rakaransaya, yansaya, and the Tamil ு/ூ and ி/ீ consonant forms.
+Beyond the code points, the font draws consonant + al-lakuna forms, the ි/ී and ු/ූ
+forms, rakaransaya, repaya, the Tamil ு/ூ forms, ஸ்ரீ and the traditional ணா னா றா.
+Against the Sinhala and Tamil coverage of
+[Lankaverse Sans](https://github.com/mooniak/lankaverse-sans-font) it has 179 of 238
+Sinhala and 110 of 183 Tamil glyphs.
 [`documentation/glyphset-gap.tsv`](documentation/glyphset-gap.tsv) lists every missing glyph,
 and [`documentation/amma-port-plan.md`](documentation/amma-port-plan.md) explains the order
 of work and how the hybrid design saves drawing.
@@ -85,9 +87,11 @@ every glyph it needs, so each glyph added switches its rules on.
 
 | Script | Feature | Does |
 |---|---|---|
-| Sinhala | `psts` | ා + ් → the ා් form used in ෝ |
-| Tamil | `akhn` | ஸ்ரீ and ஶ்ரீ → the ஸ்ரீ ligature |
-| both | `mark` | al-lakuna / pulli on the dotted circle and on ප |
+| Sinhala | `rphf`, `vatu`, `akhn` | repaya, rakaransaya, conjuncts |
+| Sinhala | `abvs`, `blws`, `psts` | consonant + ි ී ු ූ ් forms, ා් in ෝ |
+| Sinhala | `ss01` | alternate forms where drawn |
+| Tamil | `akhn`, `abvs`, `psts` | ஸ்ரீ, consonant + ு ூ forms, traditional forms |
+| both | `mark`, `abvm` | pulli and ீ on the Tamil letters and the dotted circle |
 
 ## Building the fonts from source
 
@@ -105,7 +109,8 @@ make features               # regenerate the OpenType features (needs lankafea)
 ## Repository layout
 
 - `sources/` — the font source (`Amma.glyphspackage`), build config and lankafea settings
-- `documentation/` — specimens, the port plan, the glyph-set gap list, the rename map
+- `documentation/` — specimens, the port plan, the glyph-set gap list, the rename maps
+  (`rename-map-2020.tsv` for the 2020 source, `rename-map.tsv` for the 2018 one)
   - `website/` — the 2013–2020 project website (keyboard demo, font tester)
   - `archive/` — the 2013 BA submission, the 2014 TypoDay paper and presentation, posters,
     the initial glyph set, the Samaroopi Wachana word list, and the 2015 FontForge build
@@ -117,7 +122,7 @@ make features               # regenerate the OpenType features (needs lankafea)
 The project was started by [Pathum Egodawatta](https://pathumego.com/) in February 2013 as
 the final-year personal project of the BA Graphic Design at the Academy of Design, Colombo,
 under the name *Other Letter*, and presented at TypoDay 2014. It has been maintained under
-Mooniak since.
+Mooniak since. Pathum Egodawatta and Sanjaya Ekneligoda redrew it in 2020.
 
 ### Contributions
 
@@ -140,7 +145,8 @@ The supplementary material and documentation in `documentation/archive/` and
 
 ## Changelog
 
-- **2.000 (dev, 2026-12)** — Moved to the Mooniak workflow: Glyphs package source,
-  LankaGlyphset glyph names, Mooniak metadata, lankafea-generated Sinhala and Tamil
-  features (ෝ, ஸ்ரீ), dotted-circle attachment, CI with canary/dev/release channels.
-  Design unchanged from the 2018 source.
+- **2.000 (dev, 2026-12)** — The 2020 redesign (Pathum Egodawatta, Sanjaya Ekneligoda;
+  from `mooniak/amma-font`) becomes the source: 545 glyphs instead of 202. Moved to the
+  Mooniak workflow: Glyphs package source, LankaGlyphset glyph names, Mooniak metadata,
+  lankafea-generated Sinhala and Tamil features, spacing of the 2020 ligatures finished,
+  Tamil pulli anchors, CI with canary/dev/release channels.

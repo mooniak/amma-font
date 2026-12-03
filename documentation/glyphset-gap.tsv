@@ -1,269 +1,133 @@
-glyph	script	level	text	how	note	drawn_in_2020_source
-usign-sinh.01	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-usign-sinh.02	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-usign-sinh.03	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-uusign-sinh.01	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-uusign-sinh.02	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-uusign-sinh.03	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide	
-repha-sinh	sinh	kernel	ර්‍	draw		sinReph
-kh-sinh	sinh	kernel	ඛ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinKh.halant
-ng-sinh	sinh	kernel	ඞ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinNg.halant
-c-sinh	sinh	kernel	ච්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinC.halant
-ch-sinh	sinh	kernel	ඡ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinCh.halant
-j-sinh	sinh	kernel	ජ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinJ.halant
-jh-sinh	sinh	kernel	ඣ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinJh.halant
-tt-sinh	sinh	kernel	ට්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinTt.halant
-tth-sinh	sinh	kernel	ඨ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinTth.halant
-dd-sinh	sinh	kernel	ඩ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinDd.halant
-ddh-sinh	sinh	kernel	ඪ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinDdh.halant
-nndd-sinh	sinh	kernel	ඬ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinNndd.halant
-th-sinh	sinh	kernel	ථ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinTh.halant
-dh-sinh	sinh	kernel	ධ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinDh.halant
-ph-sinh	sinh	kernel	ඵ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinPh.halant
-b-sinh	sinh	kernel	බ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinB.halant
-m-sinh	sinh	kernel	ම්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinM.halant
-mb-sinh	sinh	kernel	ඹ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinMb.halant
-r-sinh	sinh	kernel	ර්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinR.halant
-v-sinh	sinh	kernel	ව්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinV.halant
-khI-sinh	sinh	kernel	ඛි	component	Amma draws kha as ka: reuse kI-sinh (not needed if that pair attaches by anchor)	sinKhI
-ngI-sinh	sinh	kernel	ඞි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNgI
-cI-sinh	sinh	kernel	චි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinCI
-chI-sinh	sinh	kernel	ඡි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinChI
-jI-sinh	sinh	kernel	ජි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJI
-jhI-sinh	sinh	kernel	ඣි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJhI
-ttI-sinh	sinh	kernel	ටි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinTtI
-tthI-sinh	sinh	kernel	ඨි	component	Amma draws ttha as tta: reuse ttI-sinh (draw that once)	sinTthI
-ddI-sinh	sinh	kernel	ඩි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDdI
-ddhI-sinh	sinh	kernel	ඪි	component	Amma draws ddha as dda: reuse ddI-sinh (draw that once)	sinDdhI
-nnddI-sinh	sinh	kernel	ඬි	component	Amma draws nndda as dda: reuse ddI-sinh (draw that once)	sinNnddI
-thI-sinh	sinh	kernel	ථි	component	Amma draws tha as ta: reuse tI-sinh (not needed if that pair attaches by anchor)	sinThI
-dhI-sinh	sinh	kernel	ධි	component	Amma draws dha as da: reuse dI-sinh (draw that once)	sinDhI
-phI-sinh	sinh	kernel	ඵි	component	Amma draws pha as pa: reuse pI-sinh (not needed if that pair attaches by anchor)	sinPhI
-bI-sinh	sinh	kernel	බි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinBI
-mI-sinh	sinh	kernel	මි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinMI
-mbI-sinh	sinh	kernel	ඹි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinMbI
-rI-sinh	sinh	kernel	රි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinRI
-vI-sinh	sinh	kernel	වි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinVI
-khIi-sinh	sinh	kernel	ඛී	component	Amma draws kha as ka: reuse kIi-sinh (not needed if that pair attaches by anchor)	sinKhIi
-ngIi-sinh	sinh	kernel	ඞී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNgIi
-cIi-sinh	sinh	kernel	චී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinCIi
-chIi-sinh	sinh	kernel	ඡී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinChIi
-jIi-sinh	sinh	kernel	ජී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJIi
-jhIi-sinh	sinh	kernel	ඣී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJhIi
-ttIi-sinh	sinh	kernel	ටී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinTtIi
-tthIi-sinh	sinh	kernel	ඨී	component	Amma draws ttha as tta: reuse ttIi-sinh (draw that once)	sinTthIi
-ddIi-sinh	sinh	kernel	ඩී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDdIi
-ddhIi-sinh	sinh	kernel	ඪී	component	Amma draws ddha as dda: reuse ddIi-sinh (draw that once)	sinDdhIi
-nnddIi-sinh	sinh	kernel	ඬී	component	Amma draws nndda as dda: reuse ddIi-sinh (draw that once)	sinNnddIi
-thIi-sinh	sinh	kernel	ථී	component	Amma draws tha as ta: reuse tIi-sinh (not needed if that pair attaches by anchor)	sinThIi
-dhIi-sinh	sinh	kernel	ධී	component	Amma draws dha as da: reuse dIi-sinh (draw that once)	sinDhIi
-phIi-sinh	sinh	kernel	ඵී	component	Amma draws pha as pa: reuse pIi-sinh (not needed if that pair attaches by anchor)	sinPhIi
-bIi-sinh	sinh	kernel	බී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinBIi
-mIi-sinh	sinh	kernel	මී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinMIi
-mbIi-sinh	sinh	kernel	ඹී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinMbIi
-rIi-sinh	sinh	kernel	රී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinRIi
-vIi-sinh	sinh	kernel	වී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinVIi
-kU-sinh	sinh	kernel	කු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinKU
-gU-sinh	sinh	kernel	ගු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinGU
-nyU-sinh	sinh	kernel	ඤු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNyU
-tU-sinh	sinh	kernel	තු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinTU
-dU-sinh	sinh	kernel	දු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDU
-ndU-sinh	sinh	kernel	ඳු	component	Amma draws nda as da: reuse dU-sinh (draw that once)	sinNdU
-bhU-sinh	sinh	kernel	භු	component	Amma draws bha as ba: reuse bU-sinh (not needed if that pair attaches by anchor)	sinBhU
-rU-sinh	sinh	kernel	රු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinRU
-lU-sinh	sinh	kernel	ලු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinLU
-shU-sinh	sinh	kernel	ශු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinShU
-llU-sinh	sinh	kernel	ළු	component	Amma draws lla as la: reuse lU-sinh (draw that once)	sinLlU
-kUu-sinh	sinh	kernel	කූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinKUu
-gUu-sinh	sinh	kernel	ගූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinGUu
-nyUu-sinh	sinh	kernel	ඤූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNyUu
-tUu-sinh	sinh	kernel	තූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinTUu
-dUu-sinh	sinh	kernel	දූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDUu
-ndUu-sinh	sinh	kernel	ඳූ	component	Amma draws nda as da: reuse dUu-sinh (draw that once)	sinNdUu
-bhUu-sinh	sinh	kernel	භූ	component	Amma draws bha as ba: reuse bUu-sinh (not needed if that pair attaches by anchor)	sinBhUu
-rUu-sinh	sinh	kernel	රූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinRUu
-lUu-sinh	sinh	kernel	ලූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinLUu
-shUu-sinh	sinh	kernel	ශූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinShUu
-llUu-sinh	sinh	kernel	ළූ	component	Amma draws lla as la: reuse lUu-sinh (draw that once)	sinLlUu
-rAe-sinh	sinh	kernel	රැ	draw		sinRAe
-rAae-sinh	sinh	kernel	රෑ	draw		sinRAae
-nyRa-sinh	sinh	kernel	ඤ්‍ර	draw		
-dRa-sinh	sinh	kernel	ද්‍ර	draw		
-nDRa-sinh	sinh	kernel	න්‍ද්‍ර	draw		
-kSsa-sinh	sinh	core	ක්‍ෂ	component	Amma's ka-sinh and ssa-sinh are the Tamil ka/ssa shapes: share the க்ஷ drawing (kSsa-taml)	
-nyj-sinh	sinh	core	ඦ්	draw	consonant + al-lakuna form (draw, or attach ් by an alSign anchor)	sinNdj.halant
-nyjI-sinh	sinh	core	ඦි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNdjI
-nyjIi-sinh	sinh	core	ඦී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinNdjIi
-jnyU-sinh	sinh	core	ඥු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJnyU
-jnyUu-sinh	sinh	core	ඥූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinJnyUu
-kVa-sinh	sinh	plus	ක්‍ව	draw		
-tVa-sinh	sinh	plus	ත්‍ව	draw		
-tTha-sinh	sinh	plus	ත්‍ථ	draw		
-nDa-sinh	sinh	plus	න්‍ද	draw		
-nDha-sinh	sinh	plus	න්‍ධ	draw		
-nTha-sinh	sinh	plus	න්‍ථ	draw		
-gDha-sinh	sinh	derived	ග්‍ධ	draw		
-dDha-sinh	sinh	derived	ද්‍ධ	draw		
-kV-sinh	sinh	plus	ක්‍ව්	draw		
-tV-sinh	sinh	derived	ත්‍ව්	draw		
-tTh-sinh	sinh	derived	ත්‍ථ්	draw		
-nDh-sinh	sinh	derived	න්‍ධ්	draw		
-nV-sinh	sinh	derived	න්‍ව්	draw		
-nTh-sinh	sinh	derived	න්‍ථ්	draw		
-gDh-sinh	sinh	derived	ග්‍ධ්	draw		
-dV-sinh	sinh	derived	ද්‍ව්	draw		
-dDh-sinh	sinh	derived	ද්‍ධ්	draw		
-ttTth-sinh	sinh	derived	ට්‍ඨ්	draw		
-nyC-sinh	sinh	derived	ඤ්‍ච්	draw		
-nnI-sinh	sinh	derived	ණි	component	Amma draws nna as na: reuse nI-sinh (not needed if that pair attaches by anchor)	sinNnI
-dI-sinh	sinh	derived	දි	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDI
-kVI-sinh	sinh	plus	ක්‍වි	draw		
-tVI-sinh	sinh	plus	ත්‍වි	draw		
-tThI-sinh	sinh	plus	ත්‍ථි	draw		sinTThI
-nDhI-sinh	sinh	plus	න්‍ධි	draw		
-nVI-sinh	sinh	derived	න්‍වි	draw		
-nThI-sinh	sinh	plus	න්‍ථි	draw		
-gDhI-sinh	sinh	derived	ග්‍ධි	draw		
-dVI-sinh	sinh	derived	ද්‍වි	draw		sinDVI
-dDhI-sinh	sinh	derived	ද්‍ධි	draw		sinDDhI
-ttTthI-sinh	sinh	derived	ට්‍ඨි	draw		
-nyCI-sinh	sinh	derived	ඤ්‍චි	draw		
-nnIi-sinh	sinh	derived	ණී	component	Amma draws nna as na: reuse nIi-sinh (not needed if that pair attaches by anchor)	sinNnIi
-dIi-sinh	sinh	derived	දී	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinDIi
-kVIi-sinh	sinh	plus	ක්‍වී	draw		
-tVIi-sinh	sinh	plus	ත්‍වී	draw		
-tThIi-sinh	sinh	plus	ත්‍ථී	draw		
-nDhIi-sinh	sinh	plus	න්‍ධී	draw		
-nVIi-sinh	sinh	derived	න්‍වී	draw		
-nThIi-sinh	sinh	plus	න්‍ථී	draw		
-gDhIi-sinh	sinh	derived	ග්‍ධී	draw		
-dVIi-sinh	sinh	derived	ද්‍වී	draw		sinDVIi
-dDhIi-sinh	sinh	derived	ද්‍ධී	draw		sinDDhIi
-ttTthIi-sinh	sinh	derived	ට්‍ඨී	draw		
-nyCIi-sinh	sinh	derived	ඤ්‍චී	draw		
-nngU-sinh	sinh	derived	ඟු	component	Amma draws nnga as ga: reuse gU-sinh (draw that once)	sinNngU
-nU-sinh	sinh	derived	නු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hU-sinh	sinh	derived	හු	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinHU
-nDU-sinh	sinh	derived	න්‍දු	draw		
-nngUu-sinh	sinh	derived	ඟූ	component	Amma draws nnga as ga: reuse gUu-sinh (draw that once)	sinNngUu
-nUu-sinh	sinh	derived	නූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hUu-sinh	sinh	derived	හූ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	sinHUu
-nDUu-sinh	sinh	derived	න්‍දූ	draw		
-jnyRa-sinh	sinh	derived	ඥ්‍ර	draw		
-ndRa-sinh	sinh	derived	ඳ්‍ර	component	Amma draws nda as da: reuse dRa-sinh (draw that once)	
-phRa-sinh	sinh	derived	ඵ්‍ර	component	Amma draws pha as pa: reuse pRa-sinh (not needed if that pair attaches by anchor)	
-llRa-sinh	sinh	derived	ළ්‍ර	component	Amma draws lla as la: reuse lRa-sinh (not needed if that pair attaches by anchor)	
-nVa-sinh	sinh	pro	න්‍ව	draw		
-dVa-sinh	sinh	pro	ද්‍ව	draw		
-ttTtha-sinh	sinh	pro	ට්‍ඨ	draw		
-nyCa-sinh	sinh	pro	ඤ්‍ච	draw		
-touch-sinh	sinh			draw		
-ha-taml.alt	taml	kernel	ஹ	draw	optional (Tamil Pro / Lankaverse style alternate)	
-kSsa-taml.alt	taml	kernel	க்ஷ	draw	optional (Tamil Pro / Lankaverse style alternate)	
-ra-taml.alt	taml	kernel	ர	draw	optional (Tamil Pro / Lankaverse style alternate)	
-aisign-taml.traditional	taml	kernel	ை	draw	optional (Tamil Pro / Lankaverse style alternate)	
-cU-taml	taml	kernel	சு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taCU
-cUu-taml	taml	kernel	சூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taCUu
-kSsa-taml	taml	kernel	க்ஷ	component	kSs-taml (க்ஷ்) without its pulli; unlocks kSs/kSsI/kSsIi-taml (drawn, unreachable today)	taKSsa
-kU-taml	taml	kernel	கு	draw	ka-taml is the ka-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taKU
-kUu-taml	taml	kernel	கூ	draw	ka-taml is the ka-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taKUu
-zhU-taml	taml	kernel	ழு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taLllU
-zhUu-taml	taml	kernel	ழூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taLllUu
-llU-taml	taml	kernel	ளு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taLlU
-llUu-taml	taml	kernel	ளூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taLlUu
-lU-taml	taml	kernel	லு	draw	la-taml is the la-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taLU
-lUu-taml	taml	kernel	லூ	draw	la-taml is the la-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taLUu
-mU-taml	taml	kernel	மு	draw	ma-taml is the ma-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taMU
-mUu-taml	taml	kernel	மூ	draw	ma-taml is the ma-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taMUu
-ngU-taml	taml	kernel	ஙு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-ngUu-taml	taml	kernel	ஙூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNgUu
-nnnU-taml	taml	kernel	னு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNnnU
-nnnUu-taml	taml	kernel	னூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNnnUu
-nnU-taml	taml	kernel	ணு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNnU
-nnUu-taml	taml	kernel	ணூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNnUu
-nU-taml	taml	kernel	நு	draw	na-taml is the na-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taNU
-nUu-taml	taml	kernel	நூ	draw	na-taml is the na-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taNUu
-nyU-taml	taml	kernel	ஞு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNyU
-nyUu-taml	taml	kernel	ஞூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taNyUu
-pU-taml	taml	kernel	பு	draw	pa-taml is the pa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-pUu-taml	taml	kernel	பூ	draw	pa-taml is the pa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taPUu
-rrU-taml	taml	kernel	று	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taRrU
-rrUu-taml	taml	kernel	றூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	taRrUu
-rU-taml	taml	kernel	ரு	draw	ra-taml is the ra-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taRU
-rUu-taml	taml	kernel	ரூ	draw	ra-taml is the ra-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taRUu
-shree-taml	taml	kernel	ஸ்ரீ	have	Amma has shree-taml; ஸ்ரீ and ஶ்ரீ both reach it (akhn)	taShree
-ttI-taml	taml	kernel	டி	component	ி is the Sinhala ි glyph in Amma: ttI-taml = ttI-sinh shape (draw once for both scripts)	taTtI
-ttIi-taml	taml	kernel	டீ	draw	tta-taml is the tta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taTtIi
-ttU-taml	taml	kernel	டு	draw	tta-taml is the tta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taTtU
-ttUu-taml	taml	kernel	டூ	draw	tta-taml is the tta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taTtUu
-tU-taml	taml	kernel	து	draw	ta-taml is the ta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taTU
-tUu-taml	taml	kernel	தூ	draw	ta-taml is the ta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taTUu
-vU-taml	taml	kernel	வு	draw	va-taml is the va-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-vUu-taml	taml	kernel	வூ	draw	va-taml is the va-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taVUu
-yU-taml	taml	kernel	யு	draw	ya-taml is the ya-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-yUu-taml	taml	kernel	யூ	draw	ya-taml is the ya-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	taYUu
-cI-taml	taml	core	சி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hI-taml	taml	core	ஹி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hU-taml	taml	core	ஹு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hUu-taml	taml	core	ஹூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-jI-taml	taml	core	ஜி	component	ி is the Sinhala ි glyph in Amma: jI-taml = jI-sinh shape (draw once for both scripts)	
-jU-taml	taml	core	ஜு	draw	ja-taml is the ja-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-jUu-taml	taml	core	ஜூ	draw	ja-taml is the ja-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-kI-taml	taml	core	கி	component	ி is the Sinhala ි glyph in Amma: kI-taml = kI-sinh shape (draw once for both scripts)	
-kSsU-taml	taml	core	க்ஷு	draw		
-kSsUu-taml	taml	core	க்ஷூ	draw		
-lI-taml	taml	core	லி	component	ி is the Sinhala ි glyph in Amma: lI-taml = lI-sinh shape (draw once for both scripts)	
-lIi-taml	taml	core	லீ	draw	la-taml is the la-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-zhI-taml	taml	core	ழி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-mI-taml	taml	core	மி	component	ி is the Sinhala ි glyph in Amma: mI-taml = mI-sinh shape (draw once for both scripts)	
-ngI-taml	taml	core	ஙி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nI-taml	taml	core	நி	component	ி is the Sinhala ි glyph in Amma: nI-taml = nI-sinh shape (draw once for both scripts)	
-nyI-taml	taml	core	ஞி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-pI-taml	taml	core	பி	component	ி is the Sinhala ි glyph in Amma: pI-taml = pI-sinh shape (draw once for both scripts)	
-rrI-taml	taml	core	றி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-shI-taml	taml	core	ஶி	component	ி is the Sinhala ි glyph in Amma: shI-taml = shI-sinh shape (draw once for both scripts)	
-sI-taml	taml	core	ஸி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-sIi-taml	taml	core	ஸீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-ssI-taml	taml	core	ஷி	component	ி is the Sinhala ි glyph in Amma: ssI-taml = ssI-sinh shape (draw once for both scripts)	
-ssU-taml	taml	core	ஷு	draw	ssa-taml is the ssa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-ssUu-taml	taml	core	ஷூ	draw	ssa-taml is the ssa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-sU-taml	taml	core	ஸு	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-sUu-taml	taml	core	ஸூ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-tI-taml	taml	core	தி	component	ி is the Sinhala ි glyph in Amma: tI-taml = tI-sinh shape (draw once for both scripts)	
-vI-taml	taml	core	வி	component	ி is the Sinhala ි glyph in Amma: vI-taml = vI-sinh shape (draw once for both scripts)	
-yI-taml	taml	core	யி	component	ி is the Sinhala ි glyph in Amma: yI-taml = yI-sinh shape (draw once for both scripts)	
-rI-taml.alt	taml	derived	ரி	component	ி is the Sinhala ි glyph in Amma: rI-taml = rI-sinh shape (draw once for both scripts); optional (Tamil Pro / Lankaverse style alternate)	
-rIi-taml.alt	taml	derived	ரீ	draw	ra-taml is the ra-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide; optional (Tamil Pro / Lankaverse style alternate)	
-cIi-taml	taml	derived	சீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-hIi-taml	taml	derived	ஹீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-jIi-taml	taml	derived	ஜீ	draw	ja-taml is the ja-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-kIi-taml	taml	derived	கீ	draw	ka-taml is the ka-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-llI-taml	taml	derived	ளி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-llIi-taml	taml	derived	ளீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-zhIi-taml	taml	derived	ழீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-mIi-taml	taml	derived	மீ	draw	ma-taml is the ma-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-ngIi-taml	taml	derived	ஙீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nIi-taml	taml	derived	நீ	draw	na-taml is the na-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-nnI-taml	taml	derived	ணி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nnIi-taml	taml	derived	ணீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nnnI-taml	taml	derived	னி	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nnnIi-taml	taml	derived	னீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-nyIi-taml	taml	derived	ஞீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-pIi-taml	taml	derived	பீ	draw	pa-taml is the pa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-rI-taml	taml	derived	ரி	component	ி is the Sinhala ි glyph in Amma: rI-taml = rI-sinh shape (draw once for both scripts)	
-rIi-taml	taml	derived	ரீ	draw	ra-taml is the ra-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-rrIi-taml	taml	derived	றீ	draw	or attach the sign by anchor (no ligature) if the shapes don't collide	
-shIi-taml	taml	derived	ஶீ	draw	sha-taml is the sha-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-shU-taml	taml	derived	ஶு	draw	sha-taml is the sha-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-shUu-taml	taml	derived	ஶூ	draw	sha-taml is the sha-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-ssIi-taml	taml	derived	ஷீ	draw	ssa-taml is the ssa-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-tIi-taml	taml	derived	தீ	draw	ta-taml is the ta-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-vIi-taml	taml	derived	வீ	draw	va-taml is the va-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-yIi-taml	taml	derived	யீ	draw	ya-taml is the ya-sinh shape; or attach the sign by anchor (no ligature) if the shapes don't collide	
-lAi-taml.traditional	taml	pro	லை	draw	optional (Tamil Pro / Lankaverse style alternate)	
-llAi-taml.traditional	taml	pro	ளை	draw	optional (Tamil Pro / Lankaverse style alternate)	
-nnAa-taml.traditional	taml	pro	ணா	draw	optional (Tamil Pro / Lankaverse style alternate)	taNnAa.alt
-nnAi-taml.traditional	taml	pro	ணை	draw	optional (Tamil Pro / Lankaverse style alternate)	
-nnnAa-taml.traditional	taml	pro	னா	draw	optional (Tamil Pro / Lankaverse style alternate)	taNnnAa.alt
-nnnAi-taml.traditional	taml	pro	னை	draw	optional (Tamil Pro / Lankaverse style alternate)	
-rrAa-taml.traditional	taml	pro	றா	draw	optional (Tamil Pro / Lankaverse style alternate)	taRrAa.alt
+glyph	script	level	text	how	note
+dRa-sinh	sinh	kernel	ද්‍ර	draw	
+nDRa-sinh	sinh	kernel	න්‍ද්‍ර	draw	
+nyRa-sinh	sinh	kernel	ඤ්‍ර	draw	
+usign-sinh.01	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+usign-sinh.02	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+usign-sinh.03	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+uusign-sinh.01	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+uusign-sinh.02	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+uusign-sinh.03	sinh	kernel	ූ	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
+kSsa-sinh	sinh	core	ක්‍ෂ	component	Amma's ka/ssa are the Tamil shapes: share kSsa-taml once drawn
+dDh-sinh	sinh	derived	ද්‍ධ්	draw	
+dDha-sinh	sinh	derived	ද්‍ධ	draw	
+dV-sinh	sinh	derived	ද්‍ව්	draw	
+gDh-sinh	sinh	derived	ග්‍ධ්	draw	
+gDhI-sinh	sinh	derived	ග්‍ධි	draw	
+gDhIi-sinh	sinh	derived	ග්‍ධී	draw	
+gDha-sinh	sinh	derived	ග්‍ධ	draw	
+jnyRa-sinh	sinh	derived	ඥ්‍ර	draw	
+kV-sinh	sinh	plus	ක්‍ව්	draw	
+kVI-sinh	sinh	plus	ක්‍වි	draw	
+kVIi-sinh	sinh	plus	ක්‍වී	draw	
+kVa-sinh	sinh	plus	ක්‍ව	draw	
+llRa-sinh	sinh	derived	ළ්‍ර	draw	
+nDU-sinh	sinh	derived	න්‍දු	draw	
+nDUu-sinh	sinh	derived	න්‍දූ	draw	
+nDa-sinh	sinh	plus	න්‍ද	draw	
+nDh-sinh	sinh	derived	න්‍ධ්	draw	
+nDhI-sinh	sinh	plus	න්‍ධි	draw	
+nDhIi-sinh	sinh	plus	න්‍ධී	draw	
+nDha-sinh	sinh	plus	න්‍ධ	draw	
+nTh-sinh	sinh	derived	න්‍ථ්	draw	
+nThI-sinh	sinh	plus	න්‍ථි	draw	
+nThIi-sinh	sinh	plus	න්‍ථී	draw	
+nTha-sinh	sinh	plus	න්‍ථ	draw	
+nU-sinh	sinh	derived	නු	draw	or let the sign attach by anchor if the shapes don't collide
+nUu-sinh	sinh	derived	නූ	draw	or let the sign attach by anchor if the shapes don't collide
+nV-sinh	sinh	derived	න්‍ව්	draw	
+nVI-sinh	sinh	derived	න්‍වි	draw	
+nVIi-sinh	sinh	derived	න්‍වී	draw	
+ndRa-sinh	sinh	derived	ඳ්‍ර	draw	
+nyC-sinh	sinh	derived	ඤ්‍ච්	draw	
+nyCI-sinh	sinh	derived	ඤ්‍චි	draw	
+nyCIi-sinh	sinh	derived	ඤ්‍චී	draw	
+phRa-sinh	sinh	derived	ඵ්‍ර	draw	
+tTh-sinh	sinh	derived	ත්‍ථ්	draw	
+tThIi-sinh	sinh	plus	ත්‍ථී	draw	
+tTha-sinh	sinh	plus	ත්‍ථ	draw	
+tV-sinh	sinh	derived	ත්‍ව්	draw	
+tVI-sinh	sinh	plus	ත්‍වි	draw	
+tVIi-sinh	sinh	plus	ත්‍වී	draw	
+tVa-sinh	sinh	plus	ත්‍ව	draw	
+ttTth-sinh	sinh	derived	ට්‍ඨ්	draw	
+ttTthI-sinh	sinh	derived	ට්‍ඨි	draw	
+ttTthIi-sinh	sinh	derived	ට්‍ඨී	draw	
+dVa-sinh	sinh	pro	ද්‍ව	draw	
+nVa-sinh	sinh	pro	න්‍ව	draw	
+nyCa-sinh	sinh	pro	ඤ්‍ච	draw	
+touch-sinh	sinh			draw	consonant + al-lakuna form (draw, or let ් attach by anchor)
+ttTtha-sinh	sinh	pro	ට්‍ඨ	draw	
+aisign-taml.traditional	taml	kernel	ை	draw	optional (Pro / Lankaverse style alternate)
+ha-taml.alt	taml	kernel	ஹ	draw	optional (Pro / Lankaverse style alternate)
+kSsa-taml	taml	kernel	க்ஷ	draw	kSsa-taml.draft (2020) has only the half க: finish it
+kSsa-taml.alt	taml	kernel	க்ஷ	draw	optional (Pro / Lankaverse style alternate)
+ngU-taml	taml	kernel	ஙு	draw	
+pU-taml	taml	kernel	பு	draw	
+ra-taml.alt	taml	kernel	ர	draw	optional (Pro / Lankaverse style alternate)
+vU-taml	taml	kernel	வு	draw	
+yU-taml	taml	kernel	யு	draw	
+cI-taml	taml	core	சி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+hI-taml	taml	core	ஹி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+hU-taml	taml	core	ஹு	draw	
+hUu-taml	taml	core	ஹூ	draw	
+jI-taml	taml	core	ஜி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+jU-taml	taml	core	ஜு	draw	
+jUu-taml	taml	core	ஜூ	draw	
+kI-taml	taml	core	கி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+kSsI-taml	taml	core	க்ஷி	draw	
+kSsU-taml	taml	core	க்ஷு	draw	
+kSsUu-taml	taml	core	க்ஷூ	draw	
+lI-taml	taml	core	லி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+lIi-taml	taml	core	லீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+mI-taml	taml	core	மி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nI-taml	taml	core	நி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+ngI-taml	taml	core	ஙி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nyI-taml	taml	core	ஞி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+pI-taml	taml	core	பி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+rrI-taml	taml	core	றி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+sI-taml	taml	core	ஸி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+sIi-taml	taml	core	ஸீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+sU-taml	taml	core	ஸு	draw	
+sUu-taml	taml	core	ஸூ	draw	
+shI-taml	taml	core	ஶி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+ssI-taml	taml	core	ஷி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+ssU-taml	taml	core	ஷு	draw	
+ssUu-taml	taml	core	ஷூ	draw	
+tI-taml	taml	core	தி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+vI-taml	taml	core	வி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+yI-taml	taml	core	யி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+zhI-taml	taml	core	ழி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+cIi-taml	taml	derived	சீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+hIi-taml	taml	derived	ஹீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+jIi-taml	taml	derived	ஜீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+kIi-taml	taml	derived	கீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+kSsIi-taml	taml	derived	க்ஷீ	draw	
+llI-taml	taml	derived	ளி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+llIi-taml	taml	derived	ளீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+mIi-taml	taml	derived	மீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nIi-taml	taml	derived	நீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+ngIi-taml	taml	derived	ஙீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nnI-taml	taml	derived	ணி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nnIi-taml	taml	derived	ணீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nnnI-taml	taml	derived	னி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nnnIi-taml	taml	derived	னீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+nyIi-taml	taml	derived	ஞீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+pIi-taml	taml	derived	பீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+rI-taml	taml	derived	ரி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+rI-taml.alt	taml	derived	ரி	draw	or the shape-group alternate (isign-taml.<group>); 2020 has unwired isign-taml.alt1–8; optional (Pro / Lankaverse style alternate)
+rIi-taml	taml	derived	ரீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+rIi-taml.alt	taml	derived	ரீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8; optional (Pro / Lankaverse style alternate)
+rrIi-taml	taml	derived	றீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+shIi-taml	taml	derived	ஶீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+shU-taml	taml	derived	ஶு	draw	
+shUu-taml	taml	derived	ஶூ	draw	
+ssIi-taml	taml	derived	ஷீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+tIi-taml	taml	derived	தீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+vIi-taml	taml	derived	வீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+yIi-taml	taml	derived	யீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+zhIi-taml	taml	derived	ழீ	draw	or the shape-group alternate (iisign-taml.<group>); 2020 has unwired isign-taml.alt1–8
+lAi-taml.traditional	taml	pro	லை	draw	optional (Pro / Lankaverse style alternate)
+llAi-taml.traditional	taml	pro	ளை	draw	optional (Pro / Lankaverse style alternate)
+nnAi-taml.traditional	taml	pro	ணை	draw	optional (Pro / Lankaverse style alternate)
+nnnAi-taml.traditional	taml	pro	னை	draw	optional (Pro / Lankaverse style alternate)
