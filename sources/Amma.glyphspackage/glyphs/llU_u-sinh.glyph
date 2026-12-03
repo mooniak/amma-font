@@ -1,0 +1,120 @@
+{
+color = 5;
+glyphname = "llUu-sinh";
+lastChange = "2020-06-04 11:43:56 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(579,308,l),
+(579,331,l),
+(824,331,l),
+(824,310,l),
+(700,218,l),
+(847,218,l),
+(847,196,l),
+(802,164,o),
+(736,94,o),
+(736,13,cs),
+(736,-72,o),
+(793,-104,o),
+(880,-104,c),
+(880,-128,l),
+(856,-139,o),
+(829,-145,o),
+(805,-145,cs),
+(716,-145,o),
+(669,-89,o),
+(669,-12,cs),
+(669,76,o),
+(748,151,o),
+(811,194,c),
+(651,194,l),
+(651,213,l),
+(781,308,l)
+);
+},
+{
+ref = "llU-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1057;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "llU-sinh";
+},
+{
+pos = (748,0);
+ref = "aaesign-sinh";
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -145;
+width = 41;
+},
+{
+position = -23;
+width = 105;
+},
+{
+position = 194;
+width = 24;
+},
+{
+position = 270;
+width = 87;
+},
+{
+position = 308;
+width = 23;
+},
+{
+position = 429;
+width = 73;
+},
+{
+position = 549;
+width = 85;
+}
+);
+vhints = (
+{
+position = -24;
+width = 74;
+},
+{
+position = 56;
+width = 105;
+},
+{
+position = 302;
+width = 89;
+},
+{
+position = 570;
+width = 108;
+},
+{
+position = 669;
+width = 67;
+}
+);
+};
+};
+vertWidth = 0;
+width = 1057;
+}
+);
+note = "";
+}

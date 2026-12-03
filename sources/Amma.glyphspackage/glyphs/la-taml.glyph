@@ -1,9 +1,15 @@
 {
-color = (247,230,0,255);
+color = 5;
 glyphname = "la-taml";
-lastChange = "2018-12-17 06:01:13 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (354,446);
+}
+);
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
@@ -11,7 +17,7 @@ ref = "la-sinh";
 }
 );
 vertWidth = 0;
-width = 1383;
+width = 1372;
 }
 );
 note = "";

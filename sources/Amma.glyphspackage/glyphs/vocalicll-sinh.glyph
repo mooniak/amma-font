@@ -1,20 +1,36 @@
 {
+color = 5;
 glyphname = "vocalicll-sinh";
-lastChange = "2018-02-20 19:37:35 +0000";
+lastChange = "2020-06-07 06:59:41 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+pos = (770,0);
+ref = "vocaliclsign-sinh";
+},
+{
+ref = "vocalicl-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1582;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
 ref = "vocalicl-sinh";
 },
 {
-pos = (1246,0);
+pos = (1255,0);
 ref = "vocaliclsign-sinh";
 }
 );
 vertWidth = 0;
-width = 1986;
+width = 1582;
 }
 );
 note = "";

@@ -1,0 +1,131 @@
+{
+glyphname = "nng-sinh";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(540,378,l),
+(540,665,l),
+(593,624,o),
+(687,619,o),
+(687,529,cs),
+(687,486,o),
+(652,457,o),
+(610,457,cs),
+(595,457,o),
+(581,460,o),
+(566,467,c),
+(566,361,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(566,491,l),
+(575,486,o),
+(586,484,o),
+(599,484,cs),
+(636,484,o),
+(650,509,o),
+(650,532,cs),
+(650,573,o),
+(612,593,o),
+(566,623,c)
+);
+},
+{
+ref = "nnga-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 731;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(540,378,l),
+(540,665,l),
+(593,624,o),
+(687,619,o),
+(687,529,cs),
+(687,486,o),
+(652,457,o),
+(610,457,cs),
+(595,457,o),
+(581,460,o),
+(566,467,c),
+(566,361,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(566,491,l),
+(575,486,o),
+(586,484,o),
+(599,484,cs),
+(636,484,o),
+(650,509,o),
+(650,532,cs),
+(650,573,o),
+(612,593,o),
+(566,623,c)
+);
+},
+{
+ref = "nnga-sinh";
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -4;
+width = 103;
+},
+{
+position = -3;
+width = 85;
+},
+{
+position = 457;
+width = 27;
+},
+{
+position = 533;
+width = 102;
+}
+);
+vhints = (
+{
+position = 49;
+width = 90;
+},
+{
+position = 540;
+width = 26;
+},
+{
+position = 650;
+width = 37;
+},
+{
+position = 903;
+width = 92;
+}
+);
+};
+};
+vertWidth = 0;
+width = 731;
+}
+);
+note = "";
+}

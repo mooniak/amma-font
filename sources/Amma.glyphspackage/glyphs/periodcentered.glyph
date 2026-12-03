@@ -1,20 +1,54 @@
 {
 glyphname = periodcentered;
-kernLeft = "-";
-kernRight = "-";
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=hyphen*.8";
-metricRight = "=|";
+background = {
 shapes = (
 {
-pos = (-32,225);
-ref = period;
+closed = 1;
+nodes = (
+(158,196,o),
+(195,224,o),
+(195,278,cs),
+(195,331,o),
+(158,358,o),
+(121,358,cs),
+(84,358,o),
+(47,331,o),
+(47,278,cs),
+(47,224,o),
+(83,196,o),
+(121,196,cs)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 242;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(83,196,o),
+(121,196,cs),
+(158,196,o),
+(195,224,o),
+(195,278,cs),
+(195,331,o),
+(158,358,o),
+(121,358,cs),
+(84,358,o),
+(47,331,o),
+(47,278,cs),
+(47,224,o)
+);
 }
 );
 vertWidth = 0;
-width = 256;
+width = 242;
 }
 );
 note = "";

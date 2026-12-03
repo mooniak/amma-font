@@ -1,7 +1,7 @@
 {
-color = (247,230,0,255);
+color = 1;
 glyphname = "ai-sinh";
-lastChange = "2018-12-17 06:00:12 +0000";
+lastChange = "2020-06-04 11:27:13 +0000";
 layers = (
 {
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
@@ -10,12 +10,100 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (821,0);
+pos = (646,0);
 ref = "e-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -10;
+width = 96;
+},
+{
+position = -7;
+width = 105;
+},
+{
+position = 0;
+width = 69;
+},
+{
+position = 162;
+width = 31;
+},
+{
+position = 285;
+width = 29;
+},
+{
+position = 302;
+width = 129;
+},
+{
+position = 320;
+width = 106;
+},
+{
+position = 372;
+width = 98;
+},
+{
+position = 395;
+width = 27;
+}
+);
+vhints = (
+{
+position = 32;
+width = 42;
+},
+{
+position = 198;
+width = 32;
+},
+{
+position = 338;
+width = 32;
+},
+{
+position = 444;
+width = 35;
+},
+{
+position = 542;
+width = 28;
+},
+{
+position = 661;
+width = 104;
+},
+{
+position = 970;
+width = 107;
+},
+{
+position = 1180;
+width = 97;
+},
+{
+position = 1327;
+width = 101;
+},
+{
+position = 1493;
+width = 98;
+},
+{
+position = 1670;
+width = 99;
+}
+);
+};
+};
 vertWidth = 0;
-width = 2019;
+width = 1857;
 }
 );
 note = "";

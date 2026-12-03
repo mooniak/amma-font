@@ -1,0 +1,113 @@
+{
+glyphname = "cU-taml";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(357,215,l),
+(625,215,l),
+(625,185,l),
+(530,185,l),
+(530,0,l),
+(459,0,l),
+(459,185,l),
+(357,185,l)
+);
+},
+{
+ref = "ca-taml";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 634;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(357,215,l),
+(625,215,l),
+(625,185,l),
+(530,185,l),
+(530,0,l),
+(459,0,l),
+(459,185,l),
+(357,185,l)
+);
+},
+{
+ref = "ca-taml";
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 0;
+width = 21;
+},
+{
+position = 1;
+width = 92;
+},
+{
+position = 185;
+width = 30;
+},
+{
+position = 300;
+width = 72;
+},
+{
+position = 300;
+width = 80;
+},
+{
+position = 426;
+width = 80;
+},
+{
+position = 506;
+width = 83;
+},
+{
+position = 657;
+width = 90;
+}
+);
+vhints = (
+{
+position = 108;
+width = 87;
+},
+{
+position = 229;
+width = 87;
+},
+{
+position = 335;
+width = 81;
+},
+{
+position = 459;
+width = 71;
+},
+{
+position = 568;
+width = 10;
+}
+);
+};
+};
+vertWidth = 0;
+width = 634;
+}
+);
+note = "";
+}

@@ -1,50 +1,36 @@
 {
 glyphname = colon;
-kernLeft = o;
-kernRight = o;
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=H*1.3";
-metricRight = "=|";
+background = {
 shapes = (
 {
-closed = 1;
-nodes = (
-(220,386,o),
-(248,414,o),
-(248,458,cs),
-(248,502,o),
-(220,530,o),
-(176,530,cs),
-(132,530,o),
-(104,502,o),
-(104,458,cs),
-(104,414,o),
-(132,386,o),
-(176,386,cs)
-);
+pos = (4,278);
+ref = period;
 },
 {
-closed = 1;
-nodes = (
-(220,-10,o),
-(248,18,o),
-(248,62,cs),
-(248,106,o),
-(220,134,o),
-(176,134,cs),
-(132,134,o),
-(104,106,o),
-(104,62,cs),
-(104,18,o),
-(132,-10,o),
-(176,-10,cs)
+pos = (4,0);
+ref = period;
+}
 );
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 237;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+pos = (4,278);
+ref = period;
+},
+{
+pos = (4,0);
+ref = period;
 }
 );
 vertWidth = 0;
-width = 352;
+width = 237;
 }
 );
 note = "";

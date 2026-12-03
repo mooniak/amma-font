@@ -1,0 +1,40 @@
+{
+glyphname = slash;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(307,725,l),
+(19,-70,l),
+(114,-70,l),
+(400,725,l)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 409;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(307,725,l),
+(19,-70,l),
+(114,-70,l),
+(400,725,l)
+);
+}
+);
+vertWidth = 0;
+width = 409;
+}
+);
+note = "";
+unicode = 47;
+}

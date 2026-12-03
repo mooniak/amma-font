@@ -1,0 +1,67 @@
+{
+glyphname = guillemetleft;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(248,413,l),
+(176,465,l),
+(34,264,l),
+(173,62,l),
+(246,115,l),
+(144,265,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(458,413,l),
+(386,465,l),
+(236,264,l),
+(383,62,l),
+(456,115,l),
+(346,265,l)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 508;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(248,413,l),
+(176,465,l),
+(34,264,l),
+(173,62,l),
+(246,115,l),
+(144,265,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(458,413,l),
+(386,465,l),
+(236,264,l),
+(383,62,l),
+(456,115,l),
+(346,265,l)
+);
+}
+);
+vertWidth = 0;
+width = 508;
+}
+);
+note = "";
+production = guillemotleft;
+unicode = 171;
+}

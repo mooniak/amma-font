@@ -1,33 +1,54 @@
 {
 glyphname = period;
-kernLeft = .;
-kernRight = .;
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=I";
-metricRight = "=|";
+background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(204,-10,o),
-(232,18,o),
-(232,62,cs),
-(232,106,o),
-(204,134,o),
-(160,134,cs),
-(116,134,o),
-(88,106,o),
-(88,62,cs),
-(88,18,o),
-(116,-10,o),
-(160,-10,cs)
+(149,-12,o),
+(181,13,o),
+(181,62,cs),
+(181,110,o),
+(150,134,o),
+(115,134,cs),
+(80,134,o),
+(49,110,o),
+(49,62,cs),
+(49,12,o),
+(79,-12,o),
+(114,-12,cs)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 230;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(149,-12,o),
+(181,13,o),
+(181,62,cs),
+(181,110,o),
+(150,134,o),
+(115,134,cs),
+(80,134,o),
+(49,110,o),
+(49,62,cs),
+(49,12,o),
+(79,-12,o),
+(114,-12,cs)
 );
 }
 );
 vertWidth = 0;
-width = 320;
+width = 230;
 }
 );
 note = "";

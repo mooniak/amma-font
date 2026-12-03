@@ -1,27 +1,42 @@
 {
 glyphname = ellipsis;
-kernLeft = .;
-kernRight = .;
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=period";
-metricRight = "=|";
+background = {
 shapes = (
 {
+pos = (216,0);
 ref = period;
 },
 {
-pos = (320,0);
+pos = (431,0);
 ref = period;
 },
 {
-pos = (640,0);
+ref = period;
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 664;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+pos = (216,0);
+ref = period;
+},
+{
+pos = (431,0);
+ref = period;
+},
+{
 ref = period;
 }
 );
 vertWidth = 0;
-width = 960;
+width = 664;
 }
 );
 note = "";

@@ -1,9 +1,20 @@
 {
-color = (247,230,0,255);
+color = 5;
 glyphname = "ra-taml";
-lastChange = "2018-12-17 06:01:13 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+ref = "ra-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1046;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
@@ -11,7 +22,7 @@ ref = "ra-sinh";
 }
 );
 vertWidth = 0;
-width = 1056;
+width = 1046;
 }
 );
 note = "";

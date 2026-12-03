@@ -1,0 +1,62 @@
+{
+color = 5;
+glyphname = "nndda-sinh.touch";
+lastChange = "2020-06-04 11:35:19 +0000";
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "nndda-sinh";
+}
+);
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -18;
+width = 105;
+},
+{
+position = 271;
+width = 104;
+},
+{
+position = 447;
+width = 104;
+},
+{
+position = 478;
+width = 73;
+},
+{
+position = 739;
+width = 105;
+}
+);
+vhints = (
+{
+position = -83;
+width = 77;
+},
+{
+position = 132;
+width = 105;
+},
+{
+position = 458;
+width = 104;
+},
+{
+position = 825;
+width = 103;
+}
+);
+};
+};
+vertWidth = 0;
+width = 1107;
+}
+);
+note = "";
+}

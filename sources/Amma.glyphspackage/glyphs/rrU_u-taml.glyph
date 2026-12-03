@@ -1,0 +1,57 @@
+{
+glyphname = "rrUu-taml";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(1378,595,l),
+(1378,506,l),
+(1268,506,l),
+(1268,-36,l),
+(1171,-36,l),
+(1171,506,l),
+(1023,506,l),
+(1023,595,l)
+);
+},
+{
+pos = (28,-71);
+ref = "rrU-taml";
+scale = (1.1,1.1);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1408;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1378,595,l),
+(1378,506,l),
+(1268,506,l),
+(1268,-36,l),
+(1171,-36,l),
+(1171,506,l),
+(1023,506,l),
+(1023,595,l)
+);
+},
+{
+pos = (28,-71);
+ref = "rrU-taml";
+scale = (1.1,1.1);
+}
+);
+vertWidth = 0;
+width = 1408;
+}
+);
+note = "";
+}

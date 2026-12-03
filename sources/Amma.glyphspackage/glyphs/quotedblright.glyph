@@ -1,0 +1,42 @@
+{
+glyphname = quotedblright;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (181,595);
+ref = comma;
+scale = (0.966,0.966);
+},
+{
+pos = (16,595);
+ref = comma;
+scale = (0.966,0.966);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 392;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+pos = (181,595);
+ref = comma;
+scale = (0.966,0.966);
+},
+{
+pos = (16,595);
+ref = comma;
+scale = (0.966,0.966);
+}
+);
+vertWidth = 0;
+width = 392;
+}
+);
+note = "";
+unicode = 8221;
+}

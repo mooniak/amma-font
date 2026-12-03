@@ -1,0 +1,27 @@
+{
+glyphname = "pUu-taml";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "pUu-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1075;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "pUu-sinh";
+}
+);
+vertWidth = 0;
+width = 1075;
+}
+);
+note = "";
+}

@@ -1,16 +1,91 @@
 {
+color = 5;
 glyphname = "na-taml";
-lastChange = "2018-02-20 19:37:35 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (-311,436);
+}
+);
+background = {
+shapes = (
+{
+pos = (-595,0);
+ref = "na-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 995;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
 ref = "na-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -152;
+width = 81;
+},
+{
+position = 1;
+width = 88;
+},
+{
+position = 160;
+width = 75;
+},
+{
+position = 299;
+width = 78;
+},
+{
+position = 322;
+width = 85;
+},
+{
+position = 506;
+width = 86;
+}
+);
+vhints = (
+{
+position = 85;
+width = 77;
+},
+{
+position = 147;
+width = 83;
+},
+{
+position = 161;
+width = 90;
+},
+{
+position = 400;
+width = 89;
+},
+{
+position = 428;
+width = 61;
+},
+{
+position = 633;
+width = 85;
+}
+);
+};
+};
 vertWidth = 0;
-width = 1040;
+width = 995;
 }
 );
 note = "";

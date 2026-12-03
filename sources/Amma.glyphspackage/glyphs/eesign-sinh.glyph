@@ -1,22 +1,79 @@
 {
 category = Mark;
-color = (247,230,0,255);
 glyphname = "eesign-sinh";
-lastChange = "2018-12-17 07:31:17 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+pos = (551,-1);
+ref = "virama-sinh";
+},
+{
+ref = "esign-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 753;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
-ref = "esign-sinh";
+pos = (551,-1);
+ref = "virama-sinh";
 },
 {
-pos = (1079,-197);
-ref = "virama-sinh";
+ref = "esign-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -9;
+width = 91;
+},
+{
+position = 130;
+width = 90;
+},
+{
+position = 360;
+width = 85;
+},
+{
+position = 492;
+width = 233;
+},
+{
+position = 595;
+width = 93;
+}
+);
+vhints = (
+{
+position = -185;
+width = 69;
+},
+{
+position = 19;
+width = 98;
+},
+{
+position = 238;
+width = 92;
+},
+{
+position = 474;
+width = 98;
+}
+);
+};
+};
 vertWidth = 0;
-width = 821;
+width = 753;
 }
 );
 note = "";

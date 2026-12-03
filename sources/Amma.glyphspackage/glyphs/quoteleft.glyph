@@ -1,0 +1,34 @@
+{
+glyphname = quoteleft;
+layers = (
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (212,598);
+ref = comma;
+scale = (0.966,0.966);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 205;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+angle = 180;
+pos = (212,598);
+ref = comma;
+scale = (0.966,0.966);
+}
+);
+vertWidth = 0;
+width = 205;
+}
+);
+note = "";
+unicode = 8216;
+}

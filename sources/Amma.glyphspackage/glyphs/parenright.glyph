@@ -1,22 +1,30 @@
 {
-color = 10;
 glyphname = parenright;
-kernLeft = parenin;
-kernRight = parenout;
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=|parenleft";
-metricRight = "=|parenleft";
+background = {
 shapes = (
 {
-pos = (397,0);
+angle = 180;
+pos = (306,599);
 ref = parenleft;
-scale = (-1,1);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 304;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+angle = 180;
+pos = (306,599);
+ref = parenleft;
 }
 );
 vertWidth = 0;
-width = 397;
+width = 304;
 }
 );
 note = "";

@@ -1,0 +1,32 @@
+{
+glyphname = guilsinglright;
+layers = (
+{
+background = {
+shapes = (
+{
+angle = 180;
+pos = (290,525);
+ref = guilsinglleft;
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 290;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+angle = 180;
+pos = (290,525);
+ref = guilsinglleft;
+}
+);
+vertWidth = 0;
+width = 290;
+}
+);
+note = "";
+unicode = 8250;
+}

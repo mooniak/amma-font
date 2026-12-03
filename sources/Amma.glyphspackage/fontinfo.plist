@@ -69,11 +69,11 @@ fontMaster = (
 customParameters = (
 {
 name = hheaAscender;
-value = 866;
+value = 860;
 },
 {
 name = hheaDescender;
-value = -380;
+value = -348;
 },
 {
 name = hheaLineGap;
@@ -81,15 +81,15 @@ value = 0;
 },
 {
 name = typoAscender;
-value = 1400;
+value = 860;
 },
 {
 name = typoDescender;
-value = -648;
+value = -348;
 },
 {
 name = typoLineGap;
-value = 20;
+value = 0;
 },
 {
 name = underlinePosition;
@@ -105,31 +105,38 @@ value = "A typeface combining the Sinhala and Tamil letterforms.";
 },
 {
 name = winAscent;
-value = 866;
+value = 860;
 },
 {
 name = winDescent;
-value = 363;
+value = 348;
+}
+);
+guides = (
+{
+pos = (500,874);
 }
 );
 id = "FDB844D3-6113-4F20-A391-626B83580871";
 metricValues = (
 {
 over = 0;
-pos = 819;
+pos = 746;
+},
+{
+over = 0;
+pos = 700;
+},
+{
+over = 0;
+pos = 500;
 },
 {
 over = 0;
 },
 {
 over = 0;
-},
-{
-over = 0;
-},
-{
-over = 0;
-pos = -205;
+pos = -254;
 }
 );
 name = Regular;
@@ -179,7 +186,7 @@ key = designers;
 values = (
 {
 language = dflt;
-value = "Pathum Egodawatta";
+value = "Pathum Egodawatta, Sanjaya Ekneligoda";
 }
 );
 },

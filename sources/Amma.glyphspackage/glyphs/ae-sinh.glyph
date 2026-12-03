@@ -1,6 +1,7 @@
 {
+color = 1;
 glyphname = "ae-sinh";
-lastChange = "2018-12-17 06:03:03 +0000";
+lastChange = "2020-06-04 11:27:13 +0000";
 layers = (
 {
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
@@ -9,12 +10,12 @@ shapes = (
 ref = "a-sinh";
 },
 {
-pos = (975,0);
+pos = (937,0);
 ref = "aesign-sinh";
 }
 );
 vertWidth = 0;
-width = 1291;
+width = 1242;
 }
 );
 note = "";

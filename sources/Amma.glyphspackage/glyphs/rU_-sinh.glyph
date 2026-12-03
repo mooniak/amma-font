@@ -1,0 +1,35 @@
+{
+glyphname = "rU-sinh";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "ra-sinh";
+},
+{
+pos = (1046,0);
+ref = "aesign-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1351;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "ra-sinh";
+},
+{
+pos = (1046,0);
+ref = "aesign-sinh";
+}
+);
+vertWidth = 0;
+width = 1351;
+}
+);
+note = "";
+}

@@ -1,8 +1,39 @@
 {
 glyphname = zerowidthjoiner;
-lastChange = "2018-02-20 19:37:35 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(-41,3,l),
+(-41,623,l),
+(40,623,l),
+(40,3,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(-130,489,l),
+(-182,551,l),
+(130,773,l),
+(176,713,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(180,551,l),
+(135,489,l),
+(-180,713,l),
+(-130,773,l)
+);
+}
+);
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 vertWidth = 0;
 width = 0;

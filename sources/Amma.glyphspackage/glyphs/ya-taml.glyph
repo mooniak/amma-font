@@ -1,9 +1,26 @@
 {
-color = (247,230,0,255);
+color = 5;
 glyphname = "ya-taml";
-lastChange = "2018-12-17 07:01:04 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (274,446);
+}
+);
+background = {
+shapes = (
+{
+ref = "ya-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 955;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
@@ -11,7 +28,7 @@ ref = "ya-sinh";
 }
 );
 vertWidth = 0;
-width = 941;
+width = 955;
 }
 );
 note = "";

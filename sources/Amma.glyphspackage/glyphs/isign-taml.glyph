@@ -1,22 +1,65 @@
 {
-category = Mark;
-color = (247,230,0,255);
 glyphname = "isign-taml";
-lastChange = "2018-12-17 06:01:13 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(-171,509,l),
+(-146,614,o),
+(-81,657,o),
+(-17,657,cs),
+(86,657,o),
+(129,598,o),
+(129,479,cs),
+(130,0,l),
+(219,0,l),
+(217,479,ls),
+(216,662,o),
+(137,747,o),
+(-14,746,cs),
+(-90,745,o),
+(-191,703,o),
+(-236,550,c)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 365;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
-ref = "isign-sinh";
+closed = 1;
+nodes = (
+(-236,550,c),
+(-171,509,l),
+(-146,614,o),
+(-81,657,o),
+(-17,657,cs),
+(86,657,o),
+(129,598,o),
+(129,479,cs),
+(130,0,l),
+(219,0,l),
+(217,479,ls),
+(216,662,o),
+(137,747,o),
+(-14,746,cs),
+(-90,745,o),
+(-191,703,o)
+);
 }
 );
 vertWidth = 0;
-width = 0;
+width = 365;
 }
 );
 note = "";
 production = uni0BBF;
-subCategory = Nonspacing;
 unicode = 3007;
 }

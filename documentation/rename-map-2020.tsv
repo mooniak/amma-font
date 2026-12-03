@@ -1,0 +1,530 @@
+old	new	status	note
+a-sinhala	a-sinh	rename	as in the 2018 port
+aa-sinhala	aa-sinh	rename	as in the 2018 port
+ae-sinhala	ae-sinh	rename	as in the 2018 port
+aee-sinhala	aae-sinh	rename	as in the 2018 port
+ai-sinhala	ai-sinh	rename	as in the 2018 port
+au-sinhala	au-sinh	rename	as in the 2018 port
+ba-sinhala	ba-sinh	rename	as in the 2018 port
+bha-sinhala	bha-sinh	rename	as in the 2018 port
+ca-sinhala	ca-sinh	rename	as in the 2018 port
+cha-sinhala	cha-sinh	rename	as in the 2018 port
+da-sinhala	da-sinh	rename	as in the 2018 port
+dda-sinhala	dda-sinh	rename	as in the 2018 port
+ddha-sinhala	ddha-sinh	rename	as in the 2018 port
+dha-sinhala	dha-sinh	rename	as in the 2018 port
+e-sinhala	e-sinh	rename	as in the 2018 port
+ee-sinhala	ee-sinh	rename	as in the 2018 port
+fa-sinhala	fa-sinh	rename	as in the 2018 port
+ga-sinhala	ga-sinh	rename	as in the 2018 port
+gha-sinhala	gha-sinh	rename	as in the 2018 port
+ha-sinhala	ha-sinh	rename	as in the 2018 port
+i-sinhala	i-sinh	rename	as in the 2018 port
+ii-sinhala	ii-sinh	rename	as in the 2018 port
+ja-sinhala	ja-sinh	rename	as in the 2018 port
+jha-sinhala	jha-sinh	rename	as in the 2018 port
+jnya-sinhala	jnya-sinh	rename	as in the 2018 port
+ka-sinhala	ka-sinh	rename	as in the 2018 port
+kha-sinhala	kha-sinh	rename	as in the 2018 port
+lVocalic-sinhala	vocalicl-sinh	rename	as in the 2018 port
+la-sinhala	la-sinh	rename	as in the 2018 port
+llVocalic-sinhala	vocalicll-sinh	rename	as in the 2018 port
+lla-sinhala	lla-sinh	rename	as in the 2018 port
+ma-sinhala	ma-sinh	rename	as in the 2018 port
+mba-sinhala	mba-sinh	rename	as in the 2018 port
+na-sinhala	na-sinh	rename	as in the 2018 port
+nda-sinhala	nda-sinh	rename	as in the 2018 port
+nga-sinhala	nga-sinh	rename	as in the 2018 port
+nna-sinhala	nna-sinh	rename	as in the 2018 port
+nndda-sinhala	nndda-sinh	rename	as in the 2018 port
+nnga-sinhala	nnga-sinh	rename	as in the 2018 port
+nya-sinhala	nya-sinh	rename	as in the 2018 port
+nyja-sinhala	nyja-sinh	rename	as in the 2018 port
+o-sinhala	o-sinh	rename	as in the 2018 port
+oo-sinhala	oo-sinh	rename	as in the 2018 port
+pa-sinhala	pa-sinh	rename	as in the 2018 port
+pha-sinhala	pha-sinh	rename	as in the 2018 port
+rVocalic-sinhala	vocalicr-sinh	rename	as in the 2018 port
+ra-sinhala	ra-sinh	rename	as in the 2018 port
+rrVocalic-sinhala	vocalicrr-sinh	rename	as in the 2018 port
+sa-sinhala	sa-sinh	rename	as in the 2018 port
+sha-sinhala	sha-sinh	rename	as in the 2018 port
+ssa-sinhala	ssa-sinh	rename	as in the 2018 port
+ta-sinhala	ta-sinh	rename	as in the 2018 port
+tha-sinhala	tha-sinh	rename	as in the 2018 port
+tta-sinhala	tta-sinh	rename	as in the 2018 port
+ttha-sinhala	ttha-sinh	rename	as in the 2018 port
+u-sinhala	u-sinh	rename	as in the 2018 port
+uu-sinhala	uu-sinh	rename	as in the 2018 port
+va-sinhala	va-sinh	rename	as in the 2018 port
+ya-sinhala	ya-sinh	rename	as in the 2018 port
+a-tamil	a-taml	rename	as in the 2018 port
+aa-tamil	aa-taml	rename	as in the 2018 port
+i-tamil	i-taml	rename	as in the 2018 port
+ii-tamil	ii-taml	rename	as in the 2018 port
+u-tamil	u-taml	rename	as in the 2018 port
+uu-tamil	uu-taml	rename	as in the 2018 port
+e-tamil	e-taml	rename	as in the 2018 port
+ee-tamil	ee-taml	rename	as in the 2018 port
+ai-tamil	ai-taml	rename	as in the 2018 port
+o-tamil	o-taml	rename	as in the 2018 port
+oo-tamil	oo-taml	rename	as in the 2018 port
+au-tamil	au-taml	rename	as in the 2018 port
+ka-tamil	ka-taml	rename	as in the 2018 port
+nga-tamil	nga-taml	rename	as in the 2018 port
+ca-tamil	ca-taml	rename	as in the 2018 port
+ja-tamil	ja-taml	rename	as in the 2018 port
+nya-tamil	nya-taml	rename	as in the 2018 port
+tta-tamil	tta-taml	rename	as in the 2018 port
+nna-tamil	nna-taml	rename	as in the 2018 port
+ta-tamil	ta-taml	rename	as in the 2018 port
+na-tamil	na-taml	rename	as in the 2018 port
+nnna-tamil	nnna-taml	rename	as in the 2018 port
+pa-tamil	pa-taml	rename	as in the 2018 port
+ma-tamil	ma-taml	rename	as in the 2018 port
+ya-tamil	ya-taml	rename	as in the 2018 port
+ra-tamil	ra-taml	rename	as in the 2018 port
+rra-tamil	rra-taml	rename	as in the 2018 port
+la-tamil	la-taml	rename	as in the 2018 port
+lla-tamil	lla-taml	rename	as in the 2018 port
+llla-tamil	zha-taml	rename	as in the 2018 port
+va-tamil	va-taml	rename	as in the 2018 port
+sha-tamil	sha-taml	rename	as in the 2018 port
+ssa-tamil	ssa-taml	rename	as in the 2018 port
+sa-tamil	sa-taml	rename	as in the 2018 port
+ha-tamil	ha-taml	rename	as in the 2018 port
+om-tamil	om-taml	rename	as in the 2018 port
+aytham-tamil	visargaya-taml	rename	as in the 2018 port
+zero	zero	keep	unchanged
+one	one	keep	unchanged
+two	two	keep	unchanged
+three	three	keep	unchanged
+four	four	keep	unchanged
+five	five	keep	unchanged
+six	six	keep	unchanged
+seven	seven	keep	unchanged
+eight	eight	keep	unchanged
+nine	nine	keep	unchanged
+period	period	keep	unchanged
+comma	comma	keep	unchanged
+colon	colon	keep	unchanged
+semicolon	semicolon	keep	unchanged
+ellipsis	ellipsis	keep	unchanged
+exclam	exclam	keep	unchanged
+exclamdown	exclamdown	keep	unchanged
+question	question	keep	unchanged
+questiondown	questiondown	keep	unchanged
+periodcentered	periodcentered	keep	unchanged
+bullet	bullet	keep	unchanged
+asterisk	asterisk	keep	unchanged
+numbersign	numbersign	keep	unchanged
+slash	slash	keep	unchanged
+backslash	backslash	keep	unchanged
+parenleft	parenleft	keep	unchanged
+parenright	parenright	keep	unchanged
+braceleft	braceleft	keep	unchanged
+braceright	braceright	keep	unchanged
+bracketleft	bracketleft	keep	unchanged
+bracketright	bracketright	keep	unchanged
+hyphen	hyphen	keep	unchanged
+softhyphen	softhyphen	keep	unchanged
+endash	endash	keep	unchanged
+emdash	emdash	keep	unchanged
+underscore	underscore	keep	unchanged
+quotesinglbase	quotesinglbase	keep	unchanged
+quotedblbase	quotedblbase	keep	unchanged
+quotedblleft	quotedblleft	keep	unchanged
+quotedblright	quotedblright	keep	unchanged
+quoteleft	quoteleft	keep	unchanged
+quoteright	quoteright	keep	unchanged
+guillemetleft	guillemetleft	keep	unchanged
+guillemetright	guillemetright	keep	unchanged
+guilsinglleft	guilsinglleft	keep	unchanged
+guilsinglright	guilsinglright	keep	unchanged
+quotedbl	quotedbl	keep	unchanged
+quotesingle	quotesingle	keep	unchanged
+kunddaliya-sinhala	kunddaliya	rename	as in the 2018 port
+space	space	keep	unchanged
+nbspace	nbspace	keep	unchanged
+zerowidthjoiner	zerowidthjoiner	keep	unchanged
+zerowidthnonjoiner	zerowidthnonjoiner	keep	unchanged
+CR	CR	keep	unchanged
+.notdef	.notdef	keep	unchanged
+dollar	dollar	keep	unchanged
+at	at	keep	unchanged
+ampersand	ampersand	keep	unchanged
+day-tamil	signday-taml	rename	as in the 2018 port
+month-tamil	signmonth-taml	rename	as in the 2018 port
+year-tamil	signyear-taml	rename	as in the 2018 port
+debit-tamil	signdebit-taml	rename	as in the 2018 port
+credit-tamil	signcredit-taml	rename	as in the 2018 port
+asabove-tamil	signasabove-taml	rename	as in the 2018 port
+number-tamil	signnumber-taml	rename	as in the 2018 port
+aaMatra-tamil	aasign-taml	rename	as in the 2018 port
+iMatra-tamil	isign-taml	rename	as in the 2018 port
+iiMatra-tamil	iisign-taml	rename	as in the 2018 port
+uMatra-tamil	usign-taml	rename	as in the 2018 port
+uuMatra-tamil	uusign-taml	rename	as in the 2018 port
+eMatra-tamil	esign-taml	rename	as in the 2018 port
+eeMatra-tamil	eesign-taml	rename	as in the 2018 port
+aiMatra-tamil	aisign-taml	rename	as in the 2018 port
+oMatra-tamil	osign-taml	rename	as in the 2018 port
+ooMatra-tamil	oosign-taml	rename	as in the 2018 port
+auMatra-tamil	ausign-taml	rename	as in the 2018 port
+pulli-tamil	virama-taml	rename	as in the 2018 port
+auLength-tamil	aulengthmark-taml	rename	U+0BD7, as in the 2018 source
+anusvara-tamil	anusvaraya-taml	rename	as in the 2018 port
+aaMatra-sinhala	aasign-sinh	rename	as in the 2018 port
+aaeMatra-sinhala	aaesign-sinh	rename	as in the 2018 port
+aeMatra-sinhala	aesign-sinh	rename	as in the 2018 port
+aiMatra-sinhala	aisign-sinh	rename	as in the 2018 port
+anusvaraya-sinhala	anusvaraya-sinh	rename	as in the 2018 port
+auMatra-sinhala	ausign-sinh	rename	as in the 2018 port
+eMatra-sinhala	esign-sinh	rename	as in the 2018 port
+eeMatra-sinhala	eesign-sinh	rename	as in the 2018 port
+iMatra-sinhala	isign-sinh	rename	as in the 2018 port
+iiMatra-sinhala	iisign-sinh	rename	as in the 2018 port
+lVocalicMatra-sinhala	vocaliclsign-sinh	rename	as in the 2018 port
+llVocalicMatra-sinhala	vocalicllsign-sinh	rename	as in the 2018 port
+oMatra-sinhala	osign-sinh	rename	as in the 2018 port
+ooMatra-sinhala	oosign-sinh	rename	as in the 2018 port
+rVocalicMatra-sinhala	vocalicrsign-sinh	rename	as in the 2018 port
+rrVocalicMatra-sinhala	vocalicrrsign-sinh	rename	as in the 2018 port
+uMatra-sinhala	usign-sinh	rename	as in the 2018 port
+uuMatra-sinhala	uusign-sinh	rename	as in the 2018 port
+virama-sinhala	virama-sinh	rename	as in the 2018 port
+visargaya-sinhala	visargaya-sinh	rename	as in the 2018 port
+taTtIi	ttIi-taml	rename	gap table (Lankaverse coverage)
+taMatraI.alt3	isign-taml.alt3	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+taRrAa.alt	rrAa-taml.traditional	rename	traditional றா
+sinTtIi	ttIi-sinh	rename	parser: parser; kernel
+sinKU	kU-sinh	rename	parser: parser; kernel
+taRU	rU-taml	rename	gap table (Lankaverse coverage)
+taLllUu	zhUu-taml	rename	gap table (Lankaverse coverage)
+sinGUu	gUu-sinh	rename	parser: parser; kernel
+sinBhUu	bhUu-sinh	rename	parser: parser; kernel
+sinVRa	vRa-sinh	rename	parser: parser; derived
+sinJhRa	jhRa-sinh	rename	parser: parser; derived
+sinFUu	fUu-sinh	rename	parser: parser; derived
+sinR.halant	r-sinh	rename	gap table (Lankaverse coverage)
+sinCRIi	cRIi-sinh	rename	parser: parser; derived
+sinRAae	rAae-sinh	rename	parser: parser; kernel
+sinPhU	phU-sinh	rename	parser: parser; derived
+sinBIi	bIi-sinh	rename	parser: parser; kernel
+sinCIi	cIi-sinh	rename	parser: parser; kernel
+taNUu	nUu-taml	rename	gap table (Lankaverse coverage)
+taTtU	ttU-taml	rename	gap table (Lankaverse coverage)
+sinNdjU	nyjU-sinh	rename	parser: parser; core
+sinBU	bU-sinh	rename	parser: parser; derived
+sinJnyRI	jnyRI-sinh	rename	parser: parser; derived
+sinMUu	mUu-sinh	rename	parser: parser; derived
+sinLUu	lUu-sinh	rename	parser: parser; kernel
+sinDAe	dae._c-sinh	rename	parser: parser; pro
+sinMbIi	mbIi-sinh	rename	parser: parser; kernel
+sinThIi	thIi-sinh	rename	parser: parser; kernel
+sinJ.halant	j-sinh	rename	gap table (Lankaverse coverage)
+sinDdIi	ddIi-sinh	rename	parser: parser; kernel
+sinDhRIi	dhRIi-sinh	rename	parser: parser; derived
+taNU	nU-taml	rename	gap table (Lankaverse coverage)
+taMatraIi.alt1	iisign-taml.alt1	rename	ீ alternate (2020); not wired
+sinM.halant	m-sinh	rename	gap table (Lankaverse coverage)
+sinNnI	nnI-sinh	rename	parser: parser; derived
+sinSsU	ssU-sinh	rename	parser: parser; derived
+sinDVU	dVU-sinh	rename	parser: parser; derived
+sinHIi	hIi-sinh	rename	parser: parser; derived
+sinGhRa	ghRa-sinh	rename	parser: parser; derived
+sinLlUu	llUu-sinh	rename	parser: parser; kernel
+sinPRIi	pRIi-sinh	rename	parser: parser; derived
+taLlUu	llUu-taml	rename	gap table (Lankaverse coverage)
+sinDdRI	ddRI-sinh	rename	parser: parser; derived
+sinSRI	sRI-sinh	rename	parser: parser; derived
+sinDhU	dhU-sinh	rename	parser: parser; derived
+sinDhUu	dhUu-sinh	rename	parser: parser; derived
+sinCU	cU-sinh	rename	parser: parser; derived
+sinDdU	ddU-sinh	rename	parser: parser; derived
+sinHI	hI-sinh	rename	parser: parser; derived
+sinKRIi	kRIi-sinh	rename	parser: parser; derived
+sinBRa	bRa-sinh	rename	parser: parser; derived
+sinCRa	cRa-sinh	rename	parser: parser; derived
+sinJhR.halant	jhR-sinh	rename	ඣ්‍ර් via unicodeToName; derived
+sinJhIi	jhIi-sinh	rename	parser: parser; kernel
+sinVIi	vIi-sinh	rename	parser: parser; kernel
+sinVU	vU-sinh	rename	parser: parser; derived
+sinT.halant	t-sinh	rename	ත් via unicodeToName; derived
+taRrU	rrU-taml	rename	gap table (Lankaverse coverage)
+sinRUu	rUu-sinh	rename	parser: parser; kernel
+sinFRI	fRI-sinh	rename	parser: parser; derived
+sinSUu	sUu-sinh	rename	parser: parser; derived
+sinTt.halant	tt-sinh	rename	gap table (Lankaverse coverage)
+sinDdhI	ddhI-sinh	rename	parser: parser; kernel
+sinSsUu	ssUu-sinh	rename	parser: parser; derived
+sinS.halant	s-sinh	rename	ස් via unicodeToName; derived
+sinTI	tI-sinh	rename	parser: parser; derived
+sinFRIi	fRIi-sinh	rename	parser: parser; derived
+sinNy.halant	ny-sinh	rename	ඤ් via unicodeToName; derived
+taNnAa.alt	nnAa-taml.traditional	rename	traditional ணா
+sinNng.halant	nng-sinh	rename	ඟ් via unicodeToName; derived
+sinNnIi	nnIi-sinh	rename	parser: parser; derived
+sinHRa	hRa-sinh	rename	parser: parser; derived
+taNnnAa.alt	nnnAa-taml.traditional	rename	traditional னா
+sinMatraAa.halant	aasign_virama-sinh	rename	ා් (split ෝ), as in the 2018 source
+sinBhI	bhI-sinh	rename	parser: parser; derived
+sinChI	chI-sinh	rename	parser: parser; kernel
+sinGhIi	ghIi-sinh	rename	parser: parser; derived
+sinNdU	ndU-sinh	rename	parser: parser; kernel
+taPUu	pUu-taml	rename	gap table (Lankaverse coverage)
+sinJU	jU-sinh	rename	parser: parser; derived
+sinTthI	tthI-sinh	rename	parser: parser; kernel
+taMatraI.stylalt1	isign-taml.ss01	rename	stylistic ி (2020); not wired
+sinDvocRr	dvocalicrr._c-sinh	rename	parser: parser; pro
+taMatraI.alt2	isign-taml.alt2	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinYUu	yUu-sinh	rename	parser: parser; derived
+sinL.halant	l-sinh	rename	ල් via unicodeToName; derived
+sinDdRa	ddRa-sinh	rename	parser: parser; derived
+sinK.halant	k-sinh	rename	ක් via unicodeToName; derived
+sinJnyU	jnyU-sinh	rename	parser: parser; core
+sinNgIi	ngIi-sinh	rename	parser: parser; kernel
+taNnnU	nnnU-taml	rename	gap table (Lankaverse coverage)
+taMU	mU-taml	rename	gap table (Lankaverse coverage)
+sinDdRIi	ddRIi-sinh	rename	parser: parser; derived
+sinKh.halant	kh-sinh	rename	gap table (Lankaverse coverage)
+sinBhU	bhU-sinh	rename	parser: parser; kernel
+sinChU	chU-sinh	rename	parser: parser; derived
+taMatraAi.alt	aisign-taml.alt	rename	ை alternate (2020 anchors MatraAi.alt); not wired
+sinJI	jI-sinh	rename	parser: parser; kernel
+sinKhRa	khRa-sinh	rename	parser: parser; derived
+sinTU	tU-sinh	rename	parser: parser; kernel
+sinPIi	pIi-sinh	rename	parser: parser; derived
+taLlU	llU-taml	rename	gap table (Lankaverse coverage)
+sinTthU	tthU-sinh	rename	parser: parser; derived
+sinJnyI	jnyI-sinh	rename	parser: parser; core
+sinTUu	tUu-sinh	rename	parser: parser; kernel
+sinF.halant	f-sinh	rename	ෆ් via unicodeToName; derived
+sinChUu	chUu-sinh	rename	parser: parser; derived
+sinNyIi	nyIi-sinh	rename	parser: parser; derived
+sinY.halant	y-sinh	rename	ය් via unicodeToName; derived
+taMatraI.alt5	isign-taml.alt5	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinTth.halant	tth-sinh	rename	gap table (Lankaverse coverage)
+sinDvocR	dvocalicr._c-sinh	rename	parser: parser; pro
+sinDhI	dhI-sinh	rename	parser: parser; kernel
+sinCI	cI-sinh	rename	parser: parser; kernel
+sinHU	hU-sinh	rename	parser: parser; derived
+sinNDhUu	nDhUu-sinh	rename	parser: parser; derived
+taVUu	vUu-taml	rename	gap table (Lankaverse coverage)
+sinDdI	ddI-sinh	rename	parser: parser; kernel
+taRrUu	rrUu-taml	rename	gap table (Lankaverse coverage)
+sinDdhU	ddhU-sinh	rename	parser: parser; derived
+sinVI	vI-sinh	rename	parser: parser; kernel
+sinJnyIi	jnyIi-sinh	rename	parser: parser; core
+sinNdjRa	nyjRa-sinh	rename	parser: parser; derived
+sinPh.halant	ph-sinh	rename	gap table (Lankaverse coverage)
+sinTh.halant	th-sinh	rename	gap table (Lankaverse coverage)
+sinNdjI	nyjI-sinh	rename	parser: parser; core
+taTtI	ttI-taml	rename	gap table (Lankaverse coverage)
+sinBI	bI-sinh	rename	parser: parser; kernel
+sinNngUu	nngUu-sinh	rename	parser: parser; derived
+sinSh.halant	sh-sinh	rename	ශ් via unicodeToName; derived
+taNyU	nyU-taml	rename	gap table (Lankaverse coverage)
+sinPRa	pRa-sinh	rename	parser: parser; derived
+sinReph	repha-sinh	rename	repaya
+sinDIi	dIi-sinh	rename	parser: parser; derived
+sinDdh.halant	ddh-sinh	rename	gap table (Lankaverse coverage)
+sinDVI	dVI-sinh	rename	parser: parser; derived
+sinNnddUu	nnddUu-sinh	rename	parser: parser; derived
+sinKhIi	khIi-sinh	rename	parser: parser; kernel
+taMatraI.alt4	isign-taml.alt4	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinG.halant	g-sinh	rename	ග් via unicodeToName; derived
+sinPhUu	phUu-sinh	rename	parser: parser; derived
+sinNnU	nnU-sinh	rename	parser: parser; derived
+sinSsI	ssI-sinh	rename	parser: parser; derived
+taMatraIi.stylalt1	iisign-taml.ss01	rename	stylistic ீ (2020); not wired
+sinNdjIi	nyjIi-sinh	rename	parser: parser; core
+sinJUu	jUu-sinh	rename	parser: parser; derived
+sinKUu	kUu-sinh	rename	parser: parser; kernel
+sinKI	kI-sinh	rename	parser: parser; derived
+sinDVUu	dVUu-sinh	rename	parser: parser; derived
+tml_MatraU.alt1	usign-taml.alt2	rename	fragment; not exported
+taMatraI.alt8	isign-taml.alt8	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+taCUu	cUu-taml	rename	gap table (Lankaverse coverage)
+sinShIi	shIi-sinh	rename	parser: parser; derived
+sinTthIi	tthIi-sinh	rename	parser: parser; kernel
+sinJRI	jRI-sinh	rename	parser: parser; derived
+taLU	lU-taml	rename	gap table (Lankaverse coverage)
+sinTVUu	tVUu-sinh	rename	parser: parser; derived
+sinNIi	nIi-sinh	rename	parser: parser; derived
+sinPhI	phI-sinh	rename	parser: parser; kernel
+sinBh.halant	bh-sinh	rename	භ් via unicodeToName; derived
+sinJRa	jRa-sinh	rename	parser: parser; derived
+sinDdhIi	ddhIi-sinh	rename	parser: parser; kernel
+sinKRa	kRa-sinh	rename	parser: parser; derived
+sinJRIi	jRIi-sinh	rename	parser: parser; derived
+sinJnyUu	jnyUu-sinh	rename	parser: parser; core
+taRUu	rUu-taml	rename	gap table (Lankaverse coverage)
+sinNg.halant	ng-sinh	rename	gap table (Lankaverse coverage)
+taShree	shree-taml	rename	gap table (Lankaverse coverage)
+sinDd.halant	dd-sinh	rename	gap table (Lankaverse coverage)
+taMatraU.alt1	usign-taml.alt1	rename	fragment; not exported
+sinPU	pU-sinh	rename	parser: parser; derived
+sinMb.halant	mb-sinh	rename	gap table (Lankaverse coverage)
+sinB.halant	b-sinh	rename	gap table (Lankaverse coverage)
+sinLl.halant	ll-sinh	rename	ළ් via unicodeToName; derived
+sinRAe	rAe-sinh	rename	parser: parser; kernel
+sinDAa	daa._c-sinh	rename	parser: parser; pro
+sinNn.halant	nn-sinh	rename	ණ් via unicodeToName; derived
+sinTRIi	tRIi-sinh	rename	parser: parser; derived
+sinBhRI	bhRI-sinh	rename	parser: parser; derived
+sinNI	nI-sinh	rename	parser: parser; derived
+sinBhRa.halant	bhR-sinh	rename	භ්‍ර් via unicodeToName; derived
+taYUu	yUu-taml	rename	gap table (Lankaverse coverage)
+sinGh.halant	gh-sinh	rename	ඝ් via unicodeToName; derived
+sinChIi	chIi-sinh	rename	parser: parser; kernel
+taNyUu	nyUu-taml	rename	gap table (Lankaverse coverage)
+sinTIi	tIi-sinh	rename	parser: parser; derived
+sinGRIi	gRIi-sinh	rename	parser: parser; derived
+sinGhU	ghU-sinh	rename	parser: parser; derived
+sinLU	lU-sinh	rename	parser: parser; kernel
+sinJhI	jhI-sinh	rename	parser: parser; kernel
+sinKa.half	k-taml.half	rename	unfinished half form of க for க்ஷ; not exported
+sinNyUu	nyUu-sinh	rename	parser: parser; kernel
+sinPUu	pUu-sinh	rename	parser: parser; derived
+sinCh.halant	ch-sinh	rename	gap table (Lankaverse coverage)
+sinHR.halant	hR-sinh	rename	හ්‍ර් via unicodeToName; derived
+sinLlI	llI-sinh	rename	parser: parser; derived
+sinKhI	khI-sinh	rename	parser: parser; kernel
+sinGI	gI-sinh	rename	parser: parser; derived
+sinNdda.touch	nndda-sinh.touch	rename	copy of ඬ (alternate, not wired)
+taMatraI.alt7	isign-taml.alt7	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinYU	yU-sinh	rename	parser: parser; derived
+sinShR.halant	shR-sinh	rename	ශ්‍ර් via unicodeToName; derived
+sinRI	rI-sinh	rename	parser: parser; kernel
+sinShUu	shUu-sinh	rename	parser: parser; kernel
+sinBRIi	bRIi-sinh	rename	parser: parser; derived
+sinD.halant	d-sinh	rename	ද් via unicodeToName; derived
+taNnnUu	nnnUu-taml	rename	gap table (Lankaverse coverage)
+taMatraI.alt6	isign-taml.alt6	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinDh.halant	dh-sinh	rename	gap table (Lankaverse coverage)
+sinNnddU	nnddU-sinh	rename	parser: parser; derived
+sinFI	fI-sinh	rename	parser: parser; derived
+taTU	tU-taml	rename	gap table (Lankaverse coverage)
+sinDdhUu	ddhUu-sinh	rename	parser: parser; derived
+sinMU	mU-sinh	rename	parser: parser; derived
+sinTthUu	tthUu-sinh	rename	parser: parser; derived
+sinC.halant	c-sinh	rename	gap table (Lankaverse coverage)
+sinJIi	jIi-sinh	rename	parser: parser; kernel
+sinThI	thI-sinh	rename	parser: parser; kernel
+sinDVIi	dVIi-sinh	rename	parser: parser; derived
+sinKIi	kIi-sinh	rename	parser: parser; derived
+sinSI	sI-sinh	rename	parser: parser; derived
+sinNyAa	nyaa._c-sinh	rename	parser: parser; pro
+sinJhRI	jhRI-sinh	rename	parser: parser; derived
+sinNdjUu	nyjUu-sinh	rename	parser: parser; core
+sinMbI	mbI-sinh	rename	parser: parser; kernel
+sinNdjR.halant	nyjR-sinh	rename	ඦ්‍ර් via unicodeToName; derived
+sinPhIi	phIi-sinh	rename	parser: parser; kernel
+sinDUu	dUu-sinh	rename	parser: parser; kernel
+sinNdUu	ndUu-sinh	rename	parser: parser; kernel
+sinRakar	rasign-sinh	rename	parser: known sign
+sinShRIi	shRIi-sinh	rename	parser: parser; derived
+sinTRa	tRa-sinh	rename	parser: parser; derived
+sinJnyAa	jnyaa._c-sinh	rename	parser: parser; derived
+sinNyI	nyI-sinh	rename	parser: parser; derived
+sinNngIi	nngIi-sinh	rename	parser: parser; derived
+sinKhUu	khUu-sinh	rename	parser: parser; derived
+sinGhRI	ghRI-sinh	rename	parser: parser; derived
+sinFR.halant	fR-sinh	rename	ෆ්‍ර් via unicodeToName; derived
+sinNnddIi	nnddIi-sinh	rename	parser: parser; kernel
+taMUu	mUu-taml	rename	gap table (Lankaverse coverage)
+sinShU	shU-sinh	rename	parser: parser; kernel
+taLUu	lUu-taml	rename	gap table (Lankaverse coverage)
+sinTtU	ttU-sinh	rename	parser: parser; derived
+sinDU	dU-sinh	rename	parser: parser; kernel
+sinNngI	nngI-sinh	rename	parser: parser; derived
+taKSsa	kSsa-taml.draft	rename	unfinished க்ஷ (only the half form); not exported
+sinLlIi	llIi-sinh	rename	parser: parser; derived
+sinHUu	hUu-sinh	rename	parser: parser; derived
+sinNDhU	nDhU-sinh	rename	parser: parser; derived
+taNnU	nnU-taml	rename	gap table (Lankaverse coverage)
+taCU	cU-taml	rename	gap table (Lankaverse coverage)
+sinNyRI	nyRI-sinh	rename	parser: parser; derived
+sinCRI	cRI-sinh	rename	parser: parser; derived
+taMatraI.alt1	isign-taml.alt1	rename	ி alternate (2020); map to a shape group (isign-taml.ka …) when wired
+sinTtI	ttI-sinh	rename	parser: parser; kernel
+sinV.halant	v-sinh	rename	gap table (Lankaverse coverage)
+sinDI	dI-sinh	rename	parser: parser; derived
+sinHRIi	hRIi-sinh	rename	parser: parser; derived
+sinDdUu	ddUu-sinh	rename	parser: parser; derived
+sinLIi	lIi-sinh	rename	parser: parser; derived
+sinNyU	nyU-sinh	rename	parser: parser; kernel
+sinDhRa	dhRa-sinh	rename	parser: parser; derived
+sinShI	shI-sinh	rename	parser: parser; derived
+sinThUu	thUu-sinh	rename	parser: parser; derived
+sinMbUu	mbUu-sinh	rename	parser: parser; derived
+sinMIi	mIi-sinh	rename	parser: parser; kernel
+sinNngU	nngU-sinh	rename	parser: parser; derived
+sinNnddI	nnddI-sinh	rename	parser: parser; kernel
+sinBhIi	bhIi-sinh	rename	parser: parser; derived
+sinTThI	tThI-sinh	rename	parser: parser; plus
+taMatraIi.alt3	iisign-taml.alt3	rename	ீ alternate (2020); not wired
+sinNdj.halant	nyj-sinh	rename	gap table (Lankaverse coverage)
+sinCR.halant	cR-sinh	rename	ච්‍ර් via unicodeToName; derived
+sinJh.halant	jh-sinh	rename	gap table (Lankaverse coverage)
+sinBUu	bUu-sinh	rename	parser: parser; derived
+sinCUu	cUu-sinh	rename	parser: parser; derived
+sinFIi	fIi-sinh	rename	parser: parser; derived
+sinGIi	gIi-sinh	rename	parser: parser; derived
+sinNyRIi	nyRIi-sinh	rename	parser: parser; derived
+sinMbU	mbU-sinh	rename	parser: parser; derived
+sinSRa	sRa-sinh	rename	parser: parser; derived
+sinFU	fU-sinh	rename	parser: parser; derived
+sinJny.halant	jny-sinh	rename	ඥ් via unicodeToName; core
+sinN.halant	n-sinh	rename	න් via unicodeToName; derived
+sinMI	mI-sinh	rename	parser: parser; kernel
+sinDDhI	dDhI-sinh	rename	parser: parser; derived
+sinTtUu	ttUu-sinh	rename	parser: parser; derived
+sinSU	sU-sinh	rename	parser: parser; derived
+taTtUu	ttUu-taml	rename	gap table (Lankaverse coverage)
+sinGhI	ghI-sinh	rename	parser: parser; derived
+sinThU	thU-sinh	rename	parser: parser; derived
+sinMRa	mRa-sinh	rename	parser: parser; derived
+sinYIi	yIi-sinh	rename	parser: parser; derived
+taKUu	kUu-taml	rename	gap table (Lankaverse coverage)
+sinBR.halant	bR-sinh	rename	බ්‍ර් via unicodeToName; derived
+sinKhU	khU-sinh	rename	parser: parser; derived
+taTUu	tUu-taml	rename	gap table (Lankaverse coverage)
+sinDDhIi	dDhIi-sinh	rename	parser: parser; derived
+taNgUu	ngUu-taml	rename	gap table (Lankaverse coverage)
+sinJhU	jhU-sinh	rename	parser: parser; derived
+sinShRI	shRI-sinh	rename	parser: parser; derived
+taLllU	zhU-taml	rename	gap table (Lankaverse coverage)
+sinP.halant	p-sinh	rename	ප් via unicodeToName; derived
+sinLI	lI-sinh	rename	parser: parser; derived
+sinNndd.halant	nndd-sinh	rename	gap table (Lankaverse coverage)
+taMatraIi.alt2	iisign-taml.alt2	rename	ீ alternate (2020); not wired
+sinRU	rU-sinh	rename	parser: parser; kernel
+sinPRI	pRI-sinh	rename	parser: parser; derived
+sinGU	gU-sinh	rename	parser: parser; kernel
+sinLlU	llU-sinh	rename	parser: parser; kernel
+taKU	kU-taml	rename	gap table (Lankaverse coverage)
+sinJR.halant	jR-sinh	rename	ජ්‍ර් via unicodeToName; derived
+sinSsIi	ssIi-sinh	rename	parser: parser; derived
+sinYI	yI-sinh	rename	parser: parser; derived
+sinNgI	ngI-sinh	rename	parser: parser; kernel
+sinGhUu	ghUu-sinh	rename	parser: parser; derived
+sinNnUu	nnUu-sinh	rename	parser: parser; derived
+mooniak	mooniak	keep	unchanged
+sinH.halant	h-sinh	rename	හ් via unicodeToName; derived
+sinGRa	gRa-sinh	rename	parser: parser; derived
+sinJhRIi	jhRIi-sinh	rename	parser: parser; derived
+sinSIi	sIi-sinh	rename	parser: parser; derived
+sinRIi	rIi-sinh	rename	parser: parser; kernel
+sinDdR.halant	ddR-sinh	rename	ඩ්‍ර් via unicodeToName; derived
+sinTVU	tVU-sinh	rename	parser: parser; derived
+sinFRa	fRa-sinh	rename	parser: parser; derived
+sinHRI	hRI-sinh	rename	parser: parser; derived
+sinVUu	vUu-sinh	rename	parser: parser; derived
+sinPI	pI-sinh	rename	parser: parser; derived
+sinGhR.halant	ghR-sinh	rename	ඝ්‍ර් via unicodeToName; derived
+sinBhRa	bhRa-sinh	rename	parser: parser; derived
+taNnUu	nnUu-taml	rename	gap table (Lankaverse coverage)
+sinJhUu	jhUu-sinh	rename	parser: parser; derived
+sinDhIi	dhIi-sinh	rename	parser: parser; kernel

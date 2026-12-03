@@ -1,21 +1,20 @@
 {
-color = (247,230,0,255);
 glyphname = "ausign-taml";
-lastChange = "2018-12-17 07:30:34 +0000";
 layers = (
 {
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
-ref = "esign-sinh";
+pos = (10,0);
+ref = "esign-taml";
 },
 {
-pos = (814,0);
-ref = "vocaliclsign-sinh";
+pos = (618,0);
+ref = "aulengthmark-taml";
 }
 );
 vertWidth = 0;
-width = 1561;
+width = 1498;
 }
 );
 note = "";

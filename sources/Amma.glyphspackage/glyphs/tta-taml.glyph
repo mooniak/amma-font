@@ -1,8 +1,26 @@
 {
+color = 5;
 glyphname = "tta-taml";
-lastChange = "2018-02-20 19:37:35 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (414,446);
+}
+);
+background = {
+shapes = (
+{
+ref = "tta-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 787;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
@@ -10,7 +28,7 @@ ref = "tta-sinh";
 }
 );
 vertWidth = 0;
-width = 940;
+width = 787;
 }
 );
 note = "";

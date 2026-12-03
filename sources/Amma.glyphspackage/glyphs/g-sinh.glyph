@@ -1,0 +1,65 @@
+{
+color = 1;
+glyphname = "g-sinh";
+lastChange = "2020-06-04 11:33:45 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(426,378,l),
+(426,665,l),
+(479,624,o),
+(572,619,o),
+(572,529,cs),
+(572,486,o),
+(538,457,o),
+(496,457,cs),
+(481,457,o),
+(467,460,o),
+(452,467,c),
+(452,361,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(452,491,l),
+(461,486,o),
+(471,484,o),
+(484,484,cs),
+(521,484,o),
+(536,509,o),
+(536,532,cs),
+(536,573,o),
+(498,593,o),
+(452,623,c)
+);
+},
+{
+ref = "ga-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1045;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "ga-sinh";
+},
+{
+pos = (1002,0);
+ref = "virama-sinh";
+}
+);
+vertWidth = 0;
+width = 1045;
+}
+);
+note = "";
+}

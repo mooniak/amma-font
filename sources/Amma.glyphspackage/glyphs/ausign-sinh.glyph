@@ -1,22 +1,72 @@
 {
 category = Mark;
-color = (247,230,0,255);
 glyphname = "ausign-sinh";
-lastChange = "2018-12-17 06:54:57 +0000";
+lastChange = "2020-05-31 09:05:43 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (847,0);
+ref = "vocaliclsign-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 973;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
 ref = "esign-sinh";
 },
 {
-pos = (821,0);
+pos = (646,0);
 ref = "vocaliclsign-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -9;
+width = 91;
+},
+{
+position = 130;
+width = 90;
+},
+{
+position = 360;
+width = 85;
+},
+{
+position = 595;
+width = 93;
+}
+);
+vhints = (
+{
+position = 19;
+width = 98;
+},
+{
+position = 238;
+width = 92;
+},
+{
+position = 474;
+width = 98;
+}
+);
+};
+};
 vertWidth = 0;
-width = 1561;
+width = 973;
 }
 );
 note = "";

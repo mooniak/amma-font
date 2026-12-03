@@ -1,0 +1,37 @@
+{
+export = 0;
+glyphname = "usign-taml.alt2";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(-123,-246,l),
+(-61,-246,l),
+(-61,0,l),
+(-123,0,l)
+);
+}
+);
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-123,-246,l),
+(-61,-246,l),
+(-61,0,l),
+(-123,0,l)
+);
+}
+);
+vertWidth = 0;
+width = 0;
+}
+);
+note = "";
+}

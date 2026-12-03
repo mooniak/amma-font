@@ -1,0 +1,23 @@
+{
+glyphname = backslash;
+layers = (
+{
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(300,-70,l),
+(396,-69,l),
+(103,725,l),
+(9,725,l)
+);
+}
+);
+vertWidth = 0;
+width = 405;
+}
+);
+note = "";
+unicode = 92;
+}

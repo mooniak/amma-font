@@ -1,0 +1,40 @@
+{
+glyphname = quotesingle;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(134,736,l),
+(32,736,l),
+(48,500,l),
+(118,500,l)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 166;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(134,736,l),
+(32,736,l),
+(48,500,l),
+(118,500,l)
+);
+}
+);
+vertWidth = 0;
+width = 166;
+}
+);
+note = "";
+unicode = 39;
+}

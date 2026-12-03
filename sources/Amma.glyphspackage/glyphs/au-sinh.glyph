@@ -1,7 +1,7 @@
 {
-color = (247,230,0,255);
+color = 1;
 glyphname = "au-sinh";
-lastChange = "2018-12-17 06:00:12 +0000";
+lastChange = "2020-06-04 11:27:13 +0000";
 layers = (
 {
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
@@ -10,12 +10,12 @@ shapes = (
 ref = "o-sinh";
 },
 {
-pos = (907,0);
+pos = (935,0);
 ref = "vocaliclsign-sinh";
 }
 );
 vertWidth = 0;
-width = 1647;
+width = 1262;
 }
 );
 note = "";

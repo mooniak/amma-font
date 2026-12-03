@@ -1,25 +1,62 @@
 {
 glyphname = comma;
-kernLeft = .;
-kernRight = .;
 layers = (
 {
-layerId = "FDB844D3-6113-4F20-A391-626B83580871";
-metricLeft = "=period*.5";
-metricRight = "=|*2.0";
+background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(144,-170,l),
-(244,130,l),
-(114,130,l),
-(44,-170,l)
+(132,-87,o),
+(175,-6,o),
+(175,54,cs),
+(175,109,o),
+(139,136,o),
+(102,136,cs),
+(67,136,o),
+(31,110,o),
+(31,59,cs),
+(31,30,o),
+(48,2,o),
+(82,-7,c),
+(77,-35,o),
+(46,-96,o),
+(29,-122,c),
+(71,-150,l)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 214;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(132,-87,o),
+(175,-6,o),
+(175,54,cs),
+(175,109,o),
+(139,136,o),
+(102,136,cs),
+(67,136,o),
+(31,110,o),
+(31,59,cs),
+(31,30,o),
+(48,2,o),
+(82,-7,c),
+(77,-35,o),
+(46,-96,o),
+(29,-122,c),
+(71,-150,l)
 );
 }
 );
 vertWidth = 0;
-width = 332;
+width = 214;
 }
 );
 note = "";

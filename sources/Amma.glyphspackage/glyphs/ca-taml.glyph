@@ -1,64 +1,83 @@
 {
+color = 5;
 glyphname = "ca-taml";
-lastChange = "2018-02-20 19:37:35 +0000";
+lastChange = "2020-05-31 09:05:38 +0000";
 layers = (
 {
+anchors = (
+{
+name = virama;
+pos = (370,446);
+}
+);
+background = {
+shapes = (
+{
+pos = (56,0);
+ref = "ca-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 801;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
-closed = 1;
-nodes = (
-(342,443,l),
-(219,443,l),
-(219,270,l),
-(342,270,l)
-);
-},
-{
-closed = 1;
-nodes = (
-(96,94,o),
-(160,37,o),
-(226,37,cs),
-(287,37,o),
-(342,77,o),
-(342,135,cs),
-(342,221,l),
-(157,221,ls),
-(123,221,o),
-(96,194,o),
-(96,160,cs)
-);
-},
-{
-closed = 1;
-nodes = (
-(34,222,o),
-(94,270,o),
-(157,270,c),
-(157,492,l),
-(551,492,l),
-(551,443,l),
-(403,443,l),
-(403,270,l),
-(551,270,l),
-(551,221,l),
-(403,221,l),
-(403,135,ls),
-(403,47,o),
-(318,-12,o),
-(226,-12,cs),
-(175,-12,o),
-(131,4,o),
-(92,38,cs),
-(53,72,o),
-(34,113,o),
-(34,160,cs)
-);
+ref = "ca-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = 1;
+width = 92;
+},
+{
+position = 300;
+width = 72;
+},
+{
+position = 300;
+width = 80;
+},
+{
+position = 426;
+width = 80;
+},
+{
+position = 506;
+width = 83;
+},
+{
+position = 657;
+width = 90;
+}
+);
+vhints = (
+{
+position = 108;
+width = 87;
+},
+{
+position = 229;
+width = 87;
+},
+{
+position = 335;
+width = 81;
+},
+{
+position = 568;
+width = 10;
+}
+);
+};
+};
 vertWidth = 0;
-width = 567;
+width = 801;
 }
 );
 note = "";

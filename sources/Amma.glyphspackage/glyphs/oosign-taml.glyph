@@ -1,25 +1,36 @@
 {
-color = (247,230,0,255);
 glyphname = "oosign-taml";
-lastChange = "2018-12-17 07:29:56 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+pos = (16,0);
+ref = "eesign-taml";
+},
+{
+pos = (504,0);
+ref = "aasign-taml";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1075;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
-ref = "esign-sinh";
+pos = (16,0);
+ref = "eesign-taml";
 },
 {
-pos = (821,0);
-ref = "aasign-sinh";
-},
-{
-pos = (1200,100);
-ref = "virama-sinh";
+pos = (504,0);
+ref = "aasign-taml";
 }
 );
 vertWidth = 0;
-width = 1345;
+width = 1075;
 }
 );
 note = "";

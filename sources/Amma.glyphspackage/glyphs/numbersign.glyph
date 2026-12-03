@@ -1,0 +1,94 @@
+{
+glyphname = numbersign;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(269,675,l),
+(73,0,l),
+(161,0,l),
+(356,675,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(487,675,l),
+(292,0,l),
+(380,0,l),
+(574,675,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(87,503,l),
+(87,430,l),
+(634,430,l),
+(634,503,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(20,262,l),
+(20,189,l),
+(566,190,l),
+(566,262,l)
+);
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 654;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+closed = 1;
+nodes = (
+(269,675,l),
+(73,0,l),
+(161,0,l),
+(356,675,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(487,675,l),
+(292,0,l),
+(380,0,l),
+(574,675,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(87,503,l),
+(87,430,l),
+(634,430,l),
+(634,503,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(20,262,l),
+(20,189,l),
+(566,190,l),
+(566,262,l)
+);
+}
+);
+vertWidth = 0;
+width = 654;
+}
+);
+note = "";
+unicode = 35;
+}

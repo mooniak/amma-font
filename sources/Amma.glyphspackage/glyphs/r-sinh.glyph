@@ -1,0 +1,36 @@
+{
+glyphname = "r-sinh";
+lastChange = "2020-06-04 12:13:09 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "ra-sinh";
+},
+{
+pos = (900,100);
+ref = "virama-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 1046;
+};
+vertWidth = 0;
+};
+layerId = "FDB844D3-6113-4F20-A391-626B83580871";
+shapes = (
+{
+ref = "ra-sinh";
+},
+{
+pos = (900,100);
+ref = "virama-sinh";
+}
+);
+vertWidth = 0;
+width = 1046;
+}
+);
+note = "";
+}

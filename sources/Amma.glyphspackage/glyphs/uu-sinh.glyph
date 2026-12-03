@@ -1,21 +1,72 @@
 {
-color = (247,230,0,255);
+color = 5;
 glyphname = "uu-sinh";
-lastChange = "2018-12-17 06:01:13 +0000";
+lastChange = "2020-06-07 06:59:41 +0000";
 layers = (
 {
+background = {
+shapes = (
+{
+pos = (580,0);
+ref = "vocaliclsign-sinh";
+},
+{
+ref = "u-sinh";
+}
+);
+userData = {
+com.schriftgestaltung.Glyphs.backgroundWidth = 977;
+};
+vertWidth = 0;
+};
 layerId = "FDB844D3-6113-4F20-A391-626B83580871";
 shapes = (
 {
 ref = "u-sinh";
 },
 {
-pos = (913,0);
+pos = (650,0);
 ref = "vocaliclsign-sinh";
 }
 );
+userData = {
+com.fontlab.hintData = {
+hhints = (
+{
+position = -296;
+width = 102;
+},
+{
+position = 365;
+width = 68;
+},
+{
+position = 533;
+width = 102;
+}
+);
+vhints = (
+{
+position = 58;
+width = 102;
+},
+{
+position = 162;
+width = 89;
+},
+{
+position = 351;
+width = 67;
+},
+{
+position = 516;
+width = 102;
+}
+);
+};
+};
 vertWidth = 0;
-width = 1653;
+width = 977;
 }
 );
 note = "";
