@@ -46,60 +46,33 @@ code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
 script sinh;
 # al-lakuna / virama forms
 lookup PureConsonants {
-    sub ka-sinh virama-sinh by k-sinh;  # ka + virama
     sub kha-sinh virama-sinh by kh-sinh;  # kha + virama
-    sub ga-sinh virama-sinh by g-sinh;  # ga + virama
-    sub gha-sinh virama-sinh by gh-sinh;  # gha + virama
     sub nga-sinh virama-sinh by ng-sinh;  # nga + virama
-    sub nnga-sinh virama-sinh by nng-sinh;  # nnga + virama
     sub ca-sinh virama-sinh by c-sinh;  # ca + virama
     sub cha-sinh virama-sinh by ch-sinh;  # cha + virama
     sub ja-sinh virama-sinh by j-sinh;  # ja + virama
     sub jha-sinh virama-sinh by jh-sinh;  # jha + virama
-    sub nya-sinh virama-sinh by ny-sinh;  # nya + virama
     sub tta-sinh virama-sinh by tt-sinh;  # tta + virama
     sub ttha-sinh virama-sinh by tth-sinh;  # ttha + virama
     sub dda-sinh virama-sinh by dd-sinh;  # dda + virama
     sub ddha-sinh virama-sinh by ddh-sinh;  # ddha + virama
-    sub nna-sinh virama-sinh by nn-sinh;  # nna + virama
     sub nndda-sinh virama-sinh by nndd-sinh;  # nndda + virama
-    sub ta-sinh virama-sinh by t-sinh;  # ta + virama
     sub tha-sinh virama-sinh by th-sinh;  # tha + virama
-    sub da-sinh virama-sinh by d-sinh;  # da + virama
     sub dha-sinh virama-sinh by dh-sinh;  # dha + virama
-    sub na-sinh virama-sinh by n-sinh;  # na + virama
-    sub pa-sinh virama-sinh by p-sinh;  # pa + virama
     sub pha-sinh virama-sinh by ph-sinh;  # pha + virama
     sub ba-sinh virama-sinh by b-sinh;  # ba + virama
-    sub bha-sinh virama-sinh by bh-sinh;  # bha + virama
     sub ma-sinh virama-sinh by m-sinh;  # ma + virama
     sub mba-sinh virama-sinh by mb-sinh;  # mba + virama
-    sub ya-sinh virama-sinh by y-sinh;  # ya + virama
     sub ra-sinh virama-sinh by r-sinh;  # ra + virama
-    sub la-sinh virama-sinh by l-sinh;  # la + virama
     sub va-sinh virama-sinh by v-sinh;  # va + virama
-    sub sha-sinh virama-sinh by sh-sinh;  # sha + virama
-    sub sa-sinh virama-sinh by s-sinh;  # sa + virama
-    sub ha-sinh virama-sinh by h-sinh;  # ha + virama
-    sub lla-sinh virama-sinh by ll-sinh;  # lla + virama
-    sub fa-sinh virama-sinh by f-sinh;  # fa + virama
-    sub jnya-sinh virama-sinh by jny-sinh;  # jnya + virama
     sub nyja-sinh virama-sinh by nyj-sinh;  # nyja + virama
 } PureConsonants;
 lookup VowelLig_abvs {
     lookupflag UseMarkFilteringSet [virama-sinh isign-sinh iisign-sinh usign-sinh uusign-sinh];
-    sub ka-sinh isign-sinh by kI-sinh;  # ka + isign
-    sub ka-sinh iisign-sinh by kIi-sinh;  # ka + iisign
     sub kha-sinh isign-sinh by khI-sinh;  # kha + isign
     sub kha-sinh iisign-sinh by khIi-sinh;  # kha + iisign
-    sub ga-sinh isign-sinh by gI-sinh;  # ga + isign
-    sub ga-sinh iisign-sinh by gIi-sinh;  # ga + iisign
-    sub gha-sinh isign-sinh by ghI-sinh;  # gha + isign
-    sub gha-sinh iisign-sinh by ghIi-sinh;  # gha + iisign
     sub nga-sinh isign-sinh by ngI-sinh;  # nga + isign
     sub nga-sinh iisign-sinh by ngIi-sinh;  # nga + iisign
-    sub nnga-sinh isign-sinh by nngI-sinh;  # nnga + isign
-    sub nnga-sinh iisign-sinh by nngIi-sinh;  # nnga + iisign
     sub ca-sinh isign-sinh by cI-sinh;  # ca + isign
     sub ca-sinh iisign-sinh by cIi-sinh;  # ca + iisign
     sub cha-sinh isign-sinh by chI-sinh;  # cha + isign
@@ -108,8 +81,6 @@ lookup VowelLig_abvs {
     sub ja-sinh iisign-sinh by jIi-sinh;  # ja + iisign
     sub jha-sinh isign-sinh by jhI-sinh;  # jha + isign
     sub jha-sinh iisign-sinh by jhIi-sinh;  # jha + iisign
-    sub nya-sinh isign-sinh by nyI-sinh;  # nya + isign
-    sub nya-sinh iisign-sinh by nyIi-sinh;  # nya + iisign
     sub tta-sinh isign-sinh by ttI-sinh;  # tta + isign
     sub tta-sinh iisign-sinh by ttIi-sinh;  # tta + iisign
     sub ttha-sinh isign-sinh by tthI-sinh;  # ttha + isign
@@ -122,50 +93,24 @@ lookup VowelLig_abvs {
     sub nna-sinh iisign-sinh by nnIi-sinh;  # nna + iisign
     sub nndda-sinh isign-sinh by nnddI-sinh;  # nndda + isign
     sub nndda-sinh iisign-sinh by nnddIi-sinh;  # nndda + iisign
-    sub ta-sinh isign-sinh by tI-sinh;  # ta + isign
-    sub ta-sinh iisign-sinh by tIi-sinh;  # ta + iisign
     sub tha-sinh isign-sinh by thI-sinh;  # tha + isign
     sub tha-sinh iisign-sinh by thIi-sinh;  # tha + iisign
     sub da-sinh isign-sinh by dI-sinh;  # da + isign
     sub da-sinh iisign-sinh by dIi-sinh;  # da + iisign
     sub dha-sinh isign-sinh by dhI-sinh;  # dha + isign
     sub dha-sinh iisign-sinh by dhIi-sinh;  # dha + iisign
-    sub na-sinh isign-sinh by nI-sinh;  # na + isign
-    sub na-sinh iisign-sinh by nIi-sinh;  # na + iisign
-    sub pa-sinh isign-sinh by pI-sinh;  # pa + isign
-    sub pa-sinh iisign-sinh by pIi-sinh;  # pa + iisign
     sub pha-sinh isign-sinh by phI-sinh;  # pha + isign
     sub pha-sinh iisign-sinh by phIi-sinh;  # pha + iisign
     sub ba-sinh isign-sinh by bI-sinh;  # ba + isign
     sub ba-sinh iisign-sinh by bIi-sinh;  # ba + iisign
-    sub bha-sinh isign-sinh by bhI-sinh;  # bha + isign
-    sub bha-sinh iisign-sinh by bhIi-sinh;  # bha + iisign
     sub ma-sinh isign-sinh by mI-sinh;  # ma + isign
     sub ma-sinh iisign-sinh by mIi-sinh;  # ma + iisign
     sub mba-sinh isign-sinh by mbI-sinh;  # mba + isign
     sub mba-sinh iisign-sinh by mbIi-sinh;  # mba + iisign
-    sub ya-sinh isign-sinh by yI-sinh;  # ya + isign
-    sub ya-sinh iisign-sinh by yIi-sinh;  # ya + iisign
     sub ra-sinh isign-sinh by rI-sinh;  # ra + isign
     sub ra-sinh iisign-sinh by rIi-sinh;  # ra + iisign
-    sub la-sinh isign-sinh by lI-sinh;  # la + isign
-    sub la-sinh iisign-sinh by lIi-sinh;  # la + iisign
     sub va-sinh isign-sinh by vI-sinh;  # va + isign
     sub va-sinh iisign-sinh by vIi-sinh;  # va + iisign
-    sub sha-sinh isign-sinh by shI-sinh;  # sha + isign
-    sub sha-sinh iisign-sinh by shIi-sinh;  # sha + iisign
-    sub ssa-sinh isign-sinh by ssI-sinh;  # ssa + isign
-    sub ssa-sinh iisign-sinh by ssIi-sinh;  # ssa + iisign
-    sub sa-sinh isign-sinh by sI-sinh;  # sa + isign
-    sub sa-sinh iisign-sinh by sIi-sinh;  # sa + iisign
-    sub ha-sinh isign-sinh by hI-sinh;  # ha + isign
-    sub ha-sinh iisign-sinh by hIi-sinh;  # ha + iisign
-    sub lla-sinh isign-sinh by llI-sinh;  # lla + isign
-    sub lla-sinh iisign-sinh by llIi-sinh;  # lla + iisign
-    sub fa-sinh isign-sinh by fI-sinh;  # fa + isign
-    sub fa-sinh iisign-sinh by fIi-sinh;  # fa + iisign
-    sub jnya-sinh isign-sinh by jnyI-sinh;  # jnya + isign
-    sub jnya-sinh iisign-sinh by jnyIi-sinh;  # jnya + iisign
     sub nyja-sinh isign-sinh by nyjI-sinh;  # nyja + isign
     sub nyja-sinh iisign-sinh by nyjIi-sinh;  # nyja + iisign
     sub kh-sinh isign-sinh by khI-sinh;  # kh + isign
@@ -206,8 +151,6 @@ lookup VowelLig_abvs {
     sub r-sinh iisign-sinh by rIi-sinh;  # r + iisign
     sub v-sinh isign-sinh by vI-sinh;  # v + isign
     sub v-sinh iisign-sinh by vIi-sinh;  # v + iisign
-    sub jny-sinh isign-sinh by jnyI-sinh;  # jny + isign
-    sub jny-sinh iisign-sinh by jnyIi-sinh;  # jny + iisign
     sub nyj-sinh isign-sinh by nyjI-sinh;  # nyj + isign
     sub nyj-sinh iisign-sinh by nyjIi-sinh;  # nyj + iisign
 } VowelLig_abvs;";
@@ -220,122 +163,34 @@ script sinh;
 lookup VowelLig_blws {
     sub ka-sinh usign-sinh by kU-sinh;  # ka + usign
     sub ka-sinh uusign-sinh by kUu-sinh;  # ka + uusign
-    sub kha-sinh usign-sinh by khU-sinh;  # kha + usign
-    sub kha-sinh uusign-sinh by khUu-sinh;  # kha + uusign
     sub ga-sinh usign-sinh by gU-sinh;  # ga + usign
     sub ga-sinh uusign-sinh by gUu-sinh;  # ga + uusign
-    sub gha-sinh usign-sinh by ghU-sinh;  # gha + usign
-    sub gha-sinh uusign-sinh by ghUu-sinh;  # gha + uusign
     sub nnga-sinh usign-sinh by nngU-sinh;  # nnga + usign
     sub nnga-sinh uusign-sinh by nngUu-sinh;  # nnga + uusign
-    sub ca-sinh usign-sinh by cU-sinh;  # ca + usign
-    sub ca-sinh uusign-sinh by cUu-sinh;  # ca + uusign
-    sub cha-sinh usign-sinh by chU-sinh;  # cha + usign
-    sub cha-sinh uusign-sinh by chUu-sinh;  # cha + uusign
-    sub ja-sinh usign-sinh by jU-sinh;  # ja + usign
-    sub ja-sinh uusign-sinh by jUu-sinh;  # ja + uusign
-    sub jha-sinh usign-sinh by jhU-sinh;  # jha + usign
-    sub jha-sinh uusign-sinh by jhUu-sinh;  # jha + uusign
     sub nya-sinh usign-sinh by nyU-sinh;  # nya + usign
     sub nya-sinh uusign-sinh by nyUu-sinh;  # nya + uusign
-    sub tta-sinh usign-sinh by ttU-sinh;  # tta + usign
-    sub tta-sinh uusign-sinh by ttUu-sinh;  # tta + uusign
-    sub ttha-sinh usign-sinh by tthU-sinh;  # ttha + usign
-    sub ttha-sinh uusign-sinh by tthUu-sinh;  # ttha + uusign
-    sub dda-sinh usign-sinh by ddU-sinh;  # dda + usign
-    sub dda-sinh uusign-sinh by ddUu-sinh;  # dda + uusign
-    sub ddha-sinh usign-sinh by ddhU-sinh;  # ddha + usign
-    sub ddha-sinh uusign-sinh by ddhUu-sinh;  # ddha + uusign
-    sub nna-sinh usign-sinh by nnU-sinh;  # nna + usign
-    sub nna-sinh uusign-sinh by nnUu-sinh;  # nna + uusign
-    sub nndda-sinh usign-sinh by nnddU-sinh;  # nndda + usign
-    sub nndda-sinh uusign-sinh by nnddUu-sinh;  # nndda + uusign
     sub ta-sinh usign-sinh by tU-sinh;  # ta + usign
     sub ta-sinh uusign-sinh by tUu-sinh;  # ta + uusign
-    sub tha-sinh usign-sinh by thU-sinh;  # tha + usign
-    sub tha-sinh uusign-sinh by thUu-sinh;  # tha + uusign
     sub da-sinh usign-sinh by dU-sinh;  # da + usign
     sub da-sinh uusign-sinh by dUu-sinh;  # da + uusign
-    sub dha-sinh usign-sinh by dhU-sinh;  # dha + usign
-    sub dha-sinh uusign-sinh by dhUu-sinh;  # dha + uusign
     sub nda-sinh usign-sinh by ndU-sinh;  # nda + usign
     sub nda-sinh uusign-sinh by ndUu-sinh;  # nda + uusign
-    sub pa-sinh usign-sinh by pU-sinh;  # pa + usign
-    sub pa-sinh uusign-sinh by pUu-sinh;  # pa + uusign
-    sub pha-sinh usign-sinh by phU-sinh;  # pha + usign
-    sub pha-sinh uusign-sinh by phUu-sinh;  # pha + uusign
-    sub ba-sinh usign-sinh by bU-sinh;  # ba + usign
-    sub ba-sinh uusign-sinh by bUu-sinh;  # ba + uusign
     sub bha-sinh usign-sinh by bhU-sinh;  # bha + usign
     sub bha-sinh uusign-sinh by bhUu-sinh;  # bha + uusign
-    sub ma-sinh usign-sinh by mU-sinh;  # ma + usign
-    sub ma-sinh uusign-sinh by mUu-sinh;  # ma + uusign
-    sub mba-sinh usign-sinh by mbU-sinh;  # mba + usign
-    sub mba-sinh uusign-sinh by mbUu-sinh;  # mba + uusign
-    sub ya-sinh usign-sinh by yU-sinh;  # ya + usign
-    sub ya-sinh uusign-sinh by yUu-sinh;  # ya + uusign
     sub ra-sinh usign-sinh by rU-sinh;  # ra + usign
     sub ra-sinh uusign-sinh by rUu-sinh;  # ra + uusign
     sub la-sinh usign-sinh by lU-sinh;  # la + usign
     sub la-sinh uusign-sinh by lUu-sinh;  # la + uusign
-    sub va-sinh usign-sinh by vU-sinh;  # va + usign
-    sub va-sinh uusign-sinh by vUu-sinh;  # va + uusign
     sub sha-sinh usign-sinh by shU-sinh;  # sha + usign
     sub sha-sinh uusign-sinh by shUu-sinh;  # sha + uusign
-    sub ssa-sinh usign-sinh by ssU-sinh;  # ssa + usign
-    sub ssa-sinh uusign-sinh by ssUu-sinh;  # ssa + uusign
-    sub sa-sinh usign-sinh by sU-sinh;  # sa + usign
-    sub sa-sinh uusign-sinh by sUu-sinh;  # sa + uusign
     sub ha-sinh usign-sinh by hU-sinh;  # ha + usign
     sub ha-sinh uusign-sinh by hUu-sinh;  # ha + uusign
     sub lla-sinh usign-sinh by llU-sinh;  # lla + usign
     sub lla-sinh uusign-sinh by llUu-sinh;  # lla + uusign
-    sub fa-sinh usign-sinh by fU-sinh;  # fa + usign
-    sub fa-sinh uusign-sinh by fUu-sinh;  # fa + uusign
     sub jnya-sinh usign-sinh by jnyU-sinh;  # jnya + usign
     sub jnya-sinh uusign-sinh by jnyUu-sinh;  # jnya + uusign
-    sub nyja-sinh usign-sinh by nyjU-sinh;  # nyja + usign
-    sub nyja-sinh uusign-sinh by nyjUu-sinh;  # nyja + uusign
-    sub kh-sinh usign-sinh by khU-sinh;  # kh + usign
-    sub kh-sinh uusign-sinh by khUu-sinh;  # kh + uusign
-    sub c-sinh usign-sinh by cU-sinh;  # c + usign
-    sub c-sinh uusign-sinh by cUu-sinh;  # c + uusign
-    sub ch-sinh usign-sinh by chU-sinh;  # ch + usign
-    sub ch-sinh uusign-sinh by chUu-sinh;  # ch + uusign
-    sub j-sinh usign-sinh by jU-sinh;  # j + usign
-    sub j-sinh uusign-sinh by jUu-sinh;  # j + uusign
-    sub jh-sinh usign-sinh by jhU-sinh;  # jh + usign
-    sub jh-sinh uusign-sinh by jhUu-sinh;  # jh + uusign
-    sub tt-sinh usign-sinh by ttU-sinh;  # tt + usign
-    sub tt-sinh uusign-sinh by ttUu-sinh;  # tt + uusign
-    sub tth-sinh usign-sinh by tthU-sinh;  # tth + usign
-    sub tth-sinh uusign-sinh by tthUu-sinh;  # tth + uusign
-    sub dd-sinh usign-sinh by ddU-sinh;  # dd + usign
-    sub dd-sinh uusign-sinh by ddUu-sinh;  # dd + uusign
-    sub ddh-sinh usign-sinh by ddhU-sinh;  # ddh + usign
-    sub ddh-sinh uusign-sinh by ddhUu-sinh;  # ddh + uusign
-    sub nndd-sinh usign-sinh by nnddU-sinh;  # nndd + usign
-    sub nndd-sinh uusign-sinh by nnddUu-sinh;  # nndd + uusign
-    sub th-sinh usign-sinh by thU-sinh;  # th + usign
-    sub th-sinh uusign-sinh by thUu-sinh;  # th + uusign
-    sub dh-sinh usign-sinh by dhU-sinh;  # dh + usign
-    sub dh-sinh uusign-sinh by dhUu-sinh;  # dh + uusign
-    sub ph-sinh usign-sinh by phU-sinh;  # ph + usign
-    sub ph-sinh uusign-sinh by phUu-sinh;  # ph + uusign
-    sub b-sinh usign-sinh by bU-sinh;  # b + usign
-    sub b-sinh uusign-sinh by bUu-sinh;  # b + uusign
-    sub m-sinh usign-sinh by mU-sinh;  # m + usign
-    sub m-sinh uusign-sinh by mUu-sinh;  # m + uusign
-    sub mb-sinh usign-sinh by mbU-sinh;  # mb + usign
-    sub mb-sinh uusign-sinh by mbUu-sinh;  # mb + uusign
     sub r-sinh usign-sinh by rU-sinh;  # r + usign
     sub r-sinh uusign-sinh by rUu-sinh;  # r + uusign
-    sub v-sinh usign-sinh by vU-sinh;  # v + usign
-    sub v-sinh uusign-sinh by vUu-sinh;  # v + uusign
-    sub jny-sinh usign-sinh by jnyU-sinh;  # jny + usign
-    sub jny-sinh uusign-sinh by jnyUu-sinh;  # jny + uusign
-    sub nyj-sinh usign-sinh by nyjU-sinh;  # nyj + usign
-    sub nyj-sinh uusign-sinh by nyjUu-sinh;  # nyj + uusign
 } VowelLig_blws;";
 tag = blws;
 },
@@ -348,30 +203,8 @@ lookup VowelLig_psts {
     sub ra-sinh aaesign-sinh by rAae-sinh;  # ra + aaesign
     sub r-sinh aesign-sinh by rAe-sinh;  # r + aesign
     sub r-sinh aaesign-sinh by rAae-sinh;  # r + aaesign
-} VowelLig_psts;
-# split-matra right components with virama
-lookup SignVirama {
-    sub aasign-sinh virama-sinh by aasign_virama-sinh;  # aasign + virama
-} SignVirama;";
+} VowelLig_psts;";
 tag = psts;
-},
-{
-code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
-# lankafea:script sinhala
-featureNames {
-    name \"Da Forms\";
-};
-script sinh;
-# Da forms: below-base signs on da-shaped bases
-lookup DaShape {
-    sub nya-sinh aasign-sinh by nyaa._c-sinh;  # nya + aasign (below-base ._c)
-    sub da-sinh aasign-sinh by daa._c-sinh;  # da + aasign (below-base ._c)
-    sub da-sinh aesign-sinh by dae._c-sinh;  # da + aesign (below-base ._c)
-    sub da-sinh vocalicrsign-sinh by dvocalicr._c-sinh;  # da + vocalicrsign (below-base ._c)
-    sub da-sinh vocalicrrsign-sinh by dvocalicrr._c-sinh;  # da + vocalicrrsign (below-base ._c)
-    sub jnya-sinh aasign-sinh by jnyaa._c-sinh;  # jnya + aasign (below-base ._c)
-} DaShape;";
-tag = ss01;
 },
 {
 code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
@@ -441,6 +274,23 @@ lookup SignLigatures_psts {
 script tml2;
 lookup SignLigatures_psts;";
 tag = psts;
+},
+{
+code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
+# lankafea:script tamil
+featureNames {
+    name \"Traditional orthography\";
+};
+script taml;
+# ணா னா றா
+lookup TraditionalAa {
+    sub nna-taml aasign-taml by nnAa-taml;  # nna + aasign
+    sub nnna-taml aasign-taml by nnnAa-taml;  # nnna + aasign
+    sub rra-taml aasign-taml by rrAa-taml;  # rra + aasign
+} TraditionalAa;
+script tml2;
+lookup TraditionalAa;";
+tag = ss09;
 }
 );
 fontMaster = (
