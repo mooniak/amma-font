@@ -3,28 +3,13 @@
 .formatVersion = 3;
 customParameters = (
 {
-name = hheaAscender;
-value = 866;
+name = fsType;
+value = (
+);
 },
 {
-name = hheaDescender;
-value = -380;
-},
-{
-name = hheaLineGap;
-value = 0;
-},
-{
-name = typoAscender;
-value = 1400;
-},
-{
-name = typoDescender;
-value = -648;
-},
-{
-name = typoLineGap;
-value = 20;
+name = vendorID;
+value = MNIK;
 },
 {
 name = underlinePosition;
@@ -35,250 +20,8 @@ name = underlineThickness;
 value = 24;
 },
 {
-name = versionString;
-value = "Version 2.00";
-},
-{
-name = vendorID;
-value = mnik;
-},
-{
 name = description;
 value = "A typeface combining the Sinhala and Tamil letterforms.";
-},
-{
-name = postscriptFontName;
-value = "Amma-Regular";
-},
-{
-name = preferredFamilyName;
-value = Amma;
-},
-{
-name = styleMapStyleName;
-value = regular;
-},
-{
-name = winAscent;
-value = 866;
-},
-{
-name = winDescent;
-value = 363;
-},
-{
-name = weightClass;
-value = 400;
-},
-{
-name = widthClass;
-value = 5;
-},
-{
-name = glyphOrder;
-value = (
-"a-sinh",
-"aa-sinh",
-"ae-sinh",
-"aae-sinh",
-"i-sinh",
-"ii-sinh",
-"u-sinh",
-"uu-sinh",
-"vocalicr-sinh",
-"vocalicrr-sinh",
-"vocalicl-sinh",
-"vocalicll-sinh",
-"e-sinh",
-"ee-sinh",
-"ai-sinh",
-"o-sinh",
-"oo-sinh",
-"au-sinh",
-"ka-sinh",
-"kha-sinh",
-"ga-sinh",
-"gha-sinh",
-"nga-sinh",
-"nnga-sinh",
-"ca-sinh",
-"cha-sinh",
-"ja-sinh",
-"jha-sinh",
-"nya-sinh",
-"jnya-sinh",
-"nyja-sinh",
-"tta-sinh",
-"ttha-sinh",
-"dda-sinh",
-"ddha-sinh",
-"nna-sinh",
-"nndda-sinh",
-"ta-sinh",
-"tha-sinh",
-"da-sinh",
-"dha-sinh",
-"na-sinh",
-"nda-sinh",
-"pa-sinh",
-"pha-sinh",
-"ba-sinh",
-"bha-sinh",
-"ma-sinh",
-"mba-sinh",
-"ya-sinh",
-"ra-sinh",
-"la-sinh",
-"va-sinh",
-"sha-sinh",
-"ssa-sinh",
-"sa-sinh",
-"ha-sinh",
-"lla-sinh",
-"fa-sinh",
-"aaesign-sinh",
-"aesign-sinh",
-"aisign-sinh",
-"ausign-sinh",
-"esign-sinh",
-"eesign-sinh",
-"isign-sinh",
-"iisign-sinh",
-"vocalicllsign-sinh",
-"vocaliclsign-sinh",
-"osign-sinh",
-"oosign-sinh",
-"vocalicrsign-sinh",
-"vocalicrrsign-sinh",
-"usign-sinh",
-"uusign-sinh",
-"virama-sinh",
-"anusvaraya-sinh",
-"visargaya-sinh",
-"aasign-sinh",
-"aasign_virama-sinh",
-"a-taml",
-"aa-taml",
-"i-taml",
-"ii-taml",
-"u-taml",
-"uu-taml",
-"e-taml",
-"ee-taml",
-"ai-taml",
-"o-taml",
-"oo-taml",
-"au-taml",
-"ka-taml",
-"nga-taml",
-"ca-taml",
-"ja-taml",
-"nya-taml",
-"tta-taml",
-"nna-taml",
-"ta-taml",
-"na-taml",
-"nnna-taml",
-"pa-taml",
-"ma-taml",
-"ya-taml",
-"ra-taml",
-"rra-taml",
-"la-taml",
-"lla-taml",
-"zha-taml",
-"va-taml",
-"sha-taml",
-"ssa-taml",
-"sa-taml",
-"ha-taml",
-"om-taml",
-"visargaya-taml",
-"ten-taml",
-"hundred-taml",
-"thousand-taml",
-"zero-taml",
-"one-taml",
-"two-taml",
-"three-taml",
-"four-taml",
-"five-taml",
-"six-taml",
-"seven-taml",
-"eight-taml",
-"nine-taml",
-"signday-taml",
-"signmonth-taml",
-"signyear-taml",
-"signdebit-taml",
-"signcredit-taml",
-"signasabove-taml",
-"signnumber-taml",
-"indianrupee-taml",
-"iisign-taml",
-"virama-taml",
-"anusvaraya-taml",
-"aasign-taml",
-"isign-taml",
-"usign-taml",
-"uusign-taml",
-"esign-taml",
-"eesign-taml",
-"aisign-taml",
-"osign-taml",
-"oosign-taml",
-"ausign-taml",
-"aulengthmark-taml",
-"kSsI-taml",
-"kSsIi-taml",
-"kSs-taml",
-"shree-taml",
-zero,
-one,
-two,
-three,
-four,
-horizontalbar,
-hyphentwo,
-five,
-six,
-seven,
-eight,
-nine,
-nonbreakinghyphen,
-space,
-nbspace,
-zerowidthnonjoiner,
-zerowidthjoiner,
-.notdef,
-CR,
-period,
-"kunddaliya",
-comma,
-colon,
-semicolon,
-ellipsis,
-exclam,
-exclamdown,
-figuredash,
-question,
-periodcentered,
-bullet,
-asterisk,
-hyphen,
-softhyphen,
-endash,
-emdash,
-parenleft,
-parenright,
-braceleft,
-braceright,
-bracketleft,
-bracketright,
-divisionslash,
-dottedCircle,
-mooniak
-);
 }
 );
 date = "2018-12-18 10:44:50 +0000";
@@ -325,28 +68,8 @@ name = underlineThickness;
 value = 24;
 },
 {
-name = versionString;
-value = "Version 2.00";
-},
-{
-name = vendorID;
-value = mnik;
-},
-{
 name = description;
 value = "A typeface combining the Sinhala and Tamil letterforms.";
-},
-{
-name = postscriptFontName;
-value = "Amma-Regular";
-},
-{
-name = preferredFamilyName;
-value = Amma;
-},
-{
-name = styleMapStyleName;
-value = regular;
 },
 {
 name = winAscent;
@@ -355,14 +78,6 @@ value = 866;
 {
 name = winDescent;
 value = 363;
-},
-{
-name = weightClass;
-value = 400;
-},
-{
-name = widthClass;
-value = 5;
 }
 );
 id = "FDB844D3-6113-4F20-A391-626B83580871";
@@ -420,23 +135,51 @@ type = "italic angle";
 properties = (
 {
 key = copyrights;
-value = "Copyright (c) 2013–2026 Pathum Egodawatta";
+values = (
+{
+language = dflt;
+value = "Copyright 2013 The Amma Project Authors (https://github.com/mooniak/amma-font)";
+}
+);
 },
 {
 key = designers;
-value = "Pathum Egodawatta";
-},
+values = (
 {
-key = designerURL;
-value = mooniak.com;
+language = dflt;
+value = "Pathum Egodawatta";
+}
+);
 },
 {
 key = manufacturers;
+values = (
+{
+language = dflt;
 value = mooniak;
+}
+);
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org";
+}
+);
+},
+{
+key = designerURL;
+value = "http://www.mooniak.com/";
 },
 {
 key = manufacturerURL;
-value = "https://github.com/mooniak/amma";
+value = "https://mooniak.com/";
+},
+{
+key = licenseURL;
+value = "https://openfontlicense.org";
 }
 );
 stems = (

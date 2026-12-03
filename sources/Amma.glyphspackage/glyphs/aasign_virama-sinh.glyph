@@ -1,4 +1,5 @@
 {
+category = Mark;
 color = (247,230,0,255);
 glyphname = "aasign_virama-sinh";
 lastChange = "2018-12-17 06:01:13 +0000";
@@ -19,4 +20,5 @@ width = 524;
 }
 );
 note = "";
+subCategory = Spacing;
 }
