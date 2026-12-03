@@ -44,85 +44,6 @@ features = (
 code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
 # lankafea:script sinhala
 script sinh;
-# stacked consonant conjuncts
-lookup ConjunctLigatures {
-    sub ka-sinh virama-sinh zerowidthjoiner ra-sinh by kRa-sinh;  # k + r
-    sub kha-sinh virama-sinh zerowidthjoiner ra-sinh by khRa-sinh;  # kh + r
-    sub ga-sinh virama-sinh zerowidthjoiner ra-sinh by gRa-sinh;  # g + r
-    sub gha-sinh virama-sinh zerowidthjoiner ra-sinh by ghRa-sinh;  # gh + r
-    sub ca-sinh virama-sinh zerowidthjoiner ra-sinh by cRa-sinh;  # c + r
-    sub ja-sinh virama-sinh zerowidthjoiner ra-sinh by jRa-sinh;  # j + r
-    sub jha-sinh virama-sinh zerowidthjoiner ra-sinh by jhRa-sinh;  # jh + r
-    sub nyja-sinh virama-sinh zerowidthjoiner ra-sinh by nyjRa-sinh;  # nyj + r
-    sub dda-sinh virama-sinh zerowidthjoiner ra-sinh by ddRa-sinh;  # dd + r
-    sub ta-sinh virama-sinh zerowidthjoiner ra-sinh by tRa-sinh;  # t + r
-    sub dha-sinh virama-sinh zerowidthjoiner ra-sinh by dhRa-sinh;  # dh + r
-    sub pa-sinh virama-sinh zerowidthjoiner ra-sinh by pRa-sinh;  # p + r
-    sub ba-sinh virama-sinh zerowidthjoiner ra-sinh by bRa-sinh;  # b + r
-    sub bha-sinh virama-sinh zerowidthjoiner ra-sinh by bhRa-sinh;  # bh + r
-    sub ma-sinh virama-sinh zerowidthjoiner ra-sinh by mRa-sinh;  # m + r
-    sub va-sinh virama-sinh zerowidthjoiner ra-sinh by vRa-sinh;  # v + r
-    sub sa-sinh virama-sinh zerowidthjoiner ra-sinh by sRa-sinh;  # s + r
-    sub ha-sinh virama-sinh zerowidthjoiner ra-sinh by hRa-sinh;  # h + r
-    sub fa-sinh virama-sinh zerowidthjoiner ra-sinh by fRa-sinh;  # f + r
-} ConjunctLigatures;";
-tag = akhn;
-},
-{
-code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
-# lankafea:script sinhala
-script sinh;
-lookup Reph {
-    sub ra-sinh virama-sinh zerowidthjoiner by repha-sinh;  # ra + virama + zwj -> repaya
-} Reph;";
-tag = rphf;
-},
-{
-code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
-# lankafea:script sinhala
-script sinh;
-# rakaransaya / yansaya / touching sign
-lookup BelowBaseForms {
-    sub virama-sinh zerowidthjoiner ra-sinh by rasign-sinh;  # virama + zwj + ra -> rakaransaya
-} BelowBaseForms;
-# precomposed rakaransaya ligatures
-lookup RakarLigatures {
-    sub ka-sinh rasign-sinh by kRa-sinh;  # ka + rasign
-    sub kha-sinh rasign-sinh by khRa-sinh;  # kha + rasign
-    sub ga-sinh rasign-sinh by gRa-sinh;  # ga + rasign
-    sub gha-sinh rasign-sinh by ghRa-sinh;  # gha + rasign
-    sub ca-sinh rasign-sinh by cRa-sinh;  # ca + rasign
-    sub ja-sinh rasign-sinh by jRa-sinh;  # ja + rasign
-    sub jha-sinh rasign-sinh by jhRa-sinh;  # jha + rasign
-    sub dda-sinh rasign-sinh by ddRa-sinh;  # dda + rasign
-    sub ta-sinh rasign-sinh by tRa-sinh;  # ta + rasign
-    sub dha-sinh rasign-sinh by dhRa-sinh;  # dha + rasign
-    sub pa-sinh rasign-sinh by pRa-sinh;  # pa + rasign
-    sub ba-sinh rasign-sinh by bRa-sinh;  # ba + rasign
-    sub bha-sinh rasign-sinh by bhRa-sinh;  # bha + rasign
-    sub ma-sinh rasign-sinh by mRa-sinh;  # ma + rasign
-    sub va-sinh rasign-sinh by vRa-sinh;  # va + rasign
-    sub sa-sinh rasign-sinh by sRa-sinh;  # sa + rasign
-    sub ha-sinh rasign-sinh by hRa-sinh;  # ha + rasign
-    sub fa-sinh rasign-sinh by fRa-sinh;  # fa + rasign
-    sub nyja-sinh rasign-sinh by nyjRa-sinh;  # nyja + rasign
-    sub kh-sinh rasign-sinh by khRa-sinh;  # kh + rasign
-    sub c-sinh rasign-sinh by cRa-sinh;  # c + rasign
-    sub j-sinh rasign-sinh by jRa-sinh;  # j + rasign
-    sub jh-sinh rasign-sinh by jhRa-sinh;  # jh + rasign
-    sub dd-sinh rasign-sinh by ddRa-sinh;  # dd + rasign
-    sub dh-sinh rasign-sinh by dhRa-sinh;  # dh + rasign
-    sub b-sinh rasign-sinh by bRa-sinh;  # b + rasign
-    sub m-sinh rasign-sinh by mRa-sinh;  # m + rasign
-    sub v-sinh rasign-sinh by vRa-sinh;  # v + rasign
-    sub nyj-sinh rasign-sinh by nyjRa-sinh;  # nyj + rasign
-} RakarLigatures;";
-tag = vatu;
-},
-{
-code = "# lankafea:generated v1 — do not edit; regenerate with lankafea
-# lankafea:script sinhala
-script sinh;
 # al-lakuna / virama forms
 lookup PureConsonants {
     sub ka-sinh virama-sinh by k-sinh;  # ka + virama
@@ -165,19 +86,6 @@ lookup PureConsonants {
     sub jnya-sinh virama-sinh by jny-sinh;  # jnya + virama
     sub nyja-sinh virama-sinh by nyj-sinh;  # nyja + virama
 } PureConsonants;
-# conjunct + virama forms
-lookup PureConjuncts {
-    sub bRa-sinh virama-sinh by bR-sinh;  # bRa + virama
-    sub bhRa-sinh virama-sinh by bhR-sinh;  # bhRa + virama
-    sub cRa-sinh virama-sinh by cR-sinh;  # cRa + virama
-    sub ddRa-sinh virama-sinh by ddR-sinh;  # ddRa + virama
-    sub fRa-sinh virama-sinh by fR-sinh;  # fRa + virama
-    sub ghRa-sinh virama-sinh by ghR-sinh;  # ghRa + virama
-    sub hRa-sinh virama-sinh by hR-sinh;  # hRa + virama
-    sub jRa-sinh virama-sinh by jR-sinh;  # jRa + virama
-    sub jhRa-sinh virama-sinh by jhR-sinh;  # jhRa + virama
-    sub nyjRa-sinh virama-sinh by nyjR-sinh;  # nyjRa + virama
-} PureConjuncts;
 lookup VowelLig_abvs {
     lookupflag UseMarkFilteringSet [virama-sinh isign-sinh iisign-sinh usign-sinh uusign-sinh];
     sub ka-sinh isign-sinh by kI-sinh;  # ka + isign
@@ -302,28 +210,6 @@ lookup VowelLig_abvs {
     sub jny-sinh iisign-sinh by jnyIi-sinh;  # jny + iisign
     sub nyj-sinh isign-sinh by nyjI-sinh;  # nyj + isign
     sub nyj-sinh iisign-sinh by nyjIi-sinh;  # nyj + iisign
-    sub kRa-sinh iisign-sinh by kRIi-sinh;  # kRa + iisign
-    sub gRa-sinh iisign-sinh by gRIi-sinh;  # gRa + iisign
-    sub ghRa-sinh isign-sinh by ghRI-sinh;  # ghRa + isign
-    sub cRa-sinh isign-sinh by cRI-sinh;  # cRa + isign
-    sub cRa-sinh iisign-sinh by cRIi-sinh;  # cRa + iisign
-    sub jRa-sinh isign-sinh by jRI-sinh;  # jRa + isign
-    sub jRa-sinh iisign-sinh by jRIi-sinh;  # jRa + iisign
-    sub jhRa-sinh isign-sinh by jhRI-sinh;  # jhRa + isign
-    sub jhRa-sinh iisign-sinh by jhRIi-sinh;  # jhRa + iisign
-    sub ddRa-sinh isign-sinh by ddRI-sinh;  # ddRa + isign
-    sub ddRa-sinh iisign-sinh by ddRIi-sinh;  # ddRa + iisign
-    sub tRa-sinh iisign-sinh by tRIi-sinh;  # tRa + iisign
-    sub dhRa-sinh iisign-sinh by dhRIi-sinh;  # dhRa + iisign
-    sub pRa-sinh isign-sinh by pRI-sinh;  # pRa + isign
-    sub pRa-sinh iisign-sinh by pRIi-sinh;  # pRa + iisign
-    sub bRa-sinh iisign-sinh by bRIi-sinh;  # bRa + iisign
-    sub bhRa-sinh isign-sinh by bhRI-sinh;  # bhRa + isign
-    sub sRa-sinh isign-sinh by sRI-sinh;  # sRa + isign
-    sub hRa-sinh isign-sinh by hRI-sinh;  # hRa + isign
-    sub hRa-sinh iisign-sinh by hRIi-sinh;  # hRa + iisign
-    sub fRa-sinh isign-sinh by fRI-sinh;  # fRa + isign
-    sub fRa-sinh iisign-sinh by fRIi-sinh;  # fRa + iisign
 } VowelLig_abvs;";
 tag = abvs;
 },
