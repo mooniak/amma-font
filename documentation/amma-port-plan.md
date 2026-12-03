@@ -258,9 +258,9 @@ rebuilding if you changed font info (they are reused and keep old values).
 
 ## 8. Moving the repo to Mooniak <a id="8-move"></a>
 
-The naming standard wants `mooniak/amma-font`, and **that repo already exists** with the
-2018–2020 history (the source of the 2020 drawings). After D7, the recommended path keeps
-all three histories:
+**Done 2026-12-03.** The naming standard wants `mooniak/amma-font`, and that repo already
+existed with the 2018–2020 history (the source of the 2020 drawings). These steps keep all
+three histories (the fetch was done from a local clone after a network timeout):
 
 ```bash
 cd ~/src/github/mooniak/font-repos/amma-font
@@ -281,26 +281,24 @@ $PY -m mnik check amma --gate setup --online          # done when CLEAR
 in `sources/`, renamed). `main` stays as it is until the first release merges `dev` into it;
 its GPL `LICENSE` goes away then (D7: OFL).
 
-Then:
+Then, also done:
 
-- `pathumego/amma-typeface`: add a README line pointing at `mooniak/amma-font` and archive
-  it. Its Pages site keeps working from the archived repo. If the site should live under
-  mooniak.com instead, it's `documentation/website/` here.
-- `mooniak/amma` is already archived; update its description to point at `amma-font`.
-- `python -m mnik registry` in mooniak-font-tools, so the registry picks up `amma`.
-- Akuru shop and mooniak.com are separate gates (`--gate akuru`, `--gate website`), for later.
+- `pathumego/amma-typeface`: README points at `mooniak/amma-font`; description updated;
+  archived. Its Pages site (pathumego.com/amma-typeface) keeps working from the archived repo.
+  If the site should live under mooniak.com instead, it's `documentation/website/` here.
+- `mooniak/amma`: description points at `amma-font`; still archived.
+- `mnik registry` picked up `amma`.
 
-Each of these is an outward action. None has been done.
+Still to do, later: the Akuru shop and mooniak.com are separate gates (`--gate akuru`,
+`--gate website`); the first release (merging `dev` into `main`) needs the release gate.
 
 ## 9. Checklist status and to-dos <a id="9-checklist"></a>
 
-Setup gate: everything local passes (`fp-clean`, `license-files`, `docs-complete`,
-`readme-badges`, `template-current`, `config-sources`, `source-format`, `glyph-order`,
-`no-build-files-tracked`, `vertical-metrics`). Waiting on the push: `dev-branch`,
-`default-branch-dev`, `pages-live`, `local-ci-run` (run the clean-clone sequence in
-`docs/porting-a-font.md` after the push).
+Setup gate: **CLEAR** (`mnik check amma --gate setup --online`, 2026-12-03): CI green on
+`dev`, canary pre-release published, Pages at https://src.mooniak.com/amma-font/. Source
+gate CLEAR; `compare-builds`, `commit-hygiene` and `local-ci-run` signed.
 
-Font to-dos, to record with `mnik check item amma add …` once the repo is registered:
+Font to-dos, recorded in the checklist (`mnik check item amma-font list`):
 
 - D2, D3 (section 6).
 - **Review what was done by rule**: the 168 advance widths and 5 Tamil side bearings
