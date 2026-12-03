@@ -55,10 +55,10 @@ License.
 | **Scripts** | Sinhala and Tamil, drawn as one hybrid (no Latin letters; ASCII digits and basic punctuation only) |
 | **Styles** | Regular |
 | **Formats** | TTF, OTF and WOFF2 (`Amma-Regular.*`) |
-| **Glyphs** | 545 (214 mapped to Unicode code points: 80 Sinhala, 72 Tamil) |
+| **Glyphs** | 486 (214 mapped to Unicode code points: 80 Sinhala, 72 Tamil) |
 | **Units per em** | 1000 |
 | **Vertical metrics** | 860 / −348 in hhea, typo and win (the 2020 design's); under review (port plan, D3) |
-| **File size** | about 270 KB (TTF), 80 KB (OTF), 85 KB (WOFF2) |
+| **File size** | about 225 KB (TTF), 73 KB (OTF), 78 KB (WOFF2) |
 | **Source format** | [Glyphs](https://glyphsapp.com/) 3 package (`sources/Amma.glyphspackage`) |
 | **License** | [SIL Open Font License 1.1](OFL.txt) |
 
@@ -71,10 +71,11 @@ License.
 | Other | space, no-break space, ZWJ, ZWNJ, dotted circle, digits 0–9, punctuation, quotes, & @ # $ |
 
 Beyond the code points, the font draws consonant + al-lakuna forms, the ි/ී and ු/ූ
-forms, rakaransaya, repaya, the Tamil ு/ூ forms, ஸ்ரீ and the traditional ணா னா றா.
+forms, the Tamil ு/ூ forms, ஸ்ரீ and the traditional ணா னா றா. **Amma has no repaya and no
+rakaransaya** by design: ර්‍ + letter and letter + ්‍ර show as their plain parts.
 Against the Sinhala and Tamil coverage of
-[Lankaverse Sans](https://github.com/mooniak/lankaverse-sans-font) it has 179 of 238
-Sinhala and 110 of 183 Tamil glyphs.
+[Lankaverse Sans](https://github.com/mooniak/lankaverse-sans-font) (its repaya and
+rakaransaya forms left out) it has 177 of 229 Sinhala and 110 of 183 Tamil glyphs.
 [`documentation/glyphset-gap.tsv`](documentation/glyphset-gap.tsv) lists every missing glyph,
 and [`documentation/amma-port-plan.md`](documentation/amma-port-plan.md) explains the order
 of work and how the hybrid design saves drawing.
@@ -87,7 +88,6 @@ every glyph it needs, so each glyph added switches its rules on.
 
 | Script | Feature | Does |
 |---|---|---|
-| Sinhala | `rphf`, `vatu`, `akhn` | repaya, rakaransaya, conjuncts |
 | Sinhala | `abvs`, `blws`, `psts` | consonant + ි ී ු ූ ් forms, ා් in ෝ |
 | Sinhala | `ss01` | alternate forms where drawn |
 | Tamil | `akhn`, `abvs`, `psts` | ஸ்ரீ, consonant + ு ூ forms, traditional forms |
@@ -149,4 +149,5 @@ The supplementary material and documentation in `documentation/archive/` and
   from `mooniak/amma-font`) becomes the source: 545 glyphs instead of 202. Moved to the
   Mooniak workflow: Glyphs package source, LankaGlyphset glyph names, Mooniak metadata,
   lankafea-generated Sinhala and Tamil features, spacing of the 2020 ligatures finished,
-  Tamil pulli anchors, CI with canary/dev/release channels.
+  Tamil pulli anchors, CI with canary/dev/release channels. Repaya and rakaransaya
+  removed.

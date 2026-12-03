@@ -1,7 +1,4 @@
 glyph	script	level	text	how	note
-dRa-sinh	sinh	kernel	ද්‍ර	draw	
-nDRa-sinh	sinh	kernel	න්‍ද්‍ර	draw	
-nyRa-sinh	sinh	kernel	ඤ්‍ර	draw	
 usign-sinh.01	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
 usign-sinh.02	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
 usign-sinh.03	sinh	kernel	ු	draw	Lankaverse-specific u-sign variants: only if Amma's u-signs collide
@@ -16,12 +13,10 @@ gDh-sinh	sinh	derived	ග්‍ධ්	draw
 gDhI-sinh	sinh	derived	ග්‍ධි	draw	
 gDhIi-sinh	sinh	derived	ග්‍ධී	draw	
 gDha-sinh	sinh	derived	ග්‍ධ	draw	
-jnyRa-sinh	sinh	derived	ඥ්‍ර	draw	
 kV-sinh	sinh	plus	ක්‍ව්	draw	
 kVI-sinh	sinh	plus	ක්‍වි	draw	
 kVIi-sinh	sinh	plus	ක්‍වී	draw	
 kVa-sinh	sinh	plus	ක්‍ව	draw	
-llRa-sinh	sinh	derived	ළ්‍ර	draw	
 nDU-sinh	sinh	derived	න්‍දු	draw	
 nDUu-sinh	sinh	derived	න්‍දූ	draw	
 nDa-sinh	sinh	plus	න්‍ද	draw	
@@ -38,11 +33,9 @@ nUu-sinh	sinh	derived	නූ	draw	or let the sign attach by anchor if the shapes
 nV-sinh	sinh	derived	න්‍ව්	draw	
 nVI-sinh	sinh	derived	න්‍වි	draw	
 nVIi-sinh	sinh	derived	න්‍වී	draw	
-ndRa-sinh	sinh	derived	ඳ්‍ර	draw	
 nyC-sinh	sinh	derived	ඤ්‍ච්	draw	
 nyCI-sinh	sinh	derived	ඤ්‍චි	draw	
 nyCIi-sinh	sinh	derived	ඤ්‍චී	draw	
-phRa-sinh	sinh	derived	ඵ්‍ර	draw	
 tTh-sinh	sinh	derived	ත්‍ථ්	draw	
 tThIi-sinh	sinh	plus	ත්‍ථී	draw	
 tTha-sinh	sinh	plus	ත්‍ථ	draw	
@@ -51,12 +44,12 @@ tVI-sinh	sinh	plus	ත්‍වි	draw
 tVIi-sinh	sinh	plus	ත්‍වී	draw	
 tVa-sinh	sinh	plus	ත්‍ව	draw	
 ttTth-sinh	sinh	derived	ට්‍ඨ්	draw	
-ttTthI-sinh	sinh	derived	ට්‍ඨි	draw	
 ttTthIi-sinh	sinh	derived	ට්‍ඨී	draw	
 dVa-sinh	sinh	pro	ද්‍ව	draw	
 nVa-sinh	sinh	pro	න්‍ව	draw	
 nyCa-sinh	sinh	pro	ඤ්‍ච	draw	
 touch-sinh	sinh			draw	consonant + al-lakuna form (draw, or let ් attach by anchor)
+ttTthI-sinh	sinh	derived	ට්‍ඨි	draw	
 ttTtha-sinh	sinh	pro	ට්‍ඨ	draw	
 aisign-taml.traditional	taml	kernel	ை	draw	optional (Pro / Lankaverse style alternate)
 ha-taml.alt	taml	kernel	ஹ	draw	optional (Pro / Lankaverse style alternate)

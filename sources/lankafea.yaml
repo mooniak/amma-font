@@ -3,6 +3,11 @@
 # LankaGlyphset standard; a rule is kept only when the font has every glyph it needs, so
 # each glyph the designer adds switches its rules on at the next `make features`.
 # This file holds only what is Amma's own (nothing yet).
+#
+# Amma has NO repaya and NO rakaransaya (designer's decision, 2026-12). lankafea has no
+# switch for them: they stay off because the font lacks their glyphs. Never add
+# repha-sinh, rasign-sinh or a ...Ra-sinh / ...R-sinh / ...RI-sinh glyph, or the rphf/vatu
+# rules come back at the next `make features`.
 # Reference: sinhala-font-tools/tools/feature-generator/docs/font-config.md
 # Plan and glyph-set gap: documentation/amma-port-plan.md
 sinhala:

@@ -1,11 +1,17 @@
 # Amma: review, port to the Mooniak workflow, and how to finish it
 
-*Updated 2026-12-03 on the local `dev` branch of `font-repos/amma-font`. Nothing has been
-pushed and no GitHub repo has been changed.*
+*Updated 2026-12-03.*
 
-The designer decided which source is Amma (D1): **the 2020 redrawn shapes in
-`mooniak/amma-font` are the latest design**. `dev` now carries that source, ported to the
-Mooniak workflow on top of the earlier port of the 2018 source (which stays in the history).
+The designer's decisions so far:
+
+- **D1**: the 2020 redrawn shapes in `mooniak/amma-font` are the latest design. `dev` carries
+  that source, ported to the Mooniak workflow on top of the earlier port of the 2018 source
+  (which stays in the history).
+- **D7**: the font is licensed under the **SIL Open Font License 1.1**, the 2020 drawings
+  included.
+- **No repaya and no rakaransaya.** Amma doesn't use them: the glyphs and all their shaping are
+  removed (section 2a). ර්‍ + letter and letter + ්‍ර render as their plain parts (ර් + letter,
+  letter + ් + ර).
 
 Standards this follows: the Mooniak port recipe (`mooniak-font-tools/docs/porting-a-font.md`,
 skill `mnik-port`), the naming standard (`docs/naming-standard.md`), the publishing checklist
@@ -80,6 +86,19 @@ What the 2020 source needed, and what was done (commit `9e875f4` unless marked):
 The 2018 க்ஷ forms (க்ஷ், க்ஷி, க்ஷீ) were dropped: old design, and unreachable without a
 base க்ஷ. They are in commit `ff09fa1` if wanted.
 
+### 2a. No repaya, no rakaransaya <a id="2a-no-rakar"></a>
+
+By the designer's decision (commit `1963c53`), Amma has neither. Deleted: the sign glyphs
+`repha-sinh` and `rasign-sinh`, and every precomposed rakaransaya form (`kRa-sinh`,
+`kRI-sinh`, `kRIi-sinh`, `kR-sinh` …), 59 glyphs in all; nothing else used them. lankafea
+generates a rule only when the font has every glyph it needs, so the regenerated features
+have no `rphf`, no `vatu`, and no other rule that reads ර + ් + ZWJ (Sinhala 372 → 290
+rules). The ZWJ spellings now render as their parts: ධර්‍මය → ධ ර් ම ය, ශ්‍රී → ශ් රී.
+
+**Keep it that way**: never add `repha-sinh`, `rasign-sinh` or a `…Ra-sinh` / `…R-sinh` /
+`…RI-sinh` glyph. Any of them switches rules back on at the next `make features`
+(`sources/lankafea.yaml` says so too). The Lankaverse gap list excludes these forms.
+
 ## 3. What has been done on `dev` <a id="3-done"></a>
 
 | Commit | Change |
@@ -92,19 +111,22 @@ base க்ஷ. They are in commit `ff09fa1` if wanted.
 | `9e875f4` | **The 2020 source** replaces the glyphs (section 2); its master and vertical metrics; designer credit adds Sanjaya Ekneligoda |
 | `d1afe4f` | Features regenerated: Sinhala 372 rules, Tamil 36 |
 | `1fa9eae` | Spacing and anchors (section 2) |
-| (docs commit) | This plan, `glyphset-gap.tsv`, README, credits, specimens updated for the 2020 source |
+| `3c26a63` | This plan, `glyphset-gap.tsv`, README, credits, specimens updated for the 2020 source |
+| `1963c53` | Repaya and rakaransaya removed: 59 glyphs and their rules (section 2a) |
+| (docs commit) | Docs for that; OFL recorded as decided |
 
 Checks on the 2020 port:
 
 - **Shaping**, 3,199 Sinhala and Tamil strings (compare_builds' corpus: every consonant with
   every sign, rakaransaya, yansaya, repaya, conjuncts, words), against the 2018 port's
-  build: 2,285 now use more ligatures or forms, 914 the same number, **none fewer**. No
+  build: 2,281 now use more ligatures or forms, 918 the same number, **none fewer** (after the
+  repaya/rakaransaya removal). No
   `.notdef` except ඄ (U+0D84, in neither build).
 - **Collisions**: no two spacing glyphs overlap by more than 100 units, except the Tamil ி
   and ு hooks, which reach over their consonant by design.
-- **Now shaping that didn't before**: ශ්‍රී, ප්‍ර, ක්‍ර … (rakaransaya), repaya (ර්‍ + letter),
-  the drawn ි/ී/ු/ූ and al-lakuna forms, ஸ்ரீ with the 2020 ligature, the pulli on
-  every Tamil consonant.
+- **Now shaping that didn't before**: the drawn ි/ී/ු/ූ and al-lakuna forms, ஸ்ரீ with
+  the 2020 ligature, the pulli on every Tamil consonant. (Rakaransaya and repaya shaped in
+  `d1afe4f`–`3c26a63` and were then removed on purpose, section 2a.)
 - **QA** (`mnik build amma --channel dev`, `mnik qa amma`): 3 FAIL, 13 WARN, 78 PASS. The
   three FAILs are vertical metrics (D3).
 
@@ -116,7 +138,7 @@ names (`kI-taml`) by Unicode, so both fonts are compared in LankaGlyphset terms.
 
 | | Lankaverse Sans | Amma 2018 had | Amma 2020 has | Missing now |
 |---|---|---|---|---|
-| Sinhala | 238 | 79 | 179 | **59** |
+| Sinhala | 229 (238, less 9 repaya/rakaransaya forms) | 79 | 177 | **52** |
 | Tamil | 183 | 75 | 110 | **73** |
 
 Every missing glyph is in **`documentation/glyphset-gap.tsv`**, sorted by script and
@@ -125,13 +147,13 @@ level: `glyph` (standard name), `script`, `level` (kernel/core/plus/pro from the
 
 | Missing | Kernel | Core | Plus | Pro | Lankaverse-specific |
 |---|---|---|---|---|---|
-| Sinhala | 9 | 1 | 16 | 4 | 28 (+1) |
+| Sinhala | 6 | 1 | 16 | 4 | 24 (+1) |
 | Tamil | 9 | 31 | — | 4 | 29 |
 
 Kernel (must have):
 
-- Sinhala: ද්‍ර, ඤ්‍ර, න්‍ද්‍ර, and six Lankaverse u-sign variants that Amma needs only if
-  its ු/ූ collide.
+- Sinhala: only six Lankaverse u-sign variants, which Amma needs only if its ු/ූ collide.
+  Every Sinhala Kernel form the standard asks for (without repaya/rakaransaya) is drawn.
 - Tamil: க்ஷ (`kSsa-taml`, the draft is half done), ஙு பு யு வு (or one
   `usign-taml.pa` alternate for the whole group), and three Lankaverse alternates.
 
@@ -141,15 +163,14 @@ consonants. The 2020 source already has eight ி alternates (`isign-taml.alt1`�
 three ீ alternates. Name each after the group it was drawn for and they count (section 5.1).
 
 Read the Lankaverse list as **coverage** (which text must render well), not as a glyph list
-to copy. Its ligatures exist because of *its* letter shapes. Lankaverse Sans also names the
-rakaransaya `r-sinh` and has no yansaya glyph; follow the LankaGlyphset names
-(`rasign-sinh`, `yasign-sinh`, `repha-sinh`), which are what lankafea wires.
+to copy. Its ligatures exist because of *its* letter shapes. Its repaya and rakaransaya
+forms are left out of the comparison (section 2a).
 
 lankafea's own report on what the drawn glyphs can't yet reach (`lankafea validate`):
-18 Sinhala glyphs are drawn but **orphaned**, because the conjunct they extend is missing:
+11 Sinhala glyphs are drawn but **orphaned**, because the conjunct they extend is missing:
 ද්‍ධි ද්‍ධී (need ද්‍ධ `dDha-sinh`), ද්‍වි ද්‍වී ද්‍වු ද්‍වූ (ද්‍ව), ත්‍වු ත්‍වූ (ත්‍ව), න්‍ධු න්‍ධූ
-(න්‍ධ), ඤ්‍රි ඤ්‍රී (ඤ්‍ර), ජ්‍ඤ්‍රි (ඥ්‍ර), ශ්‍රි ශ්‍රී ශ්‍ර් (`shRa-sinh`), ත්‍ථි + rakar. Draw
-the base conjunct and they switch on.
+(න්‍ධ), and ත්‍ථි (`tThI-sinh`; its only rule adds a rakaransaya, so it stays unused unless
+a ත්‍ථ conjunct is added). Draw the base conjunct and the others switch on.
 
 ## 5. How to optimise: a hybrid needs fewer glyphs than two fonts <a id="5-optimise"></a>
 
@@ -165,10 +186,7 @@ the base conjunct and they switch on.
 2. **க்ஷ**: finish `kSsa-taml.draft` (it has only the half க, `k-taml.half`), rename it
    `kSsa-taml`, set it to export. Then make **ක්‍ෂ** (`kSsa-sinh`) a single component of it:
    Amma's ක and ෂ are the Tamil க and ஷ shapes.
-3. **ශ්‍ර** (`shRa-sinh`): ශ්‍රි ශ්‍රී are drawn but orphaned without it. Today ශ්‍ර renders
-   as ශ + the rakaransaya sign, which looks right; making `shRa-sinh` a composite of those
-   two (same positions) switches the three drawn forms on.
-4. **Aspirate twins** (the seven pairs in section 1): where a form exists for one letter of
+3. **Aspirate twins** (the seven pairs in section 1): where a form exists for one letter of
    a pair and is missing for the other, make the missing one a component (`khU-sinh` =
    `kU-sinh`). This also keeps the pair identical if one is redrawn.
 
@@ -179,9 +197,7 @@ the base conjunct and they switch on.
 | Tamil pulli ் | `_virama` on `virama-taml` | `virama` | on every Tamil consonant + ◌, **placed by rule** (centre, 60 above the top): review |
 | Tamil ீ | `_iisign` | `iisign` | on ஔ ௗ ன ව and ◌ only. Elsewhere ீ sits where it's drawn |
 | Tamil ு ூ | `_usign`, `_uusign` | `usign`, `uusign` | no bases yet |
-| Sinhala repaya | `_repaya` on `repha-sinh` | `repaya` | **none**: the repaya sits at the right edge of its letter. Add the anchors (lankafea flags this) |
-| Sinhala ් | (none) | | drawn per consonant (39 consonant + al-lakuna forms, 11 more with rakaransaya); the loose ් sits at the letter's right edge, which works |
-| Sinhala rakaransaya | (none) | | drawn hanging left from the letter's right edge; reads well. `_rasign` anchors would let it centre under each letter |
+| Sinhala ් | (none) | | drawn per consonant (39 consonant + al-lakuna forms); the loose ් sits at the letter's right edge, which works |
 
 Hybrid rule: put a base anchor on the **Sinhala** glyph when the Tamil glyph is a component
 of it, and on the Tamil glyph itself when the two scripts need different positions (as for
@@ -192,9 +208,9 @@ leaves it alone.
 
 | Phase | Work | Fixes |
 |---|---|---|
-| 0 | 5.1-1 (name the ி/ீ alternates), 5.1-3 (ශ්‍ර), repaya anchors, review the rule-placed pulli anchors and spacing (section 9) | most Tamil Core; ශ්‍රී ශ්‍රි; every repaya word |
-| 1 — Kernel | க்ஷ / ක්‍ෂ (5.1-2); ද්‍ර ඤ්‍ර; ஙு பு யு வு (or `usign-taml.pa`) | the last Kernel gaps in both scripts |
-| 2 — Core/Plus | the orphan bases (ද්‍ධ ද්‍ව ත්‍ව න්‍ධ); Sinhala Plus conjuncts | 18 drawn glyphs switch on |
+| 0 | 5.1-1 (name the ி/ீ alternates), review the rule-placed pulli anchors and spacing (section 9) | most Tamil Core |
+| 1 — Kernel | க்ஷ / ක්‍ෂ (5.1-2); ஙு பு யு வு (or `usign-taml.pa`) | the last Kernel gaps (Tamil) |
+| 2 — Core/Plus | the orphan bases (ද්‍ධ ද්‍ව ත්‍ව න්‍ධ); Sinhala Plus conjuncts | 10 drawn glyphs switch on |
 | 3 — Pro | Tamil traditional forms (ணா னா றா are drawn), `.alt` | style |
 
 `lankafea validate --script tamil --level 2 --font sources/Amma.glyphspackage` prints what
@@ -211,7 +227,8 @@ orphans.
 | D4 | Tamil ீ | **Settled by the 2020 drawing**: a zero-width mark with an `_iisign` anchor (the 2018 one was spacing). Needs base anchors to land well on each consonant (5.2). |
 | D5 | ෝ | Uses the 2020 ා් glyph (`aasign_virama-sinh`, from `sinMatraAa.halant`). Check in the proof. |
 | D6 | **Latin** | None (2020 added more punctuation: & @ # $ / \ _ quotes, guillemets). Lankaverse's Latin was excluded as asked. A display font for two scripts can ship without it. |
-| D7 | **Licence** | **Needed before the first push.** The repo is OFL 1.1 (`tier: free`), but the 2020 drawings come from `mooniak/amma-font`, whose `LICENSE` is GPL v3, and name Sanjaya Ekneligoda as co-designer. Mooniak's tiers allow only OFL or the Mooniak EULA. The copyright holders of the 2020 drawings (Pathum Egodawatta, Sanjaya Ekneligoda, and anyone else who drew in that repo) need to agree to release them under OFL. Record that in the commit that pushes them. |
+| D7 | Licence | **Decided: OFL 1.1**, the 2020 drawings included (they were GPL v3 in `mooniak/amma-font`). `OFL.txt`, `tier: free`. The GPL `LICENSE` on that repo's `main` is replaced at the first release. |
+| D8 | Repaya and rakaransaya | **Decided: none** (section 2a). |
 
 ## 7. Working loop for each batch of glyphs <a id="7-loop"></a>
 
@@ -261,8 +278,8 @@ $PY -m mnik check amma --gate setup --online          # done when CLEAR
 ```
 
 `-s ours` records the old history without taking its files (the 2020 drawings are already
-in `sources/`, renamed). `main` stays as it is until the first release merges `dev` into it.
-The GPL `LICENSE` on `main` goes away with that first release; D7 must be settled first.
+in `sources/`, renamed). `main` stays as it is until the first release merges `dev` into it;
+its GPL `LICENSE` goes away then (D7: OFL).
 
 Then:
 
@@ -285,7 +302,7 @@ Setup gate: everything local passes (`fp-clean`, `license-files`, `docs-complete
 
 Font to-dos, to record with `mnik check item amma add …` once the repo is registered:
 
-- D2, D3, D7 (section 6).
+- D2, D3 (section 6).
 - **Review what was done by rule**: the 168 advance widths and 5 Tamil side bearings
   (`1fa9eae`), and the pulli anchors. Glyphs.app shows them; change any that look wrong.
 - உ / ஊ / උ: the tail runs 340 units past the advance (the 2018 drawing ran 114 past). Keep
