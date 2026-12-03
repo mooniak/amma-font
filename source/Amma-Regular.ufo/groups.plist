@@ -4,21 +4,21 @@
   <dict>
     <key>public.kern1.-</key>
     <array>
-      <string>periodcentered</string>
-      <string>bullet</string>
-      <string>softhyphen</string>
       <string>braceright</string>
+      <string>bullet</string>
+      <string>periodcentered</string>
+      <string>softhyphen</string>
     </array>
     <key>public.kern1..</key>
     <array>
       <string>period</string>
-      <string>comma</string>
       <string>ellipsis</string>
+      <string>comma</string>
     </array>
     <key>public.kern1.I</key>
     <array>
-      <string>exclam</string>
       <string>bracketright</string>
+      <string>exclam</string>
     </array>
     <key>public.kern1.asterisk</key>
     <array>
@@ -26,8 +26,8 @@
     </array>
     <key>public.kern1.bracketin</key>
     <array>
-      <string>bracketleft</string>
       <string>braceleft</string>
+      <string>bracketleft</string>
     </array>
     <key>public.kern1.dash</key>
     <array>
@@ -36,8 +36,8 @@
     </array>
     <key>public.kern1.o</key>
     <array>
-      <string>colon</string>
       <string>semicolon</string>
+      <string>colon</string>
     </array>
     <key>public.kern1.parenin</key>
     <array>
@@ -57,21 +57,21 @@
     </array>
     <key>public.kern2.-</key>
     <array>
-      <string>periodcentered</string>
-      <string>bullet</string>
-      <string>softhyphen</string>
       <string>braceleft</string>
+      <string>bullet</string>
+      <string>periodcentered</string>
+      <string>softhyphen</string>
     </array>
     <key>public.kern2..</key>
     <array>
       <string>period</string>
-      <string>comma</string>
       <string>ellipsis</string>
+      <string>comma</string>
     </array>
     <key>public.kern2.I</key>
     <array>
-      <string>exclam</string>
       <string>bracketleft</string>
+      <string>exclam</string>
     </array>
     <key>public.kern2.asterisk</key>
     <array>
@@ -79,8 +79,8 @@
     </array>
     <key>public.kern2.bracketin</key>
     <array>
-      <string>bracketright</string>
       <string>braceright</string>
+      <string>bracketright</string>
     </array>
     <key>public.kern2.dash</key>
     <array>

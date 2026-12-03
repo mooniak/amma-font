@@ -12,8 +12,6 @@
     <integer>-205</integer>
     <key>familyName</key>
     <string>Amma</string>
-    <key>italicAngle</key>
-    <integer>0</integer>
     <key>openTypeHeadCreated</key>
     <string>2018/12/18 10:44:50</string>
     <key>openTypeHheaAscender</key>
@@ -54,8 +52,6 @@
     <integer>363</integer>
     <key>postscriptBlueValues</key>
     <array>
-      <integer>0</integer>
-      <integer>0</integer>
       <integer>819</integer>
       <integer>834</integer>
     </array>
