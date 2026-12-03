@@ -1,0 +1,69 @@
+{
+  "name": "Amma",
+  "id": "amma",
+  "type": "family",
+  "designer": [
+    "Pathum Egodawatta"
+  ],
+  "scripts": [
+    "Sinh",
+    "Taml"
+  ],
+  "description": "A typeface combining the Sinhala and Tamil letters: one set of shapes drawn for both scripts, exploring the graphical boundaries between them. Started in 2013 as a BA Graphic Design project (Other Letter) and presented at TypoDay 2014.",
+  "license": "OFL-1.1",
+  "tier": "free",
+  "channels": [
+    "canary",
+    "dev",
+    "release"
+  ],
+  "maturity": "alpha",
+  "versions_provider": "tags",
+  "repository": {
+    "url": "https://github.com/mooniak/amma-font",
+    "type": "git"
+  },
+  "homepage_url": "https://src.mooniak.com/amma-font/",
+  "issues_url": "https://github.com/mooniak/amma-font/issues/",
+  "funding_url": "https://opencollective.com/akuruxyz/projects/lanka-font-library",
+  "foundry": {
+    "name": "mooniak",
+    "email": "hello@mooniak.com",
+    "url": "https://mooniak.com/",
+    "vendor_id": "MNIK"
+  },
+  "designers": [
+    {
+      "name": "Pathum Egodawatta",
+      "email": "pathum@mooniak.com",
+      "url": "https://pathumego.com/"
+    }
+  ],
+  "maintenance": {
+    "status": "experimental",
+    "comment": "Hybrid Sinhala/Tamil design; glyph set being extended towards Lankaverse Sans's Sinhala and Tamil coverage (documentation/amma-port-plan.md)."
+  },
+  "tools": "Glyphs 3",
+  "tags": {
+    "style": "display",
+    "contrast": "low",
+    "width": "normal",
+    "body_height": "normal",
+    "intended_usage": "display",
+    "figures": "normal",
+    "languages": [
+      "si_LK",
+      "ta_LK"
+    ],
+    "related_fonts": [
+      "lankaverse-sans"
+    ]
+  },
+  "directory": {
+    "listed": false,
+    "display_texts": {
+      "si_LK": "අම්මා ආප්ප තාලය වාහනය",
+      "ta_LK": "அம்மா அப்பம் தாளம் வாகனம்"
+    }
+  }
+}
