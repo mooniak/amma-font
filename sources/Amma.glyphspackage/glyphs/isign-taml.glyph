@@ -1,4 +1,5 @@
 {
+category = Mark;
 color = (247,230,0,255);
 glyphname = "isign-taml";
 lastChange = "2018-12-17 06:01:13 +0000";
@@ -16,5 +17,6 @@ width = 0;
 );
 note = "";
 production = uni0BBF;
+subCategory = Nonspacing;
 unicode = 3007;
 }
